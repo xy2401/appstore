@@ -221,6 +221,10 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -357,33 +361,32 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/67/5a/82675a1f-db9c-7350-cb2b-113a5d547181/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-P3-0-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/67/5a/82675a1f-db9c-7350-cb2b-113a5d547181/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-P3-0-0-85-220-0.png/100x100bb.jpg",
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/97/05/dd97059f-0ab1-cf88-8da5-c3d1ffddb0de/01_Keynote.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7b/ff/f9/7bfff9ea-1ac7-8bcb-edaf-dd90735fff36/02_k1.png/360x480bb.jpg"
-      ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/82/67/5a/82675a1f-db9c-7350-cb2b-113a5d547181/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-P3-0-0-85-220-0.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/91/ec/7591ecb5-66fd-4a04-c8b1-dd3ca577ba4b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/91/ec/7591ecb5-66fd-4a04-c8b1-dd3ca577ba4b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/91/ec/7591ecb5-66fd-4a04-c8b1-dd3ca577ba4b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-85-220-0.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
       "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/93/69/7b936996-9065-1b36-15e4-0f3a3ee2c5e2/iPhone_Keynote_1_Hero.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/be/8c/f9be8c69-22fe-e714-88b7-4e19f4ff9cb2/iPhone_Keynote_2_Themes.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/2a/a2/fd2aa237-6b11-88ab-a88c-c5d11f5b9cd0/iPhone_Keynote_3_SlideGen.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/69/1c/0d691c47-3760-fd5b-30b6-78c00384fa8b/iPhone_Keynote_4_ContentHub.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/45/b1/c045b1c7-c6c8-03b4-0045-381f92f2602a/iPhone_Keynote_5_ImageGen.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/d0/44/91d04477-545b-77ea-3d32-363943c0e875/iPhone_Keynote_6_Collab.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/15/8d/e0158dec-cade-4b20-3c22-09baefae1977/iPhone_Keynote_7_Builds.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/bb/81/ffbb810d-6c65-5fa8-eb90-0db062495cc2/iPhone_Keynote_8_Rehearsal.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/59/6a/81596a7b-9841-119e-fc3e-208d04f41485/iPhone_Keynote_9_LightTable.PNG/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/f6/c1/5df6c179-a9cb-f1f1-5fd0-bd2bc75c7946/iPhone_Keynote_10_Cleanup.PNG/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/2e/f3/ac2ef350-3115-6c56-4af9-7a73de24cdc2/01_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/b2/8d/dab28d2d-799a-238b-7b37-7f3eec0b3c81/02_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/54/5c/99545cb9-68e6-9079-8143-5beb66f69341/03_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/c7/36/30c736f8-4329-6647-1401-38d4df5a239e/04_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/1b/6f/9e1b6f06-b68e-a167-3810-645324058739/05_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/cf/5f/88cf5ff8-9098-3450-066d-c8a108eb8359/06_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/3e/66/713e66ef-1cb2-dd2a-ca74-9e7dc4ce8b49/07_Keynote.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/17/f9/3917f9fc-f29f-f282-98c6-66af57e308f4/08_Keynote.png/320x480bb.jpg"
       ],
-      "releaseNotes": "This update contains bug fixes and performance improvements.",
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/1d/56/8a1d56f3-127b-4c61-01b9-616c848d8c03/01_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/46/39/5f46398b-5462-38bb-29ad-2269add385ee/02_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/64/ad/6c64ad6d-c335-f83d-8be2-9be19b52ea14/03_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/4d/04/194d0419-f50b-9c52-8540-31abc88b2cbc/04_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/58/50/84585014-e218-377e-bfce-9f7b15798bff/05_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/8f/03/da8f031c-4a90-e88d-b569-0f6b5d1752bb/06_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/d6/02/06d6022e-99cb-4868-a295-8bd4bac4b1d4/07_Keynote.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/59/58/ff5958b5-7252-52c7-5b8c-691d4b19a2f1/08_Keynote.png/360x480bb.jpg"
+      ],
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
@@ -391,28 +394,28 @@
         "Business"
       ],
       "price": 0,
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "releaseDate": "2010-04-01T20:40:46Z",
-      "trackId": 361285480,
+      "sellerName": "Apple Inc.",
+      "currentVersionReleaseDate": "2026-11-18T17:01:14Z",
       "trackName": "Keynote: Design Presentations",
+      "trackId": 361285480,
+      "minimumOsVersion": "26.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6007",
         "6000"
       ],
-      "minimumOsVersion": "26.0",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "sellerName": "Apple Inc.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-23T03:50:39Z",
-      "version": "15.4.2",
+      "releaseNotes": "For Apple Creator Studio Subscribers:\n\nIntelligent Assistant (Beta)*\n• Build your story, add animations, and refine your slides with an assistant that understands your presentation\n• Get guidance on where to start, learn how to use advanced features, or try a suggestion to see what’s possible\n• Generate slides, presenter notes, images, and shapes using natural language\n• Search for up-to-date information on a topic and incorporate it into your slides\n\nNew Premium Content\n• Elevate your presentation with a new collection of professionally-designed themes\n• Browse the Content Hub to find curated videos that add motion and depth to your presentation\n\nFor Everyone:\n• Import and export presentations in Keynote’s new Interchange Format (.keyx), an open file format that makes it easier to work with content outside of the app (beta)\n• Additional bug fixes and performance improvements\n\n* US English only. Requires an Apple Intelligence-capable device with iOS 27, iPadOS 27, or later.",
+      "version": "16.0",
       "wrapperType": "software",
       "currency": "USD",
-      "description": "Keynote is now part of Apple Creator Studio, an amazing collection of Apple’s most powerful creative apps designed to help you bring your ideas to life. The suite includes Final Cut Pro, Logic Pro, Pixelmator Pro, Motion, Compressor, and MainStage — plus premium content and intelligence features in Keynote, Pages, Numbers, and Freeform, all in one simple plan. Creating, viewing, and editing presentations in Keynote, as well as collaborating in real time, does not require a subscription.\n\nCreate memorable presentations on iPhone, iPad, Mac, and Apple Vision Pro. Start with an Apple-designed theme and add text, images, charts, and shapes. Bring it all to life with cinematic animations and transitions. Confidently present from anywhere, in person or virtually, and take turns controlling a presentation in multi-presenter slideshows.\n\nGet Started Quickly\n• Work from iPhone, iPad, Mac, Apple Vision Pro, or even a PC with iCloud.com\n• Select from a wide variety of Apple-designed themes\n• Import and edit Microsoft PowerPoint presentations\n\nCreate Stunning Presentations\n• Easily change slide layouts and backgrounds\n• Add recorded audio, live video, and image galleries\n• Use powerful graphics tools including background removal and masking\n• Draw or write with Apple Pencil on iPad\n\nCinema-Quality Animations\n• Beautiful cinematic slide transitions and impressive animations\n• Emphasis builds and Magic Move let you effortlessly add impact\n• See live on-canvas previews as you animate your slides\n• Draw a motion path with Apple Pencil on iPad\n\nPresent to Your Audience\n• Rehearse with a customizable presenter display\n• Practice in an immersive Conference Room or Theater environment on Apple Vision Pro\n• Highlight with Apple Pencil or with your finger while presenting on iPad\n• Control your slideshow from an iPhone, iPad, or Apple Watch\n\nShare with Anyone\n• Share your presentation publicly or collaborate with specific people using iCloud or Box\n• Make changes from any device and see a list of changes from others in real-time\n• Export presentations to Microsoft PowerPoint, PDF, HTML, movies, and image files\n\nApple Intelligence\n• Use Writing Tools to proofread, rewrite, summarize, and compose text\n• Create your own fun images with Image Playground based on a description\n\nSome features of Apple Creator Studio require an Apple Intelligence–capable device. For full system requirements and usage limits for Apple Creator Studio intelligence features, see Apple Support article 125029.",
-      "trackCensoredName": "Keynote: Design Presentations",
-      "trackViewUrl": "https://apps.apple.com/us/app/keynote-design-presentations/id361285480?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.39891,
+      "description": "Create memorable presentations on iPhone, iPad, Mac, and Apple Vision Pro. Start with an Apple-designed theme and add text, images, charts, and shapes. Bring it all to life with cinematic animations and transitions. Confidently present from anywhere, in person or virtually, and take turns controlling a presentation in multi-presenter slideshows.\n\nGet Started Quickly\n• Work from iPhone, iPad, Mac, Apple Vision Pro, or even a PC with iCloud.com\n• Select from a wide variety of Apple-designed themes\n• Quickly create a presentation from an outline and generate presenter notes (Beta)*\n• Build your story, add animations, and refine your slides with an assistant that understands your presentation (beta)*\n• Import and edit Microsoft PowerPoint presentations\n\nCreate Stunning Presentations\n• Easily change slide layouts and backgrounds\n• Browse the Content Hub for a curated collection of videos, images, backgrounds, and more*\n• Add your own recorded audio, live video, and image galleries\n• Create images and custom, editable shapes from a text description*\n• Use powerful graphics tools including background removal and masking\n• Draw or write with Apple Pencil on iPad\n\nCinema-Quality Animations\n• Beautiful cinematic slide transitions and impressive animations\n• Emphasis builds and Magic Move let you effortlessly add impact\n• See live on-canvas previews as you animate your slides\n• Draw a motion path with Apple Pencil on iPad\n\nPresent to Your Audience\n• Rehearse with a customizable presenter display\n• Practice in an immersive Conference Room or Theater environment on Apple Vision Pro\n• Highlight with Apple Pencil or with your finger while presenting on iPad\n• Control your slideshow from an iPhone, iPad, or Apple Watch\n\nShare with Anyone\n• Share your presentation publicly or collaborate with specific people using iCloud or Box\n• Make changes from any device and see a list of changes from others in real-time\n• Export presentations to Microsoft PowerPoint, PDF, HTML, movies, image files, and Keynote Interchange Format\n\nApple Intelligence\n• Use Writing Tools to proofread, rewrite, summarize, and compose text\n• Create your own fun images with Image Playground based on a description\n\nKeynote is now part of Apple Creator Studio, an amazing collection of Apple’s most powerful creative apps designed to help you bring your ideas to life. The suite includes Final Cut Pro, Logic Pro, Pixelmator Pro, Motion, Compressor, and MainStage — plus premium content and intelligence features in Keynote, Pages, Numbers, and Freeform, all in one simple plan. Creating, viewing, and editing presentations in Keynote, as well as collaborating in real time, does not require a subscription.\n\n* Requires an Apple Creator Studio subscription.\nSome features of Apple Creator Studio require an Apple Intelligence–capable device. For full system requirements and usage limits for Apple Creator Studio intelligence features, see Apple Support articles 125029 and 127888.",
+      "averageUserRatingForCurrentVersion": 4.39925,
       "sellerUrl": "https://www.apple.com/apps/#keynote",
+      "averageUserRating": 4.39925,
+      "trackCensoredName": "Keynote: Design Presentations",
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -448,13 +451,14 @@
         "UK",
         "VI"
       ],
-      "bundleId": "com.apple.Keynote",
+      "fileSizeBytes": "748576768",
       "formattedPrice": "Free",
-      "fileSizeBytes": "694161408",
-      "averageUserRatingForCurrentVersion": 4.39891,
-      "userRatingCountForCurrentVersion": 85046,
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 85250,
+      "trackViewUrl": "https://apps.apple.com/us/app/keynote-design-presentations/id361285480?uo=4",
       "trackContentRating": "4+",
-      "userRatingCount": 85046,
+      "bundleId": "com.apple.Keynote",
+      "userRatingCount": 85250,
       "country": "USA"
     }
   ]

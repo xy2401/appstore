@@ -2,14 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/97/ca/a197ca62-e73a-6b18-4ce8-d9dc1c355bab/6.9-01-cover-promise.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/45/02/e6450208-75c3-fee6-bc13-0efec2437aa8/6.9-02-cover-tiles.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/19/7e/d9197eb4-5d4e-01b8-2322-39ec7674dbf6/6.9-03-cover-oura.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/f3/d6/78f3d64a-d26e-bdb7-de96-7a291ed7ee44/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
       "features": [],
       "supportedDevices": [
@@ -148,48 +140,56 @@
       ],
       "advisories": [],
       "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/97/ca/a197ca62-e73a-6b18-4ce8-d9dc1c355bab/6.9-01-cover-promise.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/45/02/e6450208-75c3-fee6-bc13-0efec2437aa8/6.9-02-cover-tiles.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/19/7e/d9197eb4-5d4e-01b8-2322-39ec7674dbf6/6.9-03-cover-oura.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/f3/d6/78f3d64a-d26e-bdb7-de96-7a291ed7ee44/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "artistViewUrl": "https://apps.apple.com/de/developer/injay/id529429990?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/f3/d6/78f3d64a-d26e-bdb7-de96-7a291ed7ee44/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/f3/d6/78f3d64a-d26e-bdb7-de96-7a291ed7ee44/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "sellerUrl": "https://correlate.bluehat.tw",
-      "genres": [
-        "Gesundheit und Fitness",
-        "Dienst­programme"
-      ],
-      "price": 5.99,
-      "bundleId": "com.bluehatstudio.correlate",
       "releaseNotes": "Fixed: the journal could get stuck on an old day and keep saving answers there. The journal now follows the day change automatically, even if the app stays open overnight.",
+      "price": 5.99,
+      "artistId": 529429990,
+      "artistName": "INJAY",
+      "bundleId": "com.bluehatstudio.correlate",
+      "minimumOsVersion": "18",
+      "trackId": 6757488839,
+      "trackName": "Correlate - Health Insights",
       "sellerName": "David Tseng",
+      "primaryGenreName": "Health & Fitness",
+      "primaryGenreId": 6013,
       "genreIds": [
         "6013",
         "6002"
       ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "18",
-      "primaryGenreName": "Health & Fitness",
-      "primaryGenreId": 6013,
-      "releaseDate": "2026-01-13T08:00:00Z",
-      "trackId": 6757488839,
-      "trackName": "Correlate - Health Insights",
       "currentVersionReleaseDate": "2026-11-16T01:36:00Z",
       "version": "2.8.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Recovery. Strain. Sleep. Readiness — from the Apple Watch you already wear.\n\nCorrelate turns your Apple Health data into the daily recovery, strain and sleep scores you'd expect from a dedicated fitness band or smart ring — with no extra hardware to buy, no monthly subscription, and your health data never leaving your iPhone.\n\n◈ YOUR DAILY READINESS\nOne verdict each morning: push today, or back off and recover.\n• Recovery, Strain & Sleep — three scores, one glance\n• Health Score that shows what went into it\n• Stress Load, daily energy, HRV resilience & Biological Age\n• Sleep stages (REM, Deep, Core), sleep debt and consistency\n\n◈ ALREADY WEAR A RING OR A STRAP? BRING IT ALL TOGETHER\n• Connect your Oura account (Oura Membership required) to sync readiness, sleep and activity scores automatically — read-only, straight to your iPhone\n• Or import Oura and WHOOP official exports, parsed entirely on-device\n• Garmin and other watches that sync to Apple Health are picked up automatically\n• One place for every source and every score, and your history stays yours if you ever cancel a membership\n\n◈ FIND WHAT ACTUALLY MOVES YOUR NUMBERS\nDoes late caffeine wreck your sleep? Does a hard run lift tomorrow's HRV?\n• A 20-second daily journal: a few yes/no questions you chose\n• With vs. Without: how your recovery really looked on days you did a habit vs. days you didn't\n• Auto-Discovery scans for real correlations (Pearson r), including delayed effects up to 7 days out — labeled as patterns, never as proof\n\n◈ BUILT FOR PEOPLE WHO READ THE NUMBERS\n• Pro-grade stats: median, standard deviation, variability, trends and outliers\n• Dual-axis charts and scatter plots you can interrogate\n• A plain-English coach that shows its work, generated on your iPhone\n\n◈ NO SUBSCRIPTION. NO NEW WEARABLE. TOTAL PRIVACY.\n• One-time purchase — no monthly fees, ever\n• Works with the Apple Watch and iPhone you already own\n• Your Oura data goes from Oura straight to your iPhone. Your Apple Health data stays on your phone, and there's no Correlate account to create. Usage statistics can be turned off in settings.\n\nStop renting your health insights. Own them.\n\nRequires an iPhone with Apple Health data. An Apple Watch is recommended for recovery, strain, heart-rate and sleep metrics.",
-      "averageUserRatingForCurrentVersion": 5,
-      "trackCensoredName": "Correlate - Health Insights",
-      "trackViewUrl": "https://apps.apple.com/de/app/correlate-health-insights/id6757488839?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 5,
+      "sellerUrl": "https://correlate.bluehat.tw",
+      "languageCodesISO2A": [
+        "EN"
+      ],
       "fileSizeBytes": "10074112",
       "formattedPrice": "5,99 €",
       "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "4+",
-      "languageCodesISO2A": [
-        "EN"
+      "averageUserRating": 5,
+      "averageUserRatingForCurrentVersion": 5,
+      "trackCensoredName": "Correlate - Health Insights",
+      "trackViewUrl": "https://apps.apple.com/de/app/correlate-health-insights/id6757488839?uo=4",
+      "contentAdvisoryRating": "4+",
+      "releaseDate": "2026-01-13T08:00:00Z",
+      "genres": [
+        "Gesundheit und Fitness",
+        "Dienst­programme"
       ],
-      "artistId": 529429990,
-      "artistName": "INJAY",
       "userRatingCount": 1,
       "country": "DEU"
     }

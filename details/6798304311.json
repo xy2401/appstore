@@ -2,9 +2,9 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [
-        "iosUniversal"
-      ],
+      "artistViewUrl": "https://apps.apple.com/gb/developer/sathit-sukhirun/id6798304313?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/8e/67/848e67d5-ed5e-0dc2-7986-1d7ae85570a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/8e/67/848e67d5-ed5e-0dc2-7986-1d7ae85570a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/32/73/c332737b-8fcb-96b6-477d-a8930d82a4ee/Simulator_Screenshot_-_iPhone_Air_-_2026-08-09_at_22.37.47.png/320x480bb.jpg",
@@ -24,9 +24,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/8e/67/848e67d5-ed5e-0dc2-7986-1d7ae85570a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/sathit-sukhirun/id6798304313?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/8e/67/848e67d5-ed5e-0dc2-7986-1d7ae85570a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/8e/67/848e67d5-ed5e-0dc2-7986-1d7ae85570a9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -163,8 +160,12 @@
       ],
       "advisories": [],
       "kind": "software",
-      "bundleId": "Sathitsukhirun.Forex-Replay-Claude",
-      "averageUserRatingForCurrentVersion": 2.33333,
+      "features": [
+        "iosUniversal"
+      ],
+      "trackCensoredName": "Forex Replay",
+      "trackViewUrl": "https://apps.apple.com/gb/app/forex-replay/id6798304311?uo=4",
+      "contentAdvisoryRating": "4+",
       "languageCodesISO2A": [
         "EN"
       ],
@@ -172,31 +173,30 @@
       "formattedPrice": "£12.99",
       "userRatingCountForCurrentVersion": 3,
       "trackContentRating": "4+",
-      "trackCensoredName": "Forex Replay",
-      "trackViewUrl": "https://apps.apple.com/gb/app/forex-replay/id6798304311?uo=4",
-      "contentAdvisoryRating": "4+",
       "averageUserRating": 2.33333,
-      "price": 12.99,
+      "averageUserRatingForCurrentVersion": 2.33333,
       "artistId": 6798304313,
       "artistName": "Sathit Sukhirun",
       "genres": [
         "Finance",
         "Education"
       ],
-      "releaseDate": "2026-08-13T07:00:00Z",
-      "releaseNotes": "• Faster data updates – Tapping Update now downloads only the newest days instead of the entire file, so updates finish in seconds.\n• Instant \"up to date\" check – If there's no new data, the app tells you right away without downloading anything.\n• Fixed a crash when loading large datasets such as USDJPY.\n• Much lower memory usage when importing and preparing chart data.\n• Your screen now stays on while data is downloading, so downloads no longer fail when the device auto-locks.\n• Fixed the XAUUSD Update button showing a full re-download instead of the quick update check.\n• Updated built-in historical data.\n• General stability and performance improvements.",
-      "minimumOsVersion": "17.6",
+      "price": 12.99,
+      "bundleId": "Sathitsukhirun.Forex-Replay-Claude",
       "genreIds": [
         "6015",
         "6017"
       ],
-      "trackId": 6798304311,
-      "trackName": "Forex Replay",
-      "primaryGenreName": "Finance",
-      "primaryGenreId": 6015,
       "sellerName": "Sathit Sukhirun",
       "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2026-08-13T07:00:00Z",
+      "trackId": 6798304311,
+      "trackName": "Forex Replay",
+      "minimumOsVersion": "17.6",
+      "primaryGenreName": "Finance",
+      "primaryGenreId": 6015,
       "currentVersionReleaseDate": "2026-11-02T23:34:42Z",
+      "releaseNotes": "• Faster data updates – Tapping Update now downloads only the newest days instead of the entire file, so updates finish in seconds.\n• Instant \"up to date\" check – If there's no new data, the app tells you right away without downloading anything.\n• Fixed a crash when loading large datasets such as USDJPY.\n• Much lower memory usage when importing and preparing chart data.\n• Your screen now stays on while data is downloading, so downloads no longer fail when the device auto-locks.\n• Fixed the XAUUSD Update button showing a full re-download instead of the quick update check.\n• Updated built-in historical data.\n• General stability and performance improvements.",
       "version": "2.40",
       "wrapperType": "software",
       "currency": "GBP",

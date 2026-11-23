@@ -2,10 +2,10 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/sofia/id1683183397?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [
+        "Scènes fréquentes/intenses de contenu à caractère médical"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -140,8 +140,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Scènes fréquentes/intenses de contenu à caractère médical"
+      "features": [
+        "iosUniversal"
       ],
       "kind": "software",
       "screenshotUrls": [
@@ -166,36 +166,30 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.3,
-      "trackCensoredName": "Le Guide IADE",
-      "trackViewUrl": "https://apps.apple.com/fr/app/le-guide-iade/id1591256657?uo=4",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/sofia/id1683183397?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.jpg",
+      "price": 9.99,
       "genres": [
         "Médecine",
         "Éducation"
       ],
-      "artistName": "SOFIA",
       "artistId": 1683183397,
-      "releaseDate": "2021-10-22T07:00:00Z",
+      "artistName": "SOFIA",
       "minimumOsVersion": "15.6",
+      "sellerName": "Societe Francaise des infirmiers anesthesistes",
+      "bundleId": "com.achprod.leguideiade",
       "primaryGenreName": "Medical",
       "primaryGenreId": 6020,
-      "sellerName": "Societe Francaise des infirmiers anesthesistes",
-      "genreIds": [
-        "6020",
-        "6017"
-      ],
+      "trackId": 1591256657,
+      "trackName": "Le Guide IADE",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-09-18T18:18:39Z",
+      "releaseDate": "2021-10-22T07:00:00Z",
       "releaseNotes": "Pharmacie : ajout dexmédétomidine, eskétamine, rémimazolam ;\nPédiatrie : ajout fiche laryngospasme ;\nFonction cardiaque : ajout ECG syndrome de Wolff-Parkinson-White, STEMI (onde de Pardee) et NSTEMI ;\nUrgences : révision fiche hyperthermie maligne ;\nCorrection de l'ensemble des liens vers le nouveau site SOFIA.",
       "version": "4.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Le Guide IADE rassemble, en une seule application, de nombreuses fiches issues du site officiel de la société française des infirmier(e)s anesthésistes (SOFIA).\n\nCe guide est un véritable atout dans la pratique de tous les jours de l'infirmier (IDE) et de l'infirmier anesthésiste (IADE).\n\nThèmes disponibles :\nphysiologie, pharmacologie, pédiatrie, obstétrique, terrains patient, chirurgies, types d'anesthésie, modes ventilatoires, scores, etc.\n\nAides cognitives (algorithmes d'urgences) :\narrêt cardio-respiratoire, états de choc, intoxication aux anesthésiques locaux, intubation difficile, etc.\n\nOutils de calcul :\nfonction rénale, interprétation des gaz du sang, calcul de posologies, IMC, pertes sanguines, etc.",
-      "bundleId": "com.achprod.leguideiade",
       "languageCodesISO2A": [
         "EN"
       ],
@@ -204,9 +198,15 @@
       "userRatingCountForCurrentVersion": 20,
       "trackContentRating": "17+",
       "averageUserRatingForCurrentVersion": 4.3,
-      "price": 9.99,
-      "trackName": "Le Guide IADE",
-      "trackId": 1591256657,
+      "averageUserRating": 4.3,
+      "trackCensoredName": "Le Guide IADE",
+      "trackViewUrl": "https://apps.apple.com/fr/app/le-guide-iade/id1591256657?uo=4",
+      "contentAdvisoryRating": "17+",
+      "currentVersionReleaseDate": "2026-09-18T18:18:39Z",
+      "genreIds": [
+        "6020",
+        "6017"
+      ],
       "userRatingCount": 20,
       "country": "FRA"
     }

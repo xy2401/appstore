@@ -230,14 +230,6 @@
       "userRatingCount": 4554
     },
     {
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/0e/6d/e6/0e6de6eb-4e0b-55dc-13c1-109f97af6225/4a48a59e-9126-4ea6-9ef0-a8375a2d0482_iOS_5.5_-_hero_image_01.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/f5/60/0f/f5600f2a-aac0-bb99-6edb-d749644bc6fd/ca5a439e-c579-4d94-8ac3-03b7e06e54ac_iOS_5.5_-_hero_image_02.png/392x696bb.png",
@@ -256,6 +248,10 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -390,35 +386,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "• General quality and performance enhancements.",
-      "price": 0,
-      "genres": [
-        "Productivity",
-        "Business"
-      ],
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
-      "bundleId": "com.microsoft.loop",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6007",
-        "6000"
-      ],
-      "sellerName": "Microsoft Corporation",
-      "releaseDate": "2023-10-24T07:00:00Z",
-      "minimumOsVersion": "26.0",
-      "currentVersionReleaseDate": "2026-11-16T05:08:28Z",
-      "version": "2.116",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Think, plan and create together with Loop on the go.\n\nMicrosoft Loop is a transformative co-creation experience that brings together teams, content and tasks across your tools and devices. Designed for the way you work, Loop can help you think, plan, and create together.\n• Capture ideas, create task lists, and insert photos to your Loop pages to express your thoughts.\n• Bring all your project content into a Loop workspace to help your team focus on what matters.\n• Comment and react in the app to quickly collaborate on the go.\n• Get only the notifications you care about and jump right back into what needs the most attention.\n• Edit and share Loop components across Microsoft 365 to help your team be on the same page in one place.\n\nTo get started, download Loop, and sign in with your Microsoft Account or the account assigned to you by your work or school.\n\nThis app is provided by either Microsoft or a third-party app publisher and is subject to a separate privacy statement and terms and conditions. Data provided through the use of this store and this app may be accessible to Microsoft or the third-party app publisher, as applicable, and transferred to, stored and processed in the United States or any other country where Microsoft or the app publisher and their affiliates or service providers maintain facilities.\n\nPlease refer to the End User License Terms for Microsoft Loop. By installing the app, you agree to these terms and conditions.\n\nPrivacy terms: https://aka.ms/privacy \n\nPlease refer to the Microsoft Software License Terms, see “License Agreement” under Information. By installing the app, you agree to these terms and conditions.",
-      "averageUserRating": 4.61189,
-      "trackCensoredName": "Microsoft Loop",
-      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-loop/id1637682491?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.61189,
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/f8/55/8af85520-74f1-38e9-a824-56c9095f7b77/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.60912,
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -456,11 +428,39 @@
       ],
       "fileSizeBytes": "175973376",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 5179,
+      "userRatingCountForCurrentVersion": 5219,
       "trackContentRating": "4+",
+      "releaseNotes": "• General quality and performance enhancements.",
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
+      "genres": [
+        "Productivity",
+        "Business"
+      ],
+      "price": 0,
+      "releaseDate": "2023-10-24T07:00:00Z",
+      "bundleId": "com.microsoft.loop",
+      "genreIds": [
+        "6007",
+        "6000"
+      ],
+      "minimumOsVersion": "26.0",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Microsoft Corporation",
       "trackId": 1637682491,
       "trackName": "Microsoft Loop",
-      "userRatingCount": 5179,
+      "currentVersionReleaseDate": "2026-11-16T05:08:28Z",
+      "version": "2.116",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Think, plan and create together with Loop on the go.\n\nMicrosoft Loop is a transformative co-creation experience that brings together teams, content and tasks across your tools and devices. Designed for the way you work, Loop can help you think, plan, and create together.\n• Capture ideas, create task lists, and insert photos to your Loop pages to express your thoughts.\n• Bring all your project content into a Loop workspace to help your team focus on what matters.\n• Comment and react in the app to quickly collaborate on the go.\n• Get only the notifications you care about and jump right back into what needs the most attention.\n• Edit and share Loop components across Microsoft 365 to help your team be on the same page in one place.\n\nTo get started, download Loop, and sign in with your Microsoft Account or the account assigned to you by your work or school.\n\nThis app is provided by either Microsoft or a third-party app publisher and is subject to a separate privacy statement and terms and conditions. Data provided through the use of this store and this app may be accessible to Microsoft or the third-party app publisher, as applicable, and transferred to, stored and processed in the United States or any other country where Microsoft or the app publisher and their affiliates or service providers maintain facilities.\n\nPlease refer to the End User License Terms for Microsoft Loop. By installing the app, you agree to these terms and conditions.\n\nPrivacy terms: https://aka.ms/privacy \n\nPlease refer to the Microsoft Software License Terms, see “License Agreement” under Information. By installing the app, you agree to these terms and conditions.",
+      "trackCensoredName": "Microsoft Loop",
+      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-loop/id1637682491?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.60912,
+      "userRatingCount": 5219,
       "country": "USA"
     }
   ]

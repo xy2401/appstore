@@ -6,9 +6,6 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/3a/e7/9a3ae7c5-200b-80ab-4400-e33f118d742e/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/3a/e7/9a3ae7c5-200b-80ab-4400-e33f118d742e/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -145,6 +142,9 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/59/33/90/593390e6-021b-c04c-3e9d-9c539cf26ee9/4d31d0b7-e343-428d-9e5a-58a184b74c24_IMG_2341a.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/e7/4b/4b/e74b4bee-94a3-d211-34d6-e0a4caa7280e/29159dc2-f49e-417c-b0b4-ac665d7b4275_IMG_2342a.png/392x696bb.png",
@@ -175,25 +175,28 @@
       "trackViewUrl": "https://apps.apple.com/fr/app/leafspy-pro/id967376861?uo=4",
       "contentAdvisoryRating": "4+",
       "averageUserRating": 5,
-      "releaseNotes": "Updated code that triggers permission requests that are needed to enable WiFi SSID detection.",
       "artistId": 967376860,
       "artistName": "James Pollock",
       "genres": [
         "Style de vie",
         "Utilitaires"
       ],
-      "minimumOsVersion": "16.0",
+      "price": 22.99,
       "bundleId": "com.turbo3.leafspypro",
-      "primaryGenreName": "Lifestyle",
-      "primaryGenreId": 6012,
+      "minimumOsVersion": "16.0",
       "genreIds": [
         "6012",
         "6002"
       ],
+      "primaryGenreName": "Lifestyle",
+      "primaryGenreId": 6012,
       "releaseDate": "2015-03-19T23:05:49Z",
       "trackId": 967376861,
       "trackName": "LeafSpy Pro",
+      "sellerName": "James Pollock",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-04-30T19:56:27Z",
+      "releaseNotes": "Updated code that triggers permission requests that are needed to enable WiFi SSID detection.",
       "version": "2.3.0",
       "wrapperType": "software",
       "currency": "EUR",
@@ -206,9 +209,6 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "James Pollock",
-      "price": 22.99,
       "userRatingCount": 2,
       "country": "FRA"
     },

@@ -210,9 +210,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/f0/c8/aaf0c869-59c5-5fc1-e11c-b8f1dd4e0806/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
+      "artistViewUrl": "https://apps.apple.com/cn/developer/ludan-cui/id1403694478?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/f0/c8/aaf0c869-59c5-5fc1-e11c-b8f1dd4e0806/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/f0/c8/aaf0c869-59c5-5fc1-e11c-b8f1dd4e0806/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -351,9 +351,10 @@
         "偶尔/轻微的卡通或幻想暴力"
       ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/ludan-cui/id1403694478?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/f0/c8/aaf0c869-59c5-5fc1-e11c-b8f1dd4e0806/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/f0/c8/aaf0c869-59c5-5fc1-e11c-b8f1dd4e0806/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "averageUserRatingForCurrentVersion": 3.2,
       "languageCodesISO2A": [
         "AR",
         "EN",
@@ -366,40 +367,39 @@
       ],
       "fileSizeBytes": "66747392",
       "formattedPrice": "¥28.00",
-      "userRatingCountForCurrentVersion": 13,
+      "userRatingCountForCurrentVersion": 15,
       "trackContentRating": "9+",
-      "averageUserRatingForCurrentVersion": 3.30769,
-      "price": 28,
+      "trackCensoredName": "RPGViewer",
+      "trackViewUrl": "https://apps.apple.com/cn/app/rpgviewer/id6479395335?uo=4",
+      "contentAdvisoryRating": "9+",
+      "averageUserRating": 3.2,
+      "artistName": "Ludan Cui",
+      "artistId": 1403694478,
       "genres": [
         "工具",
         "娱乐"
       ],
-      "artistId": 1403694478,
-      "artistName": "Ludan Cui",
-      "sellerName": "Ludan Cui",
+      "price": 28,
+      "bundleId": "ld.fkapp.mveditor",
       "trackId": 6479395335,
       "trackName": "RPGViewer",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
       "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6002",
+        "6016"
+      ],
+      "releaseDate": "2024-04-07T07:00:00Z",
+      "sellerName": "Ludan Cui",
       "currentVersionReleaseDate": "2026-11-12T20:24:53Z",
       "releaseNotes": "启动页卡片化改版：设置项改为带标题的卡片式布局，分类更清晰；「开始游戏」固定在屏幕底部，常用操作一眼可见。\n本地化大幅扩充：新增巴西葡语、葡萄牙语、西班牙语、阿拉伯语界面，并将默认语言改为英文，海外玩家开箱即可上手。",
       "version": "2.6",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "RPGViewer 是一款用来运行你自己项目的播放器 —— 你自己的 RPG Maker 与 Flash 游戏。它是从零开始重写的原生 iOS 应用。\n\n游戏由你带来，RPGViewer 负责运行它。\n\n一款 App，覆盖你手上真正在用的那些引擎：\n\n• RPG Maker XP、VX 与 VX Ace —— 通过移植的 RGSS 原生引擎直接运行，不是模拟。原速运行，中间不隔浏览器。\n• RPG Maker MV 与 MZ —— 完整支持，包括 OGG 音频，无需重新转码。\n• Flash（SWF）—— 通过 Ruffle 播放，包括那些从未被转成 HTML5 的 Flash 游戏。\n• HTML5 游戏 —— 任何自包含的网页，从库里打开即可。\n\n为在手机上游玩而做\n• 屏幕虚拟手柄，按键可自定义。把任意实体或屏幕按键绑定到游戏读取的按键上。\n• 支持真实手柄。接上手柄即接管，屏幕手柄会自动让位。\n• 统一的菜单。所有引擎都是同一个控件、同一个位置，只有行数变化 —— 而且只显示真正能用的功能。\n• 原生引擎游戏支持快进。\n• 支持横屏与竖屏，iPhone 与 iPad 皆可。\n\n仅限 RPG Maker MV 与 MZ\n• 菜单内置作弊面板 —— 不离开游戏即可调整数值、道具与队伍成员。\n\n请注意\n• RPGViewer 只是播放器，不含任何游戏，也无法下载游戏。请确认你运行的项目来自正当渠道。\n• 它是通用运行环境，不修改 RPG Maker 或 Flash 项目的源代码，也不模拟它们。\n• Flash 播放由 Ruffle 提供。依赖服务器端组件或需要联网服务的游戏无法运行。\n\n为正在做 RPG Maker 游戏的人而做：在发布前先在手机上试一遍，同时继续玩你已有的那些游戏。",
-      "bundleId": "ld.fkapp.mveditor",
-      "trackCensoredName": "RPGViewer",
-      "trackViewUrl": "https://apps.apple.com/cn/app/rpgviewer/id6479395335?uo=4",
-      "contentAdvisoryRating": "9+",
-      "averageUserRating": 3.30769,
       "minimumOsVersion": "15.0",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "genreIds": [
-        "6002",
-        "6016"
-      ],
-      "releaseDate": "2024-04-07T07:00:00Z",
-      "userRatingCount": 13,
+      "userRatingCount": 15,
       "country": "CHN"
     }
   ]

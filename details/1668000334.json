@@ -258,6 +258,14 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Sexual Content and Nudity",
+        "Infrequent/Mild Medical/Treatment Information"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -392,29 +400,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Infrequent/Mild Mature/Suggestive Themes",
-        "Infrequent/Mild Sexual Content and Nudity",
-        "Infrequent/Mild Medical/Treatment Information"
-      ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/perplexity-ai-inc/id1668000336?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/33/4a/1e334a82-0222-fde7-f443-bbeee6e5e0d7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/33/4a/1e334a82-0222-fde7-f443-bbeee6e5e0d7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.jpg",
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/a3/bd/46a3bd6b-e798-da6e-df69-08c77352e49d/9b9eee5c-a3d1-43d5-8926-e4e4b815c6db_iPad_12.9_inch_01.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/32/76/b8327660-6b95-7a6b-6464-a18604c69a01/e5f46e17-d85b-462f-bf1a-0b0d3fe2e826_iPad_12.9_inch_02.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/c3/10/aec310a7-02aa-c93e-caf7-f9b9cbb952d0/a48ee51b-bbe1-4464-b80e-f9f032eec445_iPad_12.9_inch_03.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ef/d5/27efd5f1-d78e-93f4-94c5-3d2c55a3723a/d89b3c67-0a51-46e4-a9c1-fad20eee26c2_iPad_12.9_inch_04.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/94/e4/b394e456-f9b5-6864-d5b5-d96bbcc86090/70173be2-355f-48ca-9d9e-a558bccabbfb_iPad_12.9_inch_05.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/de/4b/dede4bfb-8ed9-5060-5583-7708d9cd7079/3aea0682-837b-4726-902a-1f9765ff4aa7_iPad_12.9_inch_06.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/5d/96/b35d9681-e1aa-65cd-7bf8-02fe8547f0dd/92e1e7d8-23c2-480f-8ae2-15048ffa5fdd_iPad_12.9_inch_07.png/576x768bb.png"
-      ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/33/4a/1e334a82-0222-fde7-f443-bbeee6e5e0d7/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/ca/7e/7bca7ee3-bf2a-541a-40f2-ba9696d3ef5d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/ca/7e/7bca7ee3-bf2a-541a-40f2-ba9696d3ef5d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/ca/7e/7bca7ee3-bf2a-541a-40f2-ba9696d3ef5d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/perplexity-ai-inc/id1668000336?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/18/5c/7f/185c7f03-c780-b9a0-48b8-3b1614f3dfbf/ec6f3df2-07ef-4e83-a061-c1dee5d5b200_5.5_inch_iphone_01.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/0b/37/e30b37c8-b58f-f091-2534-ca09c84a1912/5e85343a-7a8d-4f64-a0cb-68cb84ccbf7d_5.5_inch_iphone_02.png/392x696bb.png",
@@ -425,7 +416,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/f0/86/72f086b0-a56f-d064-1eca-7009a646a3ac/b4ee9043-7100-497c-92a0-9a187f7cb19c_5.5_inch_iphone_07.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/92/61/0e9261e2-eb09-7aa5-0d7e-b507a76435c6/0e623c91-8fa3-478b-b00e-e4ed961cfc7c_5.5_inch_iphone_08.png/392x696bb.png"
       ],
-      "releaseNotes": "Bug fixes and improvements.",
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/a3/bd/46a3bd6b-e798-da6e-df69-08c77352e49d/9b9eee5c-a3d1-43d5-8926-e4e4b815c6db_iPad_12.9_inch_01.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/32/76/b8327660-6b95-7a6b-6464-a18604c69a01/e5f46e17-d85b-462f-bf1a-0b0d3fe2e826_iPad_12.9_inch_02.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/c3/10/aec310a7-02aa-c93e-caf7-f9b9cbb952d0/a48ee51b-bbe1-4464-b80e-f9f032eec445_iPad_12.9_inch_03.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/ef/d5/27efd5f1-d78e-93f4-94c5-3d2c55a3723a/d89b3c67-0a51-46e4-a9c1-fad20eee26c2_iPad_12.9_inch_04.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/94/e4/b394e456-f9b5-6864-d5b5-d96bbcc86090/70173be2-355f-48ca-9d9e-a558bccabbfb_iPad_12.9_inch_05.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/de/de/4b/dede4bfb-8ed9-5060-5583-7708d9cd7079/3aea0682-837b-4726-902a-1f9765ff4aa7_iPad_12.9_inch_06.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/5d/96/b35d9681-e1aa-65cd-7bf8-02fe8547f0dd/92e1e7d8-23c2-480f-8ae2-15048ffa5fdd_iPad_12.9_inch_07.png/576x768bb.png"
+      ],
       "artistId": 1668000336,
       "artistName": "Perplexity AI, Inc.",
       "genres": [
@@ -433,28 +432,28 @@
         "Utilities"
       ],
       "price": 0,
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
       "releaseDate": "2023-03-27T07:00:00Z",
-      "trackId": 1668000334,
+      "sellerName": "Perplexity AI Inc.",
+      "currentVersionReleaseDate": "2026-11-18T20:52:13Z",
       "trackName": "Perplexity: AI Agent & Search",
+      "trackId": 1668000334,
+      "minimumOsVersion": "18.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6007",
         "6002"
       ],
-      "minimumOsVersion": "18.0",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "sellerName": "Perplexity AI Inc.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-13T18:11:27Z",
-      "version": "26.45.0",
+      "releaseNotes": "Bug fixes and improvements.",
+      "version": "26.46.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Perplexity—Where Knowledge Begins. Accurate answers to any question, backed by sources and citations. \n\nCut through the clutter and get straight to credible, up-to-date answers. This free app syncs across devices and leverages the power of the top AI models from OpenAI, Anthropic, Meta, and more. \n\nFeatures:\n\n· Perplexity Pro Search & Deep Research: Guided AI search for deeper exploration.\n\n· Thread Follow-Ups: Keep the conversation going for a deeper understanding.\n\n· Assistant: Draft emails, schedule appointments, book reservations, and more. \n\n· Perplexity Labs: Bring your reports and projects to life faster than ever before.\n\n· Voice: Instant, up-to-date answers whether you type or say it. \n\n· Trust Built In: Cited sources for every answer.\n\n· Discover: Learn new things from the community.\n\n· Your Library: More than search history, it's a curation of your discoveries.\n\nDownload Perplexity now and continue your journey to better knowledge and understanding.\n\nIn-app Subscriptions:\n\nIf you decide to subscribe to Perplexity Pro, it will be applied to your iTunes account upon confirmation. Subscriptions will automatically renew unless canceled within 24 hours before the end of the current period. You can cancel anytime by visiting the 'Manage Subscription' section of your account. For more information, please refer to our Terms of Service and Privacy Policy.\n\nTerms of Service: https://www.perplexity.ai/tos\nPrivacy Policy: https://www.perplexity.ai/privacy",
-      "trackCensoredName": "Perplexity: AI Agent & Search",
-      "trackViewUrl": "https://apps.apple.com/us/app/perplexity-ai-agent-search/id1668000334?uo=4",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.81935,
+      "averageUserRatingForCurrentVersion": 4.81906,
       "sellerUrl": "https://www.perplexity.ai/iphone",
+      "averageUserRating": 4.81906,
+      "trackCensoredName": "Perplexity: AI Agent & Search",
       "languageCodesISO2A": [
         "SQ",
         "AR",
@@ -524,13 +523,14 @@
         "UZ",
         "VI"
       ],
-      "bundleId": "ai.perplexity.app",
+      "fileSizeBytes": "201956352",
       "formattedPrice": "Free",
-      "fileSizeBytes": "199434240",
-      "averageUserRatingForCurrentVersion": 4.81935,
-      "userRatingCountForCurrentVersion": 526789,
+      "contentAdvisoryRating": "17+",
+      "userRatingCountForCurrentVersion": 529225,
+      "trackViewUrl": "https://apps.apple.com/us/app/perplexity-ai-agent-search/id1668000334?uo=4",
       "trackContentRating": "17+",
-      "userRatingCount": 526789,
+      "bundleId": "ai.perplexity.app",
+      "userRatingCount": 529225,
       "country": "USA"
     }
   ]

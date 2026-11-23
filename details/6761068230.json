@@ -187,7 +187,6 @@
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -322,6 +321,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/04/7d/5e047d63-9254-546a-e8d5-97f4881feaf8/-.png/320x480bb.jpg",
@@ -344,31 +344,26 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/53/4c/f6534ce9-d5fc-7e45-42c9-fe94713bad51/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/53/4c/f6534ce9-d5fc-7e45-42c9-fe94713bad51/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "releaseNotes": "We've made improvements to the Microsoft Events app to enhance your overall event experience. \n\nThis update includes usability enhancements, improved navigation, accessibility improvements, performance optimizations, and bug fixes for a smoother and more reliable experience.",
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
+      "price": 0,
       "genres": [
         "Business"
       ],
-      "price": 0,
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
       "minimumOsVersion": "17.2",
-      "releaseDate": "2026-05-04T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6000"
       ],
-      "trackName": "Microsoft Events",
-      "trackId": 6761068230,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "primaryGenreName": "Business",
-      "primaryGenreId": 6000,
-      "sellerName": "Microsoft Corporation",
       "currentVersionReleaseDate": "2026-11-14T13:08:32Z",
+      "trackId": 6761068230,
+      "trackName": "Microsoft Events",
+      "releaseNotes": "We've made improvements to the Microsoft Events app to enhance your overall event experience. \n\nThis update includes usability enhancements, improved navigation, accessibility improvements, performance optimizations, and bug fixes for a smoother and more reliable experience.",
       "version": "1.1.11",
       "wrapperType": "software",
       "currency": "USD",
       "description": "A single app for everything happening across Microsoft's event calendar — Build, Ignite, and the AI Tour. Whether you're attending in person or streaming from your desk, it keeps all the logistics, content, and connections in one place.  \n\nStay in the loop on what matters most  \n\nReal-time updates on keynotes, product announcements, and demos. Session catalogs you can filter by topic, skill level, or product area. And on-demand access to recordings after the fact.  \n\nBuild your own schedule  \n\nBrowse sessions across Microsoft events and bookmark your favorites. Whatever you're working on, you can put together an agenda that focuses on what matters to you.  \n\nConnect with the community  \n\nMicrosoft events bring together developers, IT pros, architects, business decision-makers, partners, and builders from across the industry. The app helps you connect with speakers, discover what's happening during the event, and keep conversations with fellow attendees going.  \n\nKey features  \n\nCustomize your schedule schedules and bookmark sessions.  \n\nStream live and on demand.  \n\nGet speaker profiles and full session details.  \n\nSee venue maps and wayfinding for in-person events. \n\nJoin community forums.  \n\nAccess recordings and resources after events.",
-      "averageUserRating": 3.42857,
-      "averageUserRatingForCurrentVersion": 3.42857,
+      "averageUserRating": 3.26087,
       "trackCensoredName": "Microsoft Events",
       "languageCodesISO2A": [
         "EN"
@@ -376,11 +371,16 @@
       "fileSizeBytes": "112172032",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "17+",
-      "userRatingCountForCurrentVersion": 21,
+      "userRatingCountForCurrentVersion": 23,
       "trackViewUrl": "https://apps.apple.com/us/app/microsoft-events/id6761068230?uo=4",
       "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 3.26087,
       "bundleId": "com.msevents",
-      "userRatingCount": 21,
+      "sellerName": "Microsoft Corporation",
+      "primaryGenreName": "Business",
+      "primaryGenreId": 6000,
+      "releaseDate": "2026-05-04T07:00:00Z",
+      "userRatingCount": 23,
       "country": "USA"
     }
   ]

@@ -198,7 +198,13 @@
       "userRatingCount": 26
     },
     {
+      "artistViewUrl": "https://apps.apple.com/jp/developer/tadao-yamaoka/id832421013?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -333,14 +339,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/tadao-yamaoka/id832421013?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/18/7f/0e187f2d-1aae-4e8a-6c1a-689c782be30e/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/88/3f/80883f0a-3e96-5950-7bad-a2c71603417b/mzm.dxanzjnm.png/392x696bb.png",
@@ -357,36 +357,31 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/37/0c/7e370c54-90ea-3dee-709d-add79b371332/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png/512x512bb.jpg",
+      "trackCensoredName": "VocalPitchMonitor",
+      "trackViewUrl": "https://apps.apple.com/jp/app/vocalpitchmonitor/id842218231?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.38462,
       "releaseNotes": "- スケール選択画面とカラーピッカー画面が、端末のライト／ダークモードに対応しました。",
       "artistId": 832421013,
-      "artistName": "Tadao Yamaoka",
-      "genres": [
-        "ミュージック",
-        "教育"
-      ],
       "price": 300,
-      "bundleId": "com.TadaoYamaoka.VocalPitchMonitor",
+      "artistName": "Tadao Yamaoka",
       "releaseDate": "2014-03-28T13:28:43Z",
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
+      "sellerName": "Tadao Yamaoka",
       "minimumOsVersion": "17.0",
+      "trackId": 842218231,
+      "trackName": "VocalPitchMonitor",
       "genreIds": [
         "6011",
         "6017"
       ],
-      "trackId": 842218231,
-      "trackName": "VocalPitchMonitor",
       "isVppDeviceBasedLicensingEnabled": true,
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
-      "sellerName": "Tadao Yamaoka",
       "currentVersionReleaseDate": "2026-09-24T05:53:16Z",
       "version": "1.3.2",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "マイクから入力した音声の音程をリアルタイムにグラフにして表示するアプリです。横軸が時間、縦軸が音階になっています。カラオケや楽器の練習に使えます。\n\n【特徴】\n・マイクから入力した音程をリアルタイムに表示\n・C2からB7までの6オクターブを表示\n・表示範囲を自動でスクロール\n・現在の音階を画面上部に文字で表示\n・画面の横回転に対応\n・録音と再生が可能\n・保存/読み込み機能\n・スケールの設定\n・音階ごとに色を設定可能\n\n【使い方】\nマイクから音声を入力してください。音程がリアルタイムに表示されます。\n\n【音程の解析について】\n音声に複数の楽器や和音を含む場合は正しく解析できません。\n\n【録音と再生について】\n録音できるのは3分間だけです。",
-      "trackCensoredName": "VocalPitchMonitor",
-      "trackViewUrl": "https://apps.apple.com/jp/app/vocalpitchmonitor/id842218231?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.38462,
       "averageUserRatingForCurrentVersion": 3.38462,
       "languageCodesISO2A": [
         "EN",
@@ -396,6 +391,11 @@
       "formattedPrice": "¥300",
       "userRatingCountForCurrentVersion": 26,
       "trackContentRating": "4+",
+      "bundleId": "com.TadaoYamaoka.VocalPitchMonitor",
+      "genres": [
+        "ミュージック",
+        "教育"
+      ],
       "userRatingCount": 26,
       "country": "JPN"
     },

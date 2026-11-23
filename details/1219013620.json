@@ -216,14 +216,6 @@
       "userRatingCount": 2767
     },
     {
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/91/31/ef9131e8-03ab-f4bf-17ed-c21f9d0a7b95/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/c3/fd/34c3fdba-9fce-966e-8fba-af212b199e5b/pr_source.png/392x696bb.png",
@@ -242,6 +234,10 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -376,36 +372,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "Thank you for using the Azure app. Our regular updates include performance improvements and bug fixes to make the app faster and more reliable.\n\nPlease reach out to us for any questions, concerns, or feature requests.",
-      "price": 0,
-      "genres": [
-        "Business",
-        "Productivity"
-      ],
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
-      "bundleId": "com.microsoft.azure",
-      "primaryGenreName": "Business",
-      "primaryGenreId": 6000,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6000",
-        "6007"
-      ],
-      "sellerName": "Microsoft Corporation",
-      "releaseDate": "2017-05-09T22:50:43Z",
-      "minimumOsVersion": "16.0",
-      "currentVersionReleaseDate": "2026-09-30T17:15:35Z",
-      "version": "8.1.13",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "The Microsoft Azure app helps you keep track of your resources while on-the-go:\n•\tStay connected to the cloud and check status and critical metrics anytime, anywhere\n•\tStay informed with notifications and alerts about important health issues \n•\tStay in control of your resources and take corrective actions, like starting and stopping VMs and web apps\n\n\n\n\n--------------------\n\nMicrosoft collects data to operate effectively and provide you with the best experiences in our products. This mobile application may collect personal information, for example, the email address used to log in. We do not share this personal information with third-parties without your consent. We do not use your information for marketing purposes.\n\nIf you do not agree with Microsoft collecting this data, please do not log into the application and delete it from your device.",
-      "averageUserRating": 4.77589,
-      "trackCensoredName": "Microsoft Azure",
-      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.77589,
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/05/95/d505958f-1193-a36d-ccb0-94b1c06ec90f/AppIcons-0-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
       "sellerUrl": "http://aka.ms/azureapp",
+      "averageUserRatingForCurrentVersion": 4.7762,
       "languageCodesISO2A": [
         "CS",
         "NL",
@@ -428,11 +400,39 @@
       ],
       "fileSizeBytes": "118666240",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2820,
+      "userRatingCountForCurrentVersion": 2824,
       "trackContentRating": "4+",
+      "releaseNotes": "Thank you for using the Azure app. Our regular updates include performance improvements and bug fixes to make the app faster and more reliable.\n\nPlease reach out to us for any questions, concerns, or feature requests.",
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
+      "genres": [
+        "Business",
+        "Productivity"
+      ],
+      "price": 0,
+      "releaseDate": "2017-05-09T22:50:43Z",
+      "bundleId": "com.microsoft.azure",
+      "genreIds": [
+        "6000",
+        "6007"
+      ],
+      "minimumOsVersion": "16.0",
+      "primaryGenreName": "Business",
+      "primaryGenreId": 6000,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Microsoft Corporation",
       "trackId": 1219013620,
       "trackName": "Microsoft Azure",
-      "userRatingCount": 2820,
+      "currentVersionReleaseDate": "2026-09-30T17:15:35Z",
+      "version": "8.1.13",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "The Microsoft Azure app helps you keep track of your resources while on-the-go:\n•\tStay connected to the cloud and check status and critical metrics anytime, anywhere\n•\tStay informed with notifications and alerts about important health issues \n•\tStay in control of your resources and take corrective actions, like starting and stopping VMs and web apps\n\n\n\n\n--------------------\n\nMicrosoft collects data to operate effectively and provide you with the best experiences in our products. This mobile application may collect personal information, for example, the email address used to log in. We do not share this personal information with third-parties without your consent. We do not use your information for marketing purposes.\n\nIf you do not agree with Microsoft collecting this data, please do not log into the application and delete it from your device.",
+      "trackCensoredName": "Microsoft Azure",
+      "trackViewUrl": "https://apps.apple.com/us/app/microsoft-azure/id1219013620?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.7762,
+      "userRatingCount": 2824,
       "country": "USA"
     }
   ]

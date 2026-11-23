@@ -227,6 +227,9 @@
       "userRatingCount": 846
     },
     {
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E6%B7%AE-%E5%AE%8B/id910042539?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e9/48/3d/e9483d9f-7740-8a77-eb6f-99e045f3a748/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e9/48/3d/e9483d9f-7740-8a77-eb6f-99e045f3a748/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/fd/ac/51/fdac518e-df41-d304-b054-9a6050d115f2/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/98/6d/e5/986de583-0715-0d94-4c3b-2a1cd5644f49/pr_source.png/392x696bb.png",
@@ -240,6 +243,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e9/48/3d/e9483d9f-7740-8a77-eb6f-99e045f3a748/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPad2Wifi-iPad2Wifi",
         "iPad23G-iPad23G",
@@ -416,13 +422,11 @@
         "偶尔/轻微的色情内容或裸露"
       ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E6%B7%AE-%E5%AE%8B/id910042539?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e9/48/3d/e9483d9f-7740-8a77-eb6f-99e045f3a748/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e9/48/3d/e9483d9f-7740-8a77-eb6f-99e045f3a748/AppIcon-0-1x_U007emarketing-0-85-220-0-7.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
       "averageUserRatingForCurrentVersion": 2.91873,
+      "averageUserRating": 2.91873,
+      "trackCensoredName": "CNU - 顶尖视觉精选",
+      "trackViewUrl": "https://apps.apple.com/cn/app/cnu-%E9%A1%B6%E5%B0%96%E8%A7%86%E8%A7%89%E7%B2%BE%E9%80%89/id1080235640?uo=4",
+      "contentAdvisoryRating": "12+",
       "sellerUrl": "http://www.cnu.cc",
       "languageCodesISO2A": [
         "EN"
@@ -434,7 +438,12 @@
       "releaseNotes": "修正个人主页获赞数的问题",
       "artistId": 910042539,
       "artistName": "淮 宋",
-      "price": 28,
+      "genres": [
+        "社交",
+        "摄影与录像"
+      ],
+      "bundleId": "cc.cnu.swift.CNU",
+      "releaseDate": "2016-02-17T02:04:57Z",
       "minimumOsVersion": "9.0",
       "genreIds": [
         "6005",
@@ -442,25 +451,16 @@
       ],
       "primaryGenreName": "Social Networking",
       "primaryGenreId": 6005,
-      "trackId": 1080235640,
-      "trackName": "CNU - 顶尖视觉精选",
-      "releaseDate": "2016-02-17T02:04:57Z",
       "sellerName": "淮 宋",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2020-01-13T17:02:52Z",
       "version": "3.0.12",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "CNU视觉联盟一直以高质量、高标准、高逼格为宗旨，打造业内最顶尖的视觉交流平台。\n目前汇集众多顶尖的视觉艺术家，希望通过凝聚社群的力量，传播优秀视觉文化，开拓大众审美视野。",
-      "trackCensoredName": "CNU - 顶尖视觉精选",
-      "trackViewUrl": "https://apps.apple.com/cn/app/cnu-%E9%A1%B6%E5%B0%96%E8%A7%86%E8%A7%89%E7%B2%BE%E9%80%89/id1080235640?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 2.91873,
-      "currentVersionReleaseDate": "2020-01-13T17:02:52Z",
-      "bundleId": "cc.cnu.swift.CNU",
-      "genres": [
-        "社交",
-        "摄影与录像"
-      ],
+      "trackName": "CNU - 顶尖视觉精选",
+      "trackId": 1080235640,
+      "price": 28,
       "userRatingCount": 849,
       "country": "CHN"
     }

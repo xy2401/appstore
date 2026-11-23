@@ -3,6 +3,9 @@
   "results": [
     {
       "isGameCenterEnabled": false,
+      "advisories": [
+        "Frequent/Intense Contests"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -130,12 +133,14 @@
         "iPadAir11M4-iPadAir11M4",
         "iPadAir11M4Cellular-iPadAir11M4Cellular",
         "iPadAir13M4-iPadAir13M4",
-        "iPadAir13M4Cellular-iPadAir13M4Cellular"
+        "iPadAir13M4Cellular-iPadAir13M4Cellular",
+        "iPhone18Pro-iPhone18Pro",
+        "iPhone18ProMax-iPhone18ProMax",
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/12/fc/c512fca4-1947-13b2-29d9-4a4e10457b62/iPhone_13__U0026_14_-_7.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/37/91/e33791ae-ea3e-d10e-a7fc-07c29cd062c9/2.png/320x480bb.jpg",
@@ -149,22 +154,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/f7/5b/1af75b4d-0c0a-4a75-b5bc-808b88386626/iPad_Pro_12.9__-_7.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/83/32/fe8332fa-8c06-4dee-05df-3eecc85aa8b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/a2/12/79a212c7-abc6-17d3-4c2c-b13c7befaa6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/a2/12/79a212c7-abc6-17d3-4c2c-b13c7befaa6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/a2/12/79a212c7-abc6-17d3-4c2c-b13c7befaa6b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/auctions/id1839839232?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/83/32/fe8332fa-8c06-4dee-05df-3eecc85aa8b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/83/32/fe8332fa-8c06-4dee-05df-3eecc85aa8b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "advisories": [
-        "Frequent/Intense Contests"
+      "features": [
+        "iosUniversal"
       ],
-      "minimumOsVersion": "16.4",
-      "sellerUrl": "https://govauctions.com",
-      "languageCodesISO2A": [
-        "EN"
-      ],
-      "fileSizeBytes": "93317120",
-      "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 12970,
-      "trackContentRating": "12+",
       "artistId": 1839839232,
       "artistName": "Auctions",
       "genres": [
@@ -173,29 +169,38 @@
       ],
       "price": 0,
       "bundleId": "com.GovAuctions.GovAuctionsMobile",
+      "isVppDeviceBasedLicensingEnabled": true,
       "releaseDate": "2025-09-26T07:00:00Z",
-      "releaseNotes": "We've made improvements to keep being the #1 way to shop gov and retailer surplus. Stay tuned for more exciting improvements coming soon. Need help? Reach out to our friendly 24/7 support!",
-      "currentVersionReleaseDate": "2026-08-22T19:32:43Z",
-      "trackId": 6752552771,
-      "trackName": "GovAuctions.com - Shop Surplus",
-      "sellerName": "Auctions LLC",
+      "minimumOsVersion": "16.4",
       "primaryGenreName": "Shopping",
       "primaryGenreId": 6024,
       "genreIds": [
         "6024",
         "6016"
       ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "7.13.16",
+      "trackId": 6752552771,
+      "trackName": "GovAuctions.com - Shop Surplus",
+      "currentVersionReleaseDate": "2026-11-19T05:31:31Z",
+      "releaseNotes": "We've made improvements to keep being the #1 way to shop gov and retailer surplus. Stay tuned for more exciting improvements coming soon. Need help? Reach out to our friendly 24/7 support!",
+      "version": "7.38.8",
       "wrapperType": "software",
       "currency": "USD",
       "description": "GovAuctions.com is the #1 app to shop surplus and so much more. We're a helpful company that turns bulk Government and retail surplus into single-unit listings that you can bid on for up to 99% off! Bid on brand-new surplus at a fraction of retail value with free shipping and easy free returns on all shipped orders.\n\nSee why so many people love GovAuctions and try it for yourself today. Easily explore and bid on thousands of daily auctions, all starting at $0 with zero reserves!\n\nWhy you’ll love the app:\n• Safe and secure access to bidding\n• Thousands of daily auctions, 15+ types\n• Auctions start at $0 with no reserves\n• Discover Government and retail surplus from brands you love\n\nAnd everything else you'll love:\n• Free and fast USA shipping\n• Friendly 24/7 customer support\n• SSL-secured payments\n\nDownload and start bidding today. Terms of Use and Privacy Policy apply. \n\nGovAuctions.com is a helpful private company on a mission to make Government and retailer surplus accessible to everyone through single-unit listings. We are not the Government, nor affiliated or endorsed in any way by the United States Government or any other state, local, international or foreign government. \n\n¹ '$50 Free Credit' only valid as a discount on first purchase of credit pack, eg reducing an $80 pack to just $30. Offer valid while displayed on the app store page.\n² As advertised on respective news site. Logos are property of their respective owners.\n³ Illustrated 'Sold' prices represent final auction costs paid by winners, on GovAuctions or affiliated sites. Price includes full final sales price and all associated costs, including credits.",
-      "averageUserRating": 4.7633,
-      "averageUserRatingForCurrentVersion": 4.7633,
+      "averageUserRatingForCurrentVersion": 4.80607,
+      "sellerUrl": "https://govauctions.com",
+      "averageUserRating": 4.80607,
       "trackCensoredName": "GovAuctions.com - Shop Surplus",
-      "trackViewUrl": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771?uo=4",
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "fileSizeBytes": "123438080",
+      "formattedPrice": "Free",
       "contentAdvisoryRating": "12+",
-      "userRatingCount": 12970,
+      "userRatingCountForCurrentVersion": 34447,
+      "trackViewUrl": "https://apps.apple.com/us/app/govauctions-com-shop-surplus/id6752552771?uo=4",
+      "trackContentRating": "12+",
+      "sellerName": "Auctions LLC",
+      "userRatingCount": 34447,
       "country": "USA"
     }
   ]

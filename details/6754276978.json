@@ -5,8 +5,6 @@
       "artistViewUrl": "https://apps.apple.com/de/developer/synium-software-gmbh/id284959715?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/4f/13/6a4f13a0-76a4-94f5-fa8b-3817cc450f24/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/4f/13/6a4f13a0-76a4-94f5-fa8b-3817cc450f24/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/4f/13/6a4f13a0-76a4-94f5-fa8b-3817cc450f24/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/9a/c5/979ac59f-486e-5477-f761-ba6206e9affa/iPhone_01.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/03/3a/a3033a1d-0127-22d0-aebb-032ad1d00cdd/iPhone_02.jpg/320x480bb.jpg",
@@ -32,6 +30,12 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/c1/0e/3cc10e48-193f-6924-f02b-4fb6b1ce9ca6/iPad_10.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/4f/13/6a4f13a0-76a4-94f5-fa8b-3817cc450f24/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -168,15 +172,6 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "trackViewUrl": "https://apps.apple.com/de/app/logoist-6-grafikdesign/id6754276978?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.74193,
-      "trackCensoredName": "Logoist 6 – Grafikdesign",
-      "averageUserRatingForCurrentVersion": 4.74193,
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -191,7 +186,14 @@
       "formattedPrice": "39,99 €",
       "userRatingCountForCurrentVersion": 31,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.74193,
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "Logoist 6 – Grafikdesign",
+      "trackViewUrl": "https://apps.apple.com/de/app/logoist-6-grafikdesign/id6754276978?uo=4",
+      "averageUserRating": 4.74193,
       "sellerUrl": "https://www.syniumsoftware.com/de/logoist",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "- Kleineres Problem mit der Benutzeroberfläche von VectorAI beseitigt\n- Startfenster für kleinere Bildschirme angepasst\n- Problem bei der Auswahl von Filtern für leere Gruppen behoben",
       "artistId": 284959715,
       "artistName": "Synium Software GmbH",
       "genres": [
@@ -200,20 +202,18 @@
       ],
       "price": 39.99,
       "bundleId": "com.syniumsoftware.logoist6",
-      "trackId": 6754276978,
-      "trackName": "Logoist 6 – Grafikdesign",
-      "minimumOsVersion": "18.0",
       "releaseDate": "2026-05-20T07:00:00Z",
       "genreIds": [
         "6027",
         "6007"
       ],
+      "minimumOsVersion": "18.0",
+      "currentVersionReleaseDate": "2026-06-10T12:42:33Z",
+      "trackId": 6754276978,
+      "trackName": "Logoist 6 – Grafikdesign",
       "primaryGenreName": "Graphics & Design",
       "primaryGenreId": 6027,
       "sellerName": "Synium Software GmbH",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-06-10T12:42:33Z",
-      "releaseNotes": "- Kleineres Problem mit der Benutzeroberfläche von VectorAI beseitigt\n- Startfenster für kleinere Bildschirme angepasst\n- Problem bei der Auswahl von Filtern für leere Gruppen behoben",
       "version": "6.0.1",
       "wrapperType": "software",
       "currency": "EUR",

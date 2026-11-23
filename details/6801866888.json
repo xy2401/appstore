@@ -2,9 +2,13 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/jp/developer/hyunwoo-lee/id6791167449?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/83/ce/4383ceca-9646-54d3-690a-9de0688f7128/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/83/ce/4383ceca-9646-54d3-690a-9de0688f7128/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/76/54/3f76543c-35c2-a9b9-cea8-6b4461994dea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f0/01/d0/f001d0d0-7f32-3936-3ec8-707c1c9d9dcb/01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/e4/0f/62e40fb2-9c94-faff-d470-be2942ee99a9/02.png/320x480bb.jpg",
@@ -14,7 +18,17 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/ff/00/98ff004f-8520-3a9c-75d1-10d39704a996/06.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/ec/60/c3ec60fb-fc91-df6f-2fa6-c8b1e10d07d1/07.png/320x480bb.jpg"
       ],
-      "isGameCenterEnabled": false,
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/aa/99/16aa9902-49ea-3619-95e2-7576847e3735/01-home.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/9d/d5/0b9dd545-8b41-ca71-c4c6-f4cb4ae267ad/02-detail.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/66/99/3a6699e0-e8e0-fdec-da23-dcdb939683d3/03-catalog.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/09/29/38092921-1e85-b86b-b0a0-2594753aa5ce/04-report.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/c6/32/21c63282-ade7-20fa-eb92-0104d9e5e442/05-settings.png/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/76/54/3f76543c-35c2-a9b9-cea8-6b4461994dea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/76/54/3f76543c-35c2-a9b9-cea8-6b4461994dea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/hyunwoo-lee/id6791167449?uo=4",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -149,24 +163,29 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/aa/99/16aa9902-49ea-3619-95e2-7576847e3735/01-home.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/9d/d5/0b9dd545-8b41-ca71-c4c6-f4cb4ae267ad/02-detail.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/66/99/3a6699e0-e8e0-fdec-da23-dcdb939683d3/03-catalog.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/09/29/38092921-1e85-b86b-b0a0-2594753aa5ce/04-report.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/c6/32/21c63282-ade7-20fa-eb92-0104d9e5e442/05-settings.png/360x480bb.jpg"
+      "releaseNotes": "設定で「予定日の表示」をオンにすると、最後の記録日に通知基準日数を足した予定日が、項目の詳細と「辞典」のカレンダーに薄く表示されます。予定日を過ぎると少し赤みがかって「遅れ」と表示され、この表示は「過ぎた予定日を表示」でオフにできます。\n「設定」が「表示」「記録」「通知」「基準日・予定日」「データ・同期」「ヘルプ・情報」のグループに整理され、タップして開けるようになりました。一番下には「レビューを書く」も加わりました。\n初めてインストールすると、最初の記録を自分で残しながら、ホーム・詳細・辞典・レポート・設定をひととおり巡るガイドが表示されます。「ヘルプ・情報」の「チュートリアルをもう一度見る」でいつでも見直せます。",
+      "price": 700,
+      "genres": [
+        "仕事効率化",
+        "ユーティリティ"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/83/ce/4383ceca-9646-54d3-690a-9de0688f7128/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
+      "artistId": 6791167449,
+      "artistName": "HyunWoo Lee",
+      "releaseDate": "2026-08-20T07:00:00Z",
+      "genreIds": [
+        "6007",
+        "6002"
       ],
+      "sellerName": "HyunWoo Lee",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "version": "5.1.9",
+      "wrapperType": "software",
+      "currency": "JPY",
+      "description": "やることを管理しないでください。やった日だけ覚えておけば十分です。\n\n「シーツ、最後に洗ったのはいつだっけ？」\n「浄水器のフィルター、いつ替えた？」\n「実家に電話したの、いつだった？」\n\nどうしても思い出せない、そんなことがあります。いつだったっけ は、それをやった日付だけを記録します。\n目標も、通知の嵐も、チェックリストもありません。タップして今日を記録すれば、それで終わりです。\n\n■ どれくらい経ったか、ひと目で\n項目ごとに、最後にやった日から何日経ったかを表示します。\n長く放っておいたものほど目立ちます。\n\n■ 間隔がそのまま見える記録\n点と点の距離が、実際の日付の間隔です。\nよくやっていた時期は詰まって見え、しばらくやらなかった期間は広く空いて見えます。\n\n■ 写真とメモ\n記録ごとに写真を最大10枚と短いメモを残せます。\n「あのときどうだったっけ」まで残ります。\n\n■ ウィジェットとロック画面\nホーム画面のウィジェットで遅れているものを確認し、アプリを開かずに記録できます。\nロック画面から直接記録することもできます。（iOS 16.4以降）\n\n■ 一日のしめくくり通知\n希望すれば、夜に一度「今日は何をしましたか？」と尋ねます。初期設定ではオフです。\n\n■ すべて端末の中で\nアカウントも、サーバーも、広告もありません。記録は端末にだけ保存されます。\nバックアップファイルを自分で書き出し・読み込みでき、iCloudにも自動で控えを置くので、\n機種変更やアプリの入れ直しをしても元に戻せます。\n\n■ 買い切り\n一度買えばすべての機能が使えます。アプリ内課金も、サブスクも、広告もありません。",
+      "averageUserRating": 5,
       "trackCensoredName": "いつだったっけ",
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%81%84%E3%81%A4%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%A3%E3%81%91/id6801866888?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 0,
       "languageCodesISO2A": [
         "AR",
         "DA",
@@ -189,38 +208,19 @@
         "TR",
         "VI"
       ],
-      "fileSizeBytes": "36583424",
-      "formattedPrice": "¥840",
-      "userRatingCountForCurrentVersion": 0,
+      "fileSizeBytes": "36669440",
+      "formattedPrice": "¥700",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 1,
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%81%84%E3%81%A4%E3%81%A0%E3%81%A3%E3%81%9F%E3%81%A3%E3%81%91/id6801866888?uo=4",
       "trackContentRating": "4+",
-      "artistId": 6791167449,
-      "artistName": "HyunWoo Lee",
-      "genreIds": [
-        "6007",
-        "6002"
-      ],
-      "minimumOsVersion": "15.0",
-      "releaseDate": "2026-08-20T07:00:00Z",
-      "sellerName": "HyunWoo Lee",
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "trackName": "いつだったっけ",
-      "trackId": 6801866888,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-09T02:47:08Z",
-      "releaseNotes": "時刻を決めていない記録に「時刻不明」と表示されなくなりました。項目の詳細の「カレンダー表示」では、どの日付をタップしても経過時間が表示されます。\nホームの入力バーと「別の日付を追加」で、時刻なしでも同じ日を複数回記録できます。メモの入力欄は下線1本になり、入力すると10行まで広がります。\n「アルバム」ではメモが日付の上に表示され、文字が見やすくなりました。長い項目名は詳細ですべて表示されます。「バックアップを作成」に、同期とは別に保存されるファイルであるという案内を追加しました。アプリがデンマーク語・スウェーデン語・ノルウェー語・マレー語・ロシア語にも対応しました。",
-      "version": "5.1.6",
-      "wrapperType": "software",
-      "currency": "JPY",
-      "description": "やることを管理しないでください。やった日だけ覚えておけば十分です。\n\n「シーツ、最後に洗ったのはいつだっけ？」\n「浄水器のフィルター、いつ替えた？」\n「実家に電話したの、いつだった？」\n\nどうしても思い出せない、そんなことがあります。いつだったっけ は、それをやった日付だけを記録します。\n目標も、通知の嵐も、チェックリストもありません。タップして今日を記録すれば、それで終わりです。\n\n■ どれくらい経ったか、ひと目で\n項目ごとに、最後にやった日から何日経ったかを表示します。\n長く放っておいたものほど目立ちます。\n\n■ 間隔がそのまま見える記録\n点と点の距離が、実際の日付の間隔です。\nよくやっていた時期は詰まって見え、しばらくやらなかった期間は広く空いて見えます。\n\n■ 写真とメモ\n記録ごとに写真を最大10枚と短いメモを残せます。\n「あのときどうだったっけ」まで残ります。\n\n■ ウィジェットとロック画面\nホーム画面のウィジェットで遅れているものを確認し、アプリを開かずに記録できます。\nロック画面から直接記録することもできます。（iOS 16.4以降）\n\n■ 一日のしめくくり通知\n希望すれば、夜に一度「今日は何をしましたか？」と尋ねます。初期設定ではオフです。\n\n■ すべて端末の中で\nアカウントも、サーバーも、広告もありません。記録は端末にだけ保存されます。\nバックアップファイルを自分で書き出し・読み込みでき、iCloudにも自動で控えを置くので、\n機種変更やアプリの入れ直しをしても元に戻せます。\n\n■ 買い切り\n一度買えばすべての機能が使えます。アプリ内課金も、サブスクも、広告もありません。",
+      "averageUserRatingForCurrentVersion": 5,
       "bundleId": "com.asllasoft.whenDidi",
-      "averageUserRatingForCurrentVersion": 0,
-      "genres": [
-        "仕事効率化",
-        "ユーティリティ"
-      ],
-      "price": 840,
-      "userRatingCount": 0,
+      "trackId": 6801866888,
+      "trackName": "いつだったっけ",
+      "currentVersionReleaseDate": "2026-11-16T20:14:16Z",
+      "minimumOsVersion": "15.0",
+      "userRatingCount": 1,
       "country": "JPN"
     }
   ]

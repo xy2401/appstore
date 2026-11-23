@@ -2,10 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/diego-finocchiaro/id1677856911?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/0c/a7/c60ca798-3ee0-e84f-4aac-51fb02077b81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/0c/a7/c60ca798-3ee0-e84f-4aac-51fb02077b81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -140,7 +138,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/52/71/89527165-e0ee-a3df-0505-acd785a46c39/0x0ss__U00285_U0029.png/392x696bb.png",
@@ -158,34 +158,29 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/0c/a7/c60ca798-3ee0-e84f-4aac-51fb02077b81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 5,
-      "trackCensoredName": "MoyennesED Sans Pubs",
-      "trackViewUrl": "https://apps.apple.com/fr/app/moyennesed-sans-pubs/id6739073850?uo=4",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/diego-finocchiaro/id1677856911?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/0c/a7/c60ca798-3ee0-e84f-4aac-51fb02077b81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/0c/a7/c60ca798-3ee0-e84f-4aac-51fb02077b81/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "price": 2.99,
       "genres": [
         "Éducation"
       ],
-      "artistName": "Diego Finocchiaro",
       "artistId": 1677856911,
-      "releaseDate": "2024-12-09T08:00:00Z",
+      "artistName": "Diego Finocchiaro",
       "minimumOsVersion": "16.4",
+      "sellerName": "Diego Finocchiaro",
+      "bundleId": "me.diegof.moyennesed-no-ads",
       "primaryGenreName": "Education",
       "primaryGenreId": 6017,
-      "sellerName": "Diego Finocchiaro",
-      "genreIds": [
-        "6017"
-      ],
+      "trackId": 6739073850,
+      "trackName": "MoyennesED Sans Pubs",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-06T17:03:20Z",
+      "releaseDate": "2024-12-09T08:00:00Z",
       "releaseNotes": "Améliorations graphiques, problème empêchant d'envoyer des signalements de bugs réglé.",
       "version": "4.0.28",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Tout comme MoyennesED, mais sans pubs !",
-      "bundleId": "me.diegof.moyennesed-no-ads",
       "sellerUrl": "https://moyennesed.dfino.dev",
       "languageCodesISO2A": [
         "EN"
@@ -195,9 +190,14 @@
       "userRatingCountForCurrentVersion": 3,
       "trackContentRating": "4+",
       "averageUserRatingForCurrentVersion": 5,
-      "price": 2.99,
-      "trackName": "MoyennesED Sans Pubs",
-      "trackId": 6739073850,
+      "averageUserRating": 5,
+      "trackCensoredName": "MoyennesED Sans Pubs",
+      "trackViewUrl": "https://apps.apple.com/fr/app/moyennesed-sans-pubs/id6739073850?uo=4",
+      "contentAdvisoryRating": "4+",
+      "currentVersionReleaseDate": "2026-11-06T17:03:20Z",
+      "genreIds": [
+        "6017"
+      ],
       "userRatingCount": 3,
       "country": "FRA"
     }

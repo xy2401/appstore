@@ -186,7 +186,6 @@
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -322,6 +321,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/89/3f/29893f3c-914f-1e33-ff08-d040291cad2f/Simulator_Screenshot_-_iPhone_17_Pro_Max_-_2025-12-15_at_16.42.42.png/320x480bb.jpg",
@@ -340,41 +340,41 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/89/4f/3b894f2d-c092-1a3f-a474-dde67f92199d/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/89/4f/3b894f2d-c092-1a3f-a474-dde67f92199d/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "releaseNotes": "Performance & .net 10 patches",
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
+      "price": 0,
       "genres": [
         "Utilities"
       ],
-      "price": 0,
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
       "minimumOsVersion": "18.0",
-      "releaseDate": "2026-03-17T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6002"
       ],
-      "trackName": "Microsoft Cloud Switcher",
-      "trackId": 6752790990,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Microsoft Corporation",
       "currentVersionReleaseDate": "2026-10-01T11:58:57Z",
+      "trackId": 6752790990,
+      "trackName": "Microsoft Cloud Switcher",
+      "releaseNotes": "Performance & .net 10 patches",
       "version": "1.6",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Microsoft Cloud Switcher allows users to pre-configure the target cloud for Microsoft 365 apps installed on the device. It allows switching between the Public Cloud, the Microsoft 365 Bleu Cloud, and the Microsoft 365 Delos Cloud. This app is for customers of the Microsoft 365 Bleu and Delos national partner clouds only. It is not intended for users of Microsoft consumer online services or other clouds. If you are unsure about the implications of switching, please contact your IT Administrator before making any changes.",
-      "averageUserRating": 0,
-      "averageUserRatingForCurrentVersion": 0,
+      "averageUserRating": 5,
       "trackCensoredName": "Microsoft Cloud Switcher",
       "languageCodesISO2A": [],
       "fileSizeBytes": "60133376",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 0,
+      "userRatingCountForCurrentVersion": 1,
       "trackViewUrl": "https://apps.apple.com/us/app/microsoft-cloud-switcher/id6752790990?uo=4",
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 5,
       "bundleId": "com.microsoft.cloudswitcher",
-      "userRatingCount": 0,
+      "sellerName": "Microsoft Corporation",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "releaseDate": "2026-03-17T07:00:00Z",
+      "userRatingCount": 1,
       "country": "USA"
     }
   ]

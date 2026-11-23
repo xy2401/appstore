@@ -196,8 +196,6 @@
       "artistViewUrl": "https://apps.apple.com/de/developer/appmosaic-com/id301672819?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/a1/3e/4ba13e82-813c-dbb8-2d53-43901bcd9387/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/a1/3e/4ba13e82-813c-dbb8-2d53-43901bcd9387/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/a1/3e/4ba13e82-813c-dbb8-2d53-43901bcd9387/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/68/2d/7c/682d7cdb-9f11-34cf-39d5-7087ec7763af/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ca/3d/06/ca3d0628-0374-423b-1b9f-ba505ebbd588/pr_source.png/392x696bb.png"
@@ -207,6 +205,12 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/81/95/47/8195476e-cd11-7647-875e-7d2a75ceff9b/pr_source.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/a1/3e/4ba13e82-813c-dbb8-2d53-43901bcd9387/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -342,15 +346,6 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "trackViewUrl": "https://apps.apple.com/de/app/camera-remote-watch/id1348597095?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 2,
-      "trackCensoredName": "Camera Remote Watch",
-      "averageUserRatingForCurrentVersion": 2,
       "languageCodesISO2A": [
         "EN"
       ],
@@ -358,7 +353,14 @@
       "formattedPrice": "2,99 €",
       "userRatingCountForCurrentVersion": 6,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 2,
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "Camera Remote Watch",
+      "trackViewUrl": "https://apps.apple.com/de/app/camera-remote-watch/id1348597095?uo=4",
+      "averageUserRating": 2,
       "sellerUrl": "http://www.appmosaic.com/",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "Please watch the video and read the FAQ:\nhttp://www.CameraRemoteWatch.com/faq/\nThe \"Sync\" step, shown in the video, is very important. Don't skip it and make sure that the watch app Camera Remote Watch is closed during the Sync.",
       "artistId": 301672819,
       "artistName": "AppMosaic.com",
       "genres": [
@@ -367,20 +369,18 @@
       ],
       "price": 2.99,
       "bundleId": "com.appmosaic.CameraWatch",
-      "trackId": 1348597095,
-      "trackName": "Camera Remote Watch",
-      "minimumOsVersion": "15.6",
       "releaseDate": "2018-02-21T01:52:18Z",
       "genreIds": [
         "6008",
         "6007"
       ],
+      "minimumOsVersion": "15.6",
+      "currentVersionReleaseDate": "2026-09-03T15:55:26Z",
+      "trackId": 1348597095,
+      "trackName": "Camera Remote Watch",
       "primaryGenreName": "Photo & Video",
       "primaryGenreId": 6008,
       "sellerName": "Guenter Wolf",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-09-03T15:55:26Z",
-      "releaseNotes": "Please watch the video and read the FAQ:\nhttp://www.CameraRemoteWatch.com/faq/\nThe \"Sync\" step, shown in the video, is very important. Don't skip it and make sure that the watch app Camera Remote Watch is closed during the Sync.",
       "version": "1.1.0",
       "wrapperType": "software",
       "currency": "EUR",

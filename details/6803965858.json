@@ -2,10 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/pascal-hartmann/id1859422081?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/b6/ed/e6b6edfa-6242-d25e-074d-62c81d06ad1f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/b6/ed/e6b6edfa-6242-d25e-074d-62c81d06ad1f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -141,7 +139,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/2c/41/412c416d-b63e-35f0-3ed7-61c472679389/01-operations.jpg/320x480bb.jpg",
@@ -154,49 +154,49 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/cc/55/14cc55be-5391-8359-b901-40006ea9cf4c/03-report.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/b6/ed/e6b6edfa-6242-d25e-074d-62c81d06ad1f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 0,
-      "trackCensoredName": "BankGest",
-      "trackViewUrl": "https://apps.apple.com/fr/app/bankgest/id6803965858?uo=4",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/pascal-hartmann/id1859422081?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "price": 14.99,
       "genres": [
         "Finance"
       ],
-      "artistName": "Pascal Hartmann",
       "artistId": 1859422081,
-      "releaseDate": "2026-09-02T07:00:00Z",
+      "artistName": "Pascal Hartmann",
       "minimumOsVersion": "18.0",
+      "sellerName": "Pascal Hartmann",
+      "bundleId": "com.pashartsoftware.bankgest",
       "primaryGenreName": "Finance",
       "primaryGenreId": 6015,
-      "sellerName": "Pascal Hartmann",
-      "genreIds": [
-        "6015"
-      ],
+      "trackId": 6803965858,
+      "trackName": "BankGest",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-15T19:02:43Z",
-      "releaseNotes": "• Échéancier pour les opérations récurrentes et solde prévisionnel.\n• Prévisions dans les rapports et export PDF ou CSV.\n• Catégorisation et rapprochement des échéances en option lors des imports OFX.\n• Aperçu des imports plus rapide et doublons mieux présentés.\n• Amélioration des performances, du suivi iCloud et de l’affichage des rapports.",
-      "version": "1.2",
+      "releaseDate": "2026-09-02T07:00:00Z",
+      "releaseNotes": "• Choix de la source des données lors de la configuration de la synchronisation iCloud.\n• Copie des données locales vers iCloud mieux sécurisée, avec sauvegardes automatiques.\n• Messages d’état de la synchronisation iCloud plus clairs.\n• Test réussi de BankGest dans le simulateur iPhone Duo.",
+      "version": "1.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "BankGest simplifie la gestion des finances personnelles sur iPhone, iPad et Mac.\n\nComptes courants, comptes d’épargne et autres comptes sont réunis au même endroit. Les mouvements peuvent être saisis, organisés et catégorisés, avec ventilation des montants entre plusieurs catégories et suivi des soldes.\n\nLes rapports permettent d’analyser les recettes et les dépenses, d’explorer les catégories et sous-catégories jusqu’au détail des mouvements, et de suivre l’évolution des soldes.\n\nPrincipales fonctionnalités :\n\n• Import de mouvements depuis des fichiers OFX et QIF\n• Export des données financières\n• Création et restauration d’archives locales\n• Recherche, filtrage et tri des mouvements\n• Annulation et rétablissement des modifications\n• Synchronisation optionnelle entre iPhone, iPad et Mac via une base iCloud privée\n\nLes données sont stockées localement. La synchronisation iCloud optionnelle utilise la base privée associée au compte Apple.\n\nAucun compte supplémentaire à créer. Aucun abonnement.\n\nUne même licence pour iPhone, iPad et Mac.",
-      "bundleId": "com.pashartsoftware.bankgest",
       "sellerUrl": "http://pashartsoftware.com/bankgest/",
       "languageCodesISO2A": [
         "EN",
         "FR",
         "DE"
       ],
-      "fileSizeBytes": "9701376",
+      "fileSizeBytes": "9803776",
       "formattedPrice": "14,99 €",
       "userRatingCountForCurrentVersion": 0,
       "trackContentRating": "4+",
       "averageUserRatingForCurrentVersion": 0,
-      "price": 14.99,
-      "trackName": "BankGest",
-      "trackId": 6803965858,
+      "averageUserRating": 0,
+      "trackCensoredName": "BankGest",
+      "trackViewUrl": "https://apps.apple.com/fr/app/bankgest/id6803965858?uo=4",
+      "contentAdvisoryRating": "4+",
+      "currentVersionReleaseDate": "2026-11-20T00:15:02Z",
+      "genreIds": [
+        "6015"
+      ],
       "userRatingCount": 0,
       "country": "FRA"
     }

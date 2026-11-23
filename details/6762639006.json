@@ -2,9 +2,9 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [
-        "iosUniversal"
-      ],
+      "artistViewUrl": "https://apps.apple.com/gb/developer/little-app-company/id406182284?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/5f/e3/fc5fe3c2-1d90-f4c9-0254-df7114e6f6c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/5f/e3/fc5fe3c2-1d90-f4c9-0254-df7114e6f6c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/34/79/7c3479fc-74f4-0a18-4bae-78f02ef699b9/IMG_4086.PNG/320x480bb.jpg",
@@ -26,9 +26,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/5f/e3/fc5fe3c2-1d90-f4c9-0254-df7114e6f6c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/little-app-company/id406182284?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/5f/e3/fc5fe3c2-1d90-f4c9-0254-df7114e6f6c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/5f/e3/fc5fe3c2-1d90-f4c9-0254-df7114e6f6c2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -165,9 +162,12 @@
       ],
       "advisories": [],
       "kind": "software",
-      "bundleId": "uk.co.gassafeguide.gastest",
-      "sellerUrl": "http://up1bcalc.co.uk",
-      "averageUserRatingForCurrentVersion": 5,
+      "features": [
+        "iosUniversal"
+      ],
+      "trackCensoredName": "UP/1B Calculator",
+      "trackViewUrl": "https://apps.apple.com/gb/app/up-1b-calculator/id6762639006?uo=4",
+      "contentAdvisoryRating": "4+",
       "languageCodesISO2A": [
         "EN"
       ],
@@ -175,31 +175,31 @@
       "formattedPrice": "£8.99",
       "userRatingCountForCurrentVersion": 6,
       "trackContentRating": "4+",
-      "trackCensoredName": "UP/1B Calculator",
-      "trackViewUrl": "https://apps.apple.com/gb/app/up-1b-calculator/id6762639006?uo=4",
-      "contentAdvisoryRating": "4+",
+      "sellerUrl": "http://up1bcalc.co.uk",
       "averageUserRating": 5,
-      "price": 8.99,
+      "averageUserRatingForCurrentVersion": 5,
       "artistId": 406182284,
       "artistName": "Little App Company",
       "genres": [
         "Business",
         "Reference"
       ],
-      "releaseDate": "2026-04-22T07:00:00Z",
-      "releaseNotes": "- You can now do a password reset \n- Added an address lookup, just start typing an address and it will give you a matching list to select from (requires internet for this to work).\n- Improved Saving prompt\n- New unique job reference numbering so references are unique always\n- Delete any jobs from the previous job screen by pressing and holding\n- Prompt to enter an address if you forget",
-      "minimumOsVersion": "16.0",
+      "price": 8.99,
+      "bundleId": "uk.co.gassafeguide.gastest",
       "genreIds": [
         "6000",
         "6006"
       ],
-      "trackId": 6762639006,
-      "trackName": "UP/1B Calculator",
-      "primaryGenreName": "Business",
-      "primaryGenreId": 6000,
       "sellerName": "Stephen Lalor",
       "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2026-04-22T07:00:00Z",
+      "trackId": 6762639006,
+      "trackName": "UP/1B Calculator",
+      "minimumOsVersion": "16.0",
+      "primaryGenreName": "Business",
+      "primaryGenreId": 6000,
       "currentVersionReleaseDate": "2026-04-28T17:12:38Z",
+      "releaseNotes": "- You can now do a password reset \n- Added an address lookup, just start typing an address and it will give you a matching list to select from (requires internet for this to work).\n- Improved Saving prompt\n- New unique job reference numbering so references are unique always\n- Delete any jobs from the previous job screen by pressing and holding\n- Prompt to enter an address if you forget",
       "version": "1.1.0",
       "wrapperType": "software",
       "currency": "GBP",

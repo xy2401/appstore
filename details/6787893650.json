@@ -2,10 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/kitva-limited/id6784130432?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/d9/be/cad9beaa-8716-39c1-ee72-6ffa0a6b4aba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/d9/be/cad9beaa-8716-39c1-ee72-6ffa0a6b4aba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -141,7 +139,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/95/84/06958403-d19e-c950-1744-780ebd857eae/03_see_who_is_live.png/320x480bb.jpg",
@@ -158,36 +158,31 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/e2/28/6ee228f8-1e41-dac6-4717-7e07bcee2a0d/02_one_voice_at_a_time.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/d9/be/cad9beaa-8716-39c1-ee72-6ffa0a6b4aba/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 1,
-      "trackCensoredName": "i-Walkie",
-      "trackViewUrl": "https://apps.apple.com/fr/app/i-walkie/id6787893650?uo=4",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/kitva-limited/id6784130432?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "price": 0.99,
       "genres": [
         "Utilitaires",
         "Divertissement"
       ],
-      "artistName": "KitVa Limited",
       "artistId": 6784130432,
-      "releaseDate": "2026-08-01T07:00:00Z",
+      "artistName": "KitVa Limited",
       "minimumOsVersion": "15.6",
+      "sellerName": "KitVa Limited",
+      "bundleId": "kitva.ios.iwalkie",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "sellerName": "KitVa Limited",
-      "genreIds": [
-        "6002",
-        "6016"
-      ],
+      "trackId": 6787893650,
+      "trackName": "i-Walkie",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-08-01T07:00:00Z",
-      "version": "1.0",
+      "releaseDate": "2026-08-01T07:00:00Z",
+      "releaseNotes": "- iPhone Duo Support\n- Bug Fixes\n- Improved Connectivity",
+      "version": "2.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Walkie-Talkie that allows you to connect with others and stay in touch.\nAny apple devices!",
-      "bundleId": "kitva.ios.iwalkie",
       "sellerUrl": "http://www.kitva.ai",
       "languageCodesISO2A": [
         "EN",
@@ -197,14 +192,20 @@
         "ES",
         "ZH"
       ],
-      "fileSizeBytes": "24442880",
+      "fileSizeBytes": "26188800",
       "formattedPrice": "0,99 €",
       "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "4+",
       "averageUserRatingForCurrentVersion": 1,
-      "price": 0.99,
-      "trackName": "i-Walkie",
-      "trackId": 6787893650,
+      "averageUserRating": 1,
+      "trackCensoredName": "i-Walkie",
+      "trackViewUrl": "https://apps.apple.com/fr/app/i-walkie/id6787893650?uo=4",
+      "contentAdvisoryRating": "4+",
+      "currentVersionReleaseDate": "2026-11-18T21:41:07Z",
+      "genreIds": [
+        "6002",
+        "6016"
+      ],
       "userRatingCount": 1,
       "country": "FRA"
     }

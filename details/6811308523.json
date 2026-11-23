@@ -2,27 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/jp/developer/satoshi-amasaki/id1891268722?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/30/25/ff302503-e2fb-230b-01c2-fa05a9040015/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/30/25/ff302503-e2fb-230b-01c2-fa05a9040015/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "isGameCenterEnabled": false,
       "advisories": [],
-      "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/7c/b0/c57cb087-364d-90c0-a97e-ac5d1f7e6717/library.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/6a/9f/566a9fa2-25d0-b2c4-df85-56a8dd8d841a/reader.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/7a/76/3e7a7602-6946-7336-e213-4eac5b9531df/slide.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/74/3a/0a743ac2-e349-5666-9632-faeb8a37c3d1/library.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/f6/0c/4ef60cf5-7593-b820-f22d-d8138377c9db/reader.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/64/f2/8c64f2ba-6522-2bb9-9e04-bde2b3f7448e/slide.png/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/30/25/ff302503-e2fb-230b-01c2-fa05a9040015/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -157,28 +141,42 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/7c/b0/c57cb087-364d-90c0-a97e-ac5d1f7e6717/library.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/6a/9f/566a9fa2-25d0-b2c4-df85-56a8dd8d841a/reader.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/7a/76/3e7a7602-6946-7336-e213-4eac5b9531df/slide.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/74/3a/0a743ac2-e349-5666-9632-faeb8a37c3d1/library.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/f6/0c/4ef60cf5-7593-b820-f22d-d8138377c9db/reader.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/64/f2/8c64f2ba-6522-2bb9-9e04-bde2b3f7448e/slide.png/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/30/25/ff302503-e2fb-230b-01c2-fa05a9040015/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "averageUserRating": 1,
       "trackCensoredName": "Viewer DUO",
       "trackViewUrl": "https://apps.apple.com/jp/app/viewer-duo/id6811308523?uo=4",
-      "averageUserRating": 1,
       "contentAdvisoryRating": "4+",
+      "price": 500,
       "artistId": 1891268722,
       "artistName": "satoshi amasaki",
       "genres": [
         "ブック",
         "ユーティリティ"
       ],
-      "price": 500,
-      "bundleId": "com.tokyonasu.ViewerDUO",
-      "minimumOsVersion": "17.0",
-      "primaryGenreName": "Book",
-      "primaryGenreId": 6018,
       "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6018",
         "6002"
       ],
+      "trackId": 6811308523,
+      "trackName": "Viewer DUO",
       "releaseDate": "2026-09-17T07:00:00Z",
-      "sellerName": "satoshi amasaki",
+      "minimumOsVersion": "17.0",
       "currentVersionReleaseDate": "2026-11-11T21:55:36Z",
       "releaseNotes": "２冊の比較読書、お気に入り、しおりのメモを追加しました。見開きと画像の余白調整も本ごとに保存できます。",
       "version": "1.2",
@@ -195,8 +193,10 @@
       "formattedPrice": "¥500",
       "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "4+",
-      "trackName": "Viewer DUO",
-      "trackId": 6811308523,
+      "bundleId": "com.tokyonasu.ViewerDUO",
+      "sellerName": "satoshi amasaki",
+      "primaryGenreName": "Book",
+      "primaryGenreId": 6018,
       "userRatingCount": 1,
       "country": "JPN"
     }

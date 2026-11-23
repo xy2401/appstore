@@ -205,7 +205,6 @@
       "artistViewUrl": "https://apps.apple.com/us/developer/costco-wholesale-corporation/id535509418?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/4e/73/464e73a5-b90e-8de7-3f7b-c76e35f2f605/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/4e/73/464e73a5-b90e-8de7-3f7b-c76e35f2f605/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/57/1d/ff571db0-72a5-70c5-b30d-9ac5c9ec17e1/Screen_1_-_Explore_Tab.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/66/e3/d866e34c-70f0-5e0e-e6dc-aaf688296975/Screen_2_-_DMC_And_Digital_Payment.png/392x696bb.png",
@@ -223,13 +222,13 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/4e/73/464e73a5-b90e-8de7-3f7b-c76e35f2f605/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References"
       ],
-      "kind": "software",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -364,20 +363,24 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRating": 4.86132,
+      "kind": "software",
       "trackCensoredName": "Costco",
       "trackViewUrl": "https://apps.apple.com/us/app/costco/id535509415?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.86132,
+      "averageUserRating": 4.8613,
       "sellerUrl": "http://www.costco.com",
+      "averageUserRatingForCurrentVersion": 4.8613,
       "languageCodesISO2A": [
         "EN",
         "FR"
       ],
       "fileSizeBytes": "235877376",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 1324463,
+      "userRatingCountForCurrentVersion": 1329835,
       "trackContentRating": "17+",
+      "sellerName": "Costco Wholesale Corporation",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-13T02:55:18Z",
       "artistId": 535509418,
       "artistName": "Costco Wholesale Corporation",
       "genres": [
@@ -385,26 +388,23 @@
         "Lifestyle"
       ],
       "price": 0,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.costco.costco",
       "releaseDate": "2012-07-06T15:08:48Z",
       "trackId": 535509415,
       "trackName": "Costco",
-      "sellerName": "Costco Wholesale Corporation",
-      "currentVersionReleaseDate": "2026-11-13T02:55:18Z",
-      "primaryGenreName": "Shopping",
-      "primaryGenreId": 6024,
+      "minimumOsVersion": "16.0",
       "genreIds": [
         "6024",
         "6012"
       ],
-      "minimumOsVersion": "16.0",
-      "releaseNotes": "Bug fixes and improvements.",
+      "primaryGenreName": "Shopping",
+      "primaryGenreId": 6024,
       "version": "26.11.1",
       "wrapperType": "software",
       "currency": "USD",
       "description": "It's easy to save time and money while on the go, with the Costco Mobile App! We've improved our mobile app, to make it easier for members to access the incredible values found only at Costco.\n\nDIGITAL MEMBERSHIP CARD: Access your membership card from the home page of the app. Use your membership card to enter the warehouse and at checkout.\n \nSHOP: Browse Costco.com’s unique and expanded selection, which offers thousands of items not found at your local warehouse. Enjoy having items delivered straight to your door!\n \nSAVINGS: Conveniently receive the latest Warehouse Savings right on your own device.\n\nGAS PRICES: Just tap the locator pin on the map to view current gas prices.\n \nPHOTOS: Order metal prints, acrylic prints or photo mugs directly from the app.  Have them delivered to your door or pick them up at select Costco locations.\n\nSPECIAL EVENTS: View the Special Events happening at your local Costco and set reminders for upcoming events.\n\nPHARMACY: Order prescription refills & check status on prescriptions. Get refill reminders, track your medications, manage family accounts, transfer prescriptions, and find a Costco pharmacy.\n \nTRAVEL: Shop Costco Travel for great deals on vacation packages, hotels, cruises, rental cars, theme parks and more!\n \nBUSINESS CENTER: Stock up on everything from Restaurant Supplies to Office Essentials, and keep your business running smoothly and efficiently.\n \nSHOPPING LIST: Keep track of the items you want to pick up on your next trip to Costco.\n \nWAREHOUSE INFO: See details about your nearest Costco warehouse, including regular and holiday hours, services provided, driving directions and gas prices.\n \nFEEDBACK: Visit our app feedback page and help provide important feedback for Costco, because your opinion matters!",
-      "bundleId": "com.costco.costco",
-      "userRatingCount": 1324463,
+      "releaseNotes": "Bug fixes and improvements.",
+      "userRatingCount": 1329835,
       "country": "USA"
     }
   ]

@@ -202,15 +202,13 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/bd/e7/89bde7b6-9dd4-3faa-3cb4-6cb7d66b6741/AppIcon-Prod-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/de/developer/bundesagentur-f%C3%BCr-arbeit/id573486057?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/bd/e7/89bde7b6-9dd4-3faa-3cb4-6cb7d66b6741/AppIcon-Prod-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/89/bd/e7/89bde7b6-9dd4-3faa-3cb4-6cb7d66b6741/AppIcon-Prod-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
-      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -345,7 +343,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRatingForCurrentVersion": 2.5123,
+      "advisories": [],
+      "kind": "software",
+      "sellerUrl": "https://www.arbeitsagentur.de/ba-secure-app",
       "languageCodesISO2A": [
         "EN",
         "DE",
@@ -353,14 +353,14 @@
       ],
       "fileSizeBytes": "71135232",
       "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 3736,
+      "userRatingCountForCurrentVersion": 3847,
       "trackContentRating": "4+",
-      "sellerUrl": "https://www.arbeitsagentur.de/ba-secure-app",
-      "averageUserRating": 2.5123,
-      "releaseNotes": "Notwendige Anpassungen und Fehlerbehebungen.",
       "trackCensoredName": "BA-Secure",
       "trackViewUrl": "https://apps.apple.com/de/app/ba-secure/id6759037657?uo=4",
       "contentAdvisoryRating": "4+",
+      "averageUserRatingForCurrentVersion": 2.51911,
+      "averageUserRating": 2.51911,
+      "releaseNotes": "Notwendige Anpassungen und Fehlerbehebungen.",
       "artistId": 573486057,
       "artistName": "Bundesagentur für Arbeit",
       "genres": [
@@ -368,25 +368,25 @@
         "Produktivität"
       ],
       "price": 0,
+      "releaseDate": "2026-04-13T07:00:00Z",
+      "minimumOsVersion": "15.0",
+      "sellerName": "Bundesagentur fuer Arbeit",
+      "trackId": 6759037657,
+      "trackName": "BA-Secure",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
       "genreIds": [
         "6002",
         "6007"
       ],
-      "bundleId": "de.arbeitsagentur.authenticator",
-      "trackName": "BA-Secure",
-      "trackId": 6759037657,
-      "releaseDate": "2026-04-13T07:00:00Z",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Bundesagentur fuer Arbeit",
-      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-10-26T08:57:27Z",
       "version": "1.0.5",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Mit BA-Secure melden Sie sich sicher bei Ihren Konten der Bundesagentur für Arbeit an.\n\nBei Anmeldeversuchen erhalten Sie – wenn aktiviert – eine Push-Nachricht.\n\nBestätigen Sie Ihre Anmeldung einfach in der App.\n\nSo funktioniert’s:\nANMELDUNG IM PORTAL\nMelden Sie sich mit Ihrem Benutzernamen und Passwort im Portal der Bundesagentur für Arbeit an.\n\nANMELDUNG IN DER APP BESTÄTIGEN\nBestätigen Sie die Anmeldung direkt in der App.\nDanach sind Sie angemeldet und können die BA-Services nutzen.\n\nBENACHRICHTIGUNGEN\nAktivieren Sie Push-Nachrichten, dann werden Sie bei Anmeldeversuchen sofort benachrichtigt.\n\nCODE ZUM ENTSPERREN DES GERÄTS\nDamit Sie Anmeldungen bestätigen können, muss ein Code zum entsperren Ihres Geräts eingerichtet sein. Mit TouchID oder FaceID können Sie die App komfortabler bedienen.\n\nKONTOVERKNÜPFUNG\nAktuell kann nur ein Konto mit der App verknüpft werden.\n\nHINWEISE\nWir entwickeln die App laufend weiter und freuen uns über Ihr Feedback.\nBei Fragen hilft Ihnen unsere Nutzungshilfe (https://www.arbeitsagentur.de/ba-secure-app) oder Support-Hotline.\n\nErklärung zur Barrierefreiheit: https://www.arbeitsagentur.de/erklaerung-barrierefreiheit",
-      "minimumOsVersion": "15.0",
-      "userRatingCount": 3736,
+      "bundleId": "de.arbeitsagentur.authenticator",
+      "userRatingCount": 3847,
       "country": "DEU"
     }
   ]

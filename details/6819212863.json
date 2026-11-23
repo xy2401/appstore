@@ -2,23 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/jp/developer/hmz-craftsmanship-gmbh/id1785155432?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/03/ad/4d03ad68-3071-2b7e-4c61-685ba817ecdf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/03/ad/4d03ad68-3071-2b7e-4c61-685ba817ecdf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "features": [],
+      "isGameCenterEnabled": false,
       "advisories": [],
-      "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/21/fb/fc21fbf8-d0c8-de2c-16cf-bad99b3bce37/iphone-max-01.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/81/49/9e814968-5c5b-0518-bc5d-cb916cc9726f/iphone-max-02.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/55/15/4d5515a9-f362-c8fe-8af1-715b821790e5/iphone-max-03.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/9a/51/509a5141-9013-5713-20e0-f418781b61a3/iphone-max-04.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/69/4b/17694bb1-2098-7e9d-076e-f1be03322f94/iphone-max-05.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/03/ad/4d03ad68-3071-2b7e-4c61-685ba817ecdf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -153,28 +141,38 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/21/fb/fc21fbf8-d0c8-de2c-16cf-bad99b3bce37/iphone-max-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/81/49/9e814968-5c5b-0518-bc5d-cb916cc9726f/iphone-max-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/55/15/4d5515a9-f362-c8fe-8af1-715b821790e5/iphone-max-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/9a/51/509a5141-9013-5713-20e0-f418781b61a3/iphone-max-04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/69/4b/17694bb1-2098-7e9d-076e-f1be03322f94/iphone-max-05.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/03/ad/4d03ad68-3071-2b7e-4c61-685ba817ecdf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "features": [],
+      "averageUserRating": 0,
       "trackCensoredName": "Bionic Tape",
       "trackViewUrl": "https://apps.apple.com/jp/app/bionic-tape/id6819212863?uo=4",
-      "averageUserRating": 0,
       "contentAdvisoryRating": "4+",
+      "price": 800,
       "artistId": 1785155432,
       "artistName": "HMZ craftsmanship GmbH",
       "genres": [
         "ミュージック",
         "エンターテインメント"
       ],
-      "price": 800,
-      "bundleId": "hmzinnovation.bionicwalkman",
-      "minimumOsVersion": "27.0",
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
       "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6011",
         "6016"
       ],
+      "trackId": 6819212863,
+      "trackName": "Bionic Tape",
       "releaseDate": "2026-10-15T07:00:00Z",
-      "sellerName": "HMZ craftsmanship GmbH",
+      "minimumOsVersion": "27.0",
       "currentVersionReleaseDate": "2026-11-03T06:41:35Z",
       "releaseNotes": "• Spotify に対応：プレイリストとアルバムをテープに。自分の Spotify 開発者アプリで接続し、設定画面で手順を案内します（Premium が必要）\n• デバイス一覧で、スピーカーやテレビを分かりにくい ID ではなく種類で表示\n• 棚がより安定：大きなライブラリでも固まらなくなりました\n• iPhone Duo：カバー画面をすっきり。PLAY はステータスバーの下に、音量ホイールは小さく",
       "version": "2.1.0",
@@ -202,8 +200,10 @@
       "formattedPrice": "¥800",
       "userRatingCountForCurrentVersion": 0,
       "trackContentRating": "4+",
-      "trackName": "Bionic Tape",
-      "trackId": 6819212863,
+      "bundleId": "hmzinnovation.bionicwalkman",
+      "sellerName": "HMZ craftsmanship GmbH",
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
       "userRatingCount": 0,
       "country": "JPN"
     }

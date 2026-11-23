@@ -6,9 +6,6 @@
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/c6/65/04/c66504b4-0fe2-e02a-9e11-1dd538324dc7/mzl.wssdcsjx.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/c6/65/04/c66504b4-0fe2-e02a-9e11-1dd538324dc7/mzl.wssdcsjx.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone3GS-iPhone-3GS",
         "iPadWifi-iPadWifi",
@@ -163,6 +160,9 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple62/v4/99/30/5d/99305db8-e0f0-3d91-5c80-0e2dc1e164dc/pr_source.png/392x696bb.png"
       ],
@@ -175,23 +175,26 @@
       "trackViewUrl": "https://apps.apple.com/fr/app/midibus/id648856167?uo=4",
       "contentAdvisoryRating": "4+",
       "averageUserRating": 5,
-      "releaseNotes": "bug fix - handle case where wifi connected but no internet",
       "artistId": 351607509,
       "artistName": "Audeonic Apps",
       "genres": [
         "Musique"
       ],
-      "minimumOsVersion": "5.1.1",
+      "price": 2.99,
       "bundleId": "com.audeonic.midibus",
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
+      "minimumOsVersion": "5.1.1",
       "genreIds": [
         "6011"
       ],
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
       "releaseDate": "2013-12-11T19:08:50Z",
       "trackId": 648856167,
       "trackName": "MidiBus",
+      "sellerName": "Soft Audio",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2016-09-19T22:14:38Z",
+      "releaseNotes": "bug fix - handle case where wifi connected but no internet",
       "version": "1.52",
       "wrapperType": "software",
       "currency": "EUR",
@@ -204,9 +207,6 @@
       "languageCodesISO2A": [
         "EN"
       ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Soft Audio",
-      "price": 2.99,
       "userRatingCount": 2,
       "country": "FRA"
     }

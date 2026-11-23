@@ -196,9 +196,8 @@
     },
     {
       "artistViewUrl": "https://apps.apple.com/us/developer/lyft-inc/id523004506?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/b9/1a/b1b91a77-06d1-1557-69d7-acf8503dee23/PassengerRelease-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/b9/1a/b1b91a77-06d1-1557-69d7-acf8503dee23/PassengerRelease-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d0/65/0ad06564-ec88-8d93-eeb7-bd7183999d09/PassengerRelease-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d0/65/0ad06564-ec88-8d93-eeb7-bd7183999d09/PassengerRelease-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/70/36/c8/7036c842-cb38-1ab2-3761-7bebdff7c28b/Apple_55_Rdr_US_F1_1242x2208.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/82/f4/2f82f439-4784-cadd-5a4d-3831fa6e8c8a/Apple_55_Rdr_US_F2_1242x2208.png/392x696bb.png",
@@ -209,10 +208,10 @@
       ],
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/b9/1a/b1b91a77-06d1-1557-69d7-acf8503dee23/PassengerRelease-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "features": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d0/65/0ad06564-ec88-8d93-eeb7-bd7183999d09/PassengerRelease-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "advisories": [],
-      "kind": "software",
+      "isGameCenterEnabled": false,
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -347,12 +346,13 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRating": 4.91682,
+      "kind": "software",
       "trackCensoredName": "Lyft",
       "trackViewUrl": "https://apps.apple.com/us/app/lyft/id529379082?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.91682,
+      "averageUserRating": 4.91676,
       "sellerUrl": "http://lyft.com",
+      "averageUserRatingForCurrentVersion": 4.91676,
       "languageCodesISO2A": [
         "CA",
         "EN",
@@ -365,10 +365,13 @@
         "ZH",
         "ES"
       ],
-      "fileSizeBytes": "435204096",
+      "fileSizeBytes": "439315456",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 17947096,
+      "userRatingCountForCurrentVersion": 17977022,
       "trackContentRating": "4+",
+      "sellerName": "Lyft, Inc.",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-16T19:10:30Z",
       "artistId": 523004506,
       "artistName": "Lyft, Inc.",
       "genres": [
@@ -376,26 +379,23 @@
         "Navigation"
       ],
       "price": 0,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.zimride.instant",
       "releaseDate": "2012-05-31T00:43:05Z",
       "trackId": 529379082,
       "trackName": "Lyft",
-      "sellerName": "Lyft, Inc.",
-      "currentVersionReleaseDate": "2026-11-09T19:31:59Z",
-      "primaryGenreName": "Travel",
-      "primaryGenreId": 6003,
+      "minimumOsVersion": "17.0",
       "genreIds": [
         "6003",
         "6010"
       ],
-      "minimumOsVersion": "17.0",
-      "releaseNotes": "Thank you for using Lyft! We regularly update our app to make your experience even better. Each update to our app includes reliability and speed improvements, in addition to bug fixes and performance improvements. New features are highlighted in the app.",
-      "version": "2026.43.3",
+      "primaryGenreName": "Travel",
+      "primaryGenreId": 6003,
+      "version": "2026.44.3",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Get where you’re going with Lyft.\n\nWhether you’re catching a flight, going out for the night, commuting to the office, or running errands in a rush, the Lyft app offers you multiple ways to get there.\n\nEASY TO USE\nEnter your destination. See your route and ride cost up front. Choose Priority Pickup to get going quick. Boom. Done. Simple\n\nCHOOSE YOUR WHEELS\nChoose from Wait & Save, Priority Pickup, Bikes & Scooters, Lyft XL, Lyft Lux, Transit, or even Rentals.\n\nAFFORDABLE RIDES\nOur Wait & Save option helps you get around for less. And you can find the fastest public transit routes, too.\n\n* Lyft ride types may vary by region. Check the app to see what is available in your city.\n—\nPrices vary based on market condition.\n\nBy downloading the app, you agree to allow Lyft to collect your device's language settings.",
-      "bundleId": "com.zimride.instant",
-      "userRatingCount": 17947096,
+      "releaseNotes": "Thank you for using Lyft! We regularly update our app to make your experience even better. Each update to our app includes reliability and speed improvements, in addition to bug fixes and performance improvements. New features are highlighted in the app.",
+      "userRatingCount": 17977022,
       "country": "USA"
     }
   ]

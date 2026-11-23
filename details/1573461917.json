@@ -2,10 +2,13 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/fr/developer/ajay-ramachandran/id1573461919?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/b6/6b/f8b66b72-eddb-97ed-8d84-b92cb9c608cb/AppIcon-0-1x_U007epad-0-1-85-220-0.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/b6/6b/f8b66b72-eddb-97ed-8d84-b92cb9c608cb/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -137,10 +140,9 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
-      ],
-      "features": [
-        "iosUniversal"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [],
       "kind": "software",
@@ -154,10 +156,11 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/b6/6b/f8b66b72-eddb-97ed-8d84-b92cb9c608cb/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
-      "averageUserRating": 4.06667,
       "trackCensoredName": "SponsorBlock pour YouTube",
       "trackViewUrl": "https://apps.apple.com/fr/app/sponsorblock-pour-youtube/id1573461917?uo=4",
       "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.06667,
+      "releaseNotes": "- Fix YouTube chapters sometimes not being shown in the timeline \n- Add option to hide creator chapters",
       "artistId": 1573461919,
       "artistName": "Ajay Ramachandran",
       "genres": [
@@ -165,25 +168,24 @@
         "Divertissement"
       ],
       "price": 2.99,
+      "releaseDate": "2021-06-24T07:00:00Z",
+      "bundleId": "app.ajay.sponsor.macos",
       "trackId": 1573461917,
       "trackName": "SponsorBlock pour YouTube",
-      "releaseNotes": "- Fix YouTube chapters sometimes not being shown in the timeline \n- Add option to hide creator chapters",
-      "releaseDate": "2021-06-24T07:00:00Z",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6007",
         "6016"
       ],
-      "currentVersionReleaseDate": "2026-06-30T22:42:38Z",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
       "sellerName": "Ajay Ramachandran",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-06-30T22:42:38Z",
       "version": "6.1.6",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Pour Safari\n\nSponsorBlock vous permet de passer les sponsors, les intros, les outros, les rappels d'abonnement et autres parties ennuyeuses des vidéos YouTube. SponsorBlock est une extension de navigateur qui permet à n'importe qui de soumettre les temps de début et de fin des segments sponsorisés et d'autres segments de vidéos YouTube. Une fois qu'une personne a soumis ces informations, toutes les autres personnes possédant cette extension passeront directement les segments sponsorisés. Vous pouvez également sauter les sections non musicales des vidéos musicales.",
-      "minimumOsVersion": "15.0",
-      "averageUserRatingForCurrentVersion": 4.06667,
       "languageCodesISO2A": [
         "EN"
       ],
@@ -191,7 +193,7 @@
       "formattedPrice": "2,99 €",
       "userRatingCountForCurrentVersion": 15,
       "trackContentRating": "4+",
-      "bundleId": "app.ajay.sponsor.macos",
+      "averageUserRatingForCurrentVersion": 4.06667,
       "userRatingCount": 15,
       "country": "FRA"
     }
