@@ -638,7 +638,7 @@
       "country": "de",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 14,
+      "rank": 30,
       "artistName": "Google",
       "id": "284815942",
       "name": "Google",
@@ -664,14 +664,25 @@
       "country": "fr",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 8,
+      "rank": 14,
       "artistName": "Google",
       "id": "284815942",
       "name": "Google",
       "releaseDate": "2019-02-12",
       "kind": "apps",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/57/23/6e5723af-4edb-7971-583f-5e8f21291082/SuperG_ios26-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-0-0-85-220.png/100x100bb.png",
-      "genres": [],
+      "genres": [
+        {
+          "genreId": "6002",
+          "name": "Utilitaires",
+          "url": "https://itunes.apple.com/fr/genre/id6002"
+        },
+        {
+          "genreId": "6006",
+          "name": "Références",
+          "url": "https://itunes.apple.com/fr/genre/id6006"
+        }
+      ],
       "url": "https://apps.apple.com/fr/app/google/id284815942"
     },
     {
@@ -679,7 +690,7 @@
       "country": "gb",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 12,
+      "rank": 18,
       "artistName": "Google",
       "id": "284815942",
       "name": "Google - More ways to search",
@@ -705,7 +716,7 @@
       "country": "jp",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 32,
+      "rank": 43,
       "artistName": "Google",
       "id": "284815942",
       "name": "Google アプリ",
@@ -731,7 +742,7 @@
       "country": "us",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 11,
+      "rank": 19,
       "artistName": "Google",
       "id": "284815942",
       "name": "Google",

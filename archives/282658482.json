@@ -1,12 +1,12 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "date": "20261101",
       "country": "de",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 7,
+      "rank": 3,
       "artistName": "Wham!",
       "id": "282658482",
       "name": "Last Christmas",
@@ -33,6 +33,39 @@
         }
       ],
       "url": "https://music.apple.com/de/album/last-christmas/282658449?i=282658482"
+    },
+    {
+      "date": "20261101",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 54,
+      "artistName": "Wham!",
+      "id": "282658482",
+      "name": "Last Christmas",
+      "releaseDate": "1984-01-01",
+      "kind": "songs",
+      "artistId": "548421",
+      "artistUrl": "https://music.apple.com/us/artist/wham/548421",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "14",
+          "name": "Pop",
+          "url": "https://itunes.apple.com/us/genre/id14"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "17",
+          "name": "Dance",
+          "url": "https://itunes.apple.com/us/genre/id17"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/last-christmas/282658449?i=282658482"
     }
   ]
 }

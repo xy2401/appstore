@@ -1,12 +1,12 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "date": "20261101",
       "country": "de",
       "mediaType": "music",
       "feed": "top-songs",
-      "rank": 22,
+      "rank": 15,
       "artistName": "José Feliciano",
       "id": "255615879",
       "name": "Feliz Navidad",
@@ -28,6 +28,39 @@
         }
       ],
       "url": "https://music.apple.com/de/album/feliz-navidad/255615877?i=255615879"
+    },
+    {
+      "date": "20261101",
+      "country": "us",
+      "mediaType": "music",
+      "feed": "top-songs",
+      "rank": 53,
+      "artistName": "José Feliciano",
+      "id": "255615879",
+      "name": "Feliz Navidad",
+      "releaseDate": "1970-11-01",
+      "kind": "songs",
+      "artistId": "249044",
+      "artistUrl": "https://music.apple.com/us/artist/jos%C3%A9-feliciano/249044",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/a7/f8/cfa7f807-e9a6-758d-97e0-f1cd843b5a20/mzi.vcbwvmqu.jpg/100x100bb.jpg",
+      "genres": [
+        {
+          "genreId": "8",
+          "name": "Holiday",
+          "url": "https://itunes.apple.com/us/genre/id8"
+        },
+        {
+          "genreId": "34",
+          "name": "Music",
+          "url": "https://itunes.apple.com/us/genre/id34"
+        },
+        {
+          "genreId": "12",
+          "name": "Latin",
+          "url": "https://itunes.apple.com/us/genre/id12"
+        }
+      ],
+      "url": "https://music.apple.com/us/album/feliz-navidad/255615877?i=255615879"
     }
   ]
 }
