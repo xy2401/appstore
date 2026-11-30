@@ -2,6 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/us/developer/gregory-burlingame/id1871946798?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/25/1b/0a251b58-d0e7-fa9f-3e97-a29298ad0338/app_icon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/25/1b/0a251b58-d0e7-fa9f-3e97-a29298ad0338/app_icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
@@ -142,7 +145,6 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/25/1b/0a251b58-d0e7-fa9f-3e97-a29298ad0338/app_icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/08/c3/6808c3c1-de1e-0cba-3e3d-059f3e81d3b1/01-dashboard.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/05/c2/1205c289-d36b-b609-d195-e87315aa3331/03-carplay.png/320x480bb.jpg",
@@ -161,9 +163,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/91/57/0b91570e-5fe8-0c1a-1dc3-87bb8f6cab9a/04-inspection-tools.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artistViewUrl": "https://apps.apple.com/us/developer/gregory-burlingame/id1871946798?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/25/1b/0a251b58-d0e7-fa9f-3e97-a29298ad0338/app_icon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/25/1b/0a251b58-d0e7-fa9f-3e97-a29298ad0338/app_icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/25/1b/0a251b58-d0e7-fa9f-3e97-a29298ad0338/app_icon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "averageUserRating": 4.81429,
+      "trackCensoredName": "EV Dashboard",
+      "trackViewUrl": "https://apps.apple.com/us/app/ev-dashboard/id6761347502?uo=4",
+      "contentAdvisoryRating": "4+",
       "releaseNotes": "Version 3.5\n\nNEW: Journey\n- Every drive now records its route on a map\n- Color the route by efficiency, speed, elevation, grade or power\n- Tap or scrub along the route to read any stretch's efficiency, speed, grade and power\n- Export a drive as a GPX file; the journey also appears on the drive's share card\n- Turn recording off under Settings → Drive Sessions\n\nNEW: Bluetooth Classic adapters\n- The OBDLink MX+, Vgate vLinker FS, and Vgate vLinker MS are now supported\n- Pair once in iOS Settings → Bluetooth, then pick the adapter in the app\n- \"Adapter Out of Reach\" shows when your adapter is asleep or out of range, and the app reconnects on its own\n\nNEW: CarPlay tiles\n- Elevation, using your device's barometer on vehicles whose CarPlay sends no altitude\n- Internet Connection, with your data link's round-trip time and its last 10 minutes\n- Drive Session and Drive Time, for the drive in progress\n- Battery Health and Module Temps\n- Add them under Settings → CarPlay → Customize Tiles\n- The Speed tile now uses GPS when available\n\nCarPlay navigation\n- Switch between the map and your tiles while navigating\n- Directions stay on your next turn until you make it\n- Real roundabout, exit and fork symbols, in your head-up display(1) too\n- A remaining time that keeps counting down, and offers of a faster route\n- Arrival SoC in CarPlay's trip bar on iOS 27\n- Rerouting starts in your direction of travel\n- Starting from a driveway or parking lot, guidance begins when you reach the route\n- Contacts in destination search, and a saved destination's pin can be manually adjusted\n- The charger filter lists every network in your country\n\nHistory\n- Charging sessions show where you charged on a map\n- Take a session photo with the camera\n- New charts: charge-port temperatures, Elevation and Ambient Temp, plus a Final Energy tile\n- Swipe between sessions; deleting one now asks first\n- Choose a vehicle if you've connected more than one\n- Uses up to 33% less storage\n\nSettings\n- NEW: Settings sync between your devices through iCloud\n- NEW: Share live data with ABRP (A Better Routeplanner)\n- NEW: MPGe efficiency unit\n- Tire settings for each of your vehicles, connected or not\n- A new Elevation screen\n\nVehicles and charging\n- The North American Kia EV3 (2027) is now recognized\n- FIX: Genesis GV60 Headlights indicator\n- FIX: AC voltage on the IONIQ 9 and some 2022–2024 IONIQ 5s\n- FIX: a false 20kW peak at the start of some AC charges\n- FIX: charging from a household outlet no longer flips on and off\n- Charging current turns negative when your vehicle draws more than the charger supplies\n\nLook and reliability\n- Solid panels and smoother scrolling throughout the app\n- FIX: fewer false Adapter Interference alarms\n- FIX: a second device on your iCloud account no longer cuts a drive short\n- FIX: a finished charge no longer reopens hours later\n- Readings show a dash until your vehicle reports them\n\n(1) where supported by the vehicle\n\nMFi PPID: 221699-0001 (OBDLink MX+), 649626-099130 (Vgate vLinker FS, vLinker MS)",
       "artistId": 1871946798,
       "artistName": "Gregory Burlingame",
@@ -172,17 +176,16 @@
         "Reference"
       ],
       "price": 12.99,
-      "bundleId": "com.theburl.ioniq5",
-      "trackId": 6761347502,
-      "trackName": "EV Dashboard",
-      "minimumOsVersion": "26.0",
       "releaseDate": "2026-04-30T07:00:00Z",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
+      "trackName": "EV Dashboard",
+      "trackId": 6761347502,
+      "minimumOsVersion": "26.0",
       "genreIds": [
         "6002",
         "6006"
       ],
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
       "sellerName": "Gregory Burlingame",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-12T20:38:58Z",
@@ -190,6 +193,7 @@
       "wrapperType": "software",
       "currency": "USD",
       "description": "EV Dashboard is an independent OBD-II diagnostic tool for E-GMP electric vehicles: the Hyundai IONIQ 5, IONIQ 5 N, IONIQ 6 and IONIQ 9, the Kia EV3, EV6 and EV9, and the Genesis GV60.\n\nREQUIREMENTS\n- An ELM327-compatible BLE OBD-II adapter, OBDLink MX+, Vgate vLinker FS, or Vgate vLinker MS (see https://www.theburl.com/ioniq-app/support.html for tested adapters)\n- Signal coverage varies by model, year and trim\n\nCARPLAY\n- A dashboard of live tiles you arrange yourself — 2x8 in full screen, 2x4 in split screen, where supported\n- Power, state of charge, range, speed, elevation, tires, climate, battery health and more, each with its own Help page\n- A graphics-rich charging page appears when you plug in: session power, pack voltage and current\n- Full support for CarPlay's Dashboard — a live charger map beside two tiles of your choosing\n\nNAVIGATION & CHARGERS\n- More than 60,000 DC fast-charge sites ship inside the app — worldwide, instant, offline\n- Filter by power level or network operator, anywhere in the world\n- Turn-by-turn navigation to a charger or any address, with spoken guidance in a voice you choose\n- Turn directions in your instrument cluster and head-up display, where supported\n- Your estimated state of charge on arrival, so you know if you will make it\n- Optional live data sharing with ABRP (A Better Routeplanner)\n\nIN-DEPTH DATA\n- State of charge, available energy, voltage, current, power, regeneration, and 12V and DC-DC telemetry\n- Per-cell voltages and temperatures as color-coded heatmaps, with min, max and delta\n- Tire pressures and temperatures, with per-axle warnings from your door placard, temperature-compensated\n- Climate, humidity, motor RPM, gear, battery warmer and lighting indicators\n\nCHARGING\n- Charts for power, pack voltage, requested against delivered current and battery temperature\n- The charging station's published maximum power, voltage and current (J1772 + CCS)\n- Live \"Time to 70°F / 21°C\" battery ETA for DC fast charging\n\nHISTORY & ICLOUD\n- Every drive and charge recorded, with measured trip distance and efficiency\n- Journey maps each drive's route, colored by efficiency, speed, elevation, grade or power\n- 50+ signals on charts you can pinch, pan and scrub\n- Optional iCloud sync keeps your history and settings in step across iPhone, iPad and Mac\n- Attach a photo, share a report card, or export any session to CSV\n\nDIAGNOSTICS\n- Enhanced DTC Scan sweeps the whole vehicle bus, names every module that responds and reads its fault codes\n- Connection Report, ICCU Information, J1979 Scanner, ECU Finder and DID Range Scan, with CSV and image sharing\n\nPRIVACY BY DESIGN\nNo analytics, ads or accounts. Vehicle data stays on your device and your private iCloud unless you turn on ABRP sharing, which sends live data from the app directly to ABRP. Logs are exported only when you tap Share. Privacy policy: https://www.theburl.com/ioniq-app/privacy.html\n\nNOT AFFILIATED\nEV Dashboard is not affiliated with, endorsed by or sponsored by Hyundai, Kia or Genesis. IONIQ, EV3, EV6, EV9 and GV60 are trademarks of their respective owners. This independent tool reads your own vehicle's data using open OBD-II and UDS standards (ISO 15031, ISO 14229).\n\nCharger data from Open Charge Map contributors (CC BY-SA 4.0) and the U.S. DOE / NRCan Alternative Fuels Data Center.",
+      "averageUserRatingForCurrentVersion": 4.81429,
       "sellerUrl": "https://www.theburl.com/ioniq-app/",
       "languageCodesISO2A": [
         "NL",
@@ -207,11 +211,7 @@
       "formattedPrice": "$12.99",
       "userRatingCountForCurrentVersion": 70,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.81429,
-      "trackCensoredName": "EV Dashboard",
-      "trackViewUrl": "https://apps.apple.com/us/app/ev-dashboard/id6761347502?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.81429,
+      "bundleId": "com.theburl.ioniq5",
       "userRatingCount": 70,
       "country": "USA"
     }

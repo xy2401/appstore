@@ -2,6 +2,11 @@
   "resultCount": 1,
   "results": [
     {
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/26/19/342619ed-52e5-c799-ceb9-a47b904cac4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/26/19/342619ed-52e5-c799-ceb9-a47b904cac4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/26/19/342619ed-52e5-c799-ceb9-a47b904cac4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/foryou-inc/id295737238?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/5b/f1/b05bf196-f682-d9dc-1971-9365cb144728/iphone-6.9-01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/38/1e/90381e41-c129-9a23-bce8-a000dce4afb5/iphone-6.9-02.png/320x480bb.jpg",
@@ -18,12 +23,12 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/3a/11/f43a11c9-ac2a-d55a-b219-6e7ee7076b65/ipad-13-05.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/1c/18/e41c1805-77b1-2e03-61c0-a882dbafbecf/ipad-13-06.png/360x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/26/19/342619ed-52e5-c799-ceb9-a47b904cac4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/jp/developer/foryou-inc/id295737238?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/26/19/342619ed-52e5-c799-ceb9-a47b904cac4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/26/19/342619ed-52e5-c799-ceb9-a47b904cac4a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -158,50 +163,45 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
+      "sellerUrl": "https://uuuu.to/",
+      "trackCensoredName": "しおり - 青空文庫を縦書きで読む小説リーダー",
       "languageCodesISO2A": [
         "JA"
       ],
       "fileSizeBytes": "26657792",
       "formattedPrice": "¥300",
-      "userRatingCountForCurrentVersion": 3,
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.33333,
-      "sellerUrl": "https://uuuu.to/",
-      "averageUserRating": 4.33333,
-      "trackCensoredName": "しおり - 青空文庫を縦書きで読む小説リーダー",
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%81%97%E3%81%8A%E3%82%8A-%E9%9D%92%E7%A9%BA%E6%96%87%E5%BA%AB%E3%82%92%E7%B8%A6%E6%9B%B8%E3%81%8D%E3%81%A7%E8%AA%AD%E3%82%80%E5%B0%8F%E8%AA%AC%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6821872275?uo=4",
       "contentAdvisoryRating": "4+",
-      "price": 300,
+      "userRatingCountForCurrentVersion": 3,
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%81%97%E3%81%8A%E3%82%8A-%E9%9D%92%E7%A9%BA%E6%96%87%E5%BA%AB%E3%82%92%E7%B8%A6%E6%9B%B8%E3%81%8D%E3%81%A7%E8%AA%AD%E3%82%80%E5%B0%8F%E8%AA%AC%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6821872275?uo=4",
+      "trackContentRating": "4+",
+      "averageUserRating": 4.33333,
+      "averageUserRatingForCurrentVersion": 4.33333,
+      "currentVersionReleaseDate": "2026-11-18T23:31:33Z",
+      "artistId": 295737238,
+      "artistName": "forYou inc.",
       "genres": [
         "ブック",
         "教育"
       ],
-      "artistId": 295737238,
-      "artistName": "forYou inc.",
+      "price": 300,
       "bundleId": "to.uuuu.shiori",
-      "minimumOsVersion": "26.0",
+      "releaseNotes": "・表紙の題名が「銀河鉄道の／夜」のように1〜2字だけ次の行に送られることがあったのを直し、1行に収まる題名は1行で組むようにしました。",
       "releaseDate": "2026-10-13T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "minimumOsVersion": "26.0",
       "genreIds": [
         "6018",
         "6017"
       ],
-      "trackId": 6821872275,
-      "trackName": "しおり - 青空文庫を縦書きで読む小説リーダー",
       "primaryGenreName": "Book",
       "primaryGenreId": 6018,
       "sellerName": "forYou inc.",
-      "currentVersionReleaseDate": "2026-11-18T23:31:33Z",
-      "releaseNotes": "・表紙の題名が「銀河鉄道の／夜」のように1〜2字だけ次の行に送られることがあったのを直し、1行に収まる題名は1行で組むようにしました。",
-      "isVppDeviceBasedLicensingEnabled": true,
       "version": "1.2.1",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "青空文庫の作品を、文庫本を読むように楽しめる読書アプリです。\n\n■ 文庫本のような縦書き\n自前の組版エンジンで、縦書き・ルビ・傍点・字下げ・見出しまで、紙の本のように組みます。句読点や括弧が続くところは自然に詰め、読みやすい行間に整えます。\n\n■ 表紙をひらいて、物語へ\n一冊ずつ装丁の違う表紙をタップすると、本をひらくように読みはじめられます。ページは右開きでめくれ、めくるたびに小さな手応えが返ります。\n\n■ 約1万7千の名作から\n夏目漱石、宮沢賢治、太宰治、芥川龍之介、森鴎外…。青空文庫に収録された作品を、作家・ジャンル・人気順から探せます。読んだ位置は自動で保存され、続きからすぐに読めます。\n\n■ 書体も、紙の色も\nBIZ UD明朝とヒラギノ明朝、白・生成り・墨・夜の4色の紙。文字の大きさや行間も、好みに合わせて変えられます。\n\n■ 折りたたみの iPhone でも\n本体をひらくと、本と同じ右開きの見開きに。iPad でも大きな画面で読めます。\n\n■ 好きな本をシェア\n大好きな3冊を選んで、画像にして SNS で紹介できます。\n\n・作品の本文は青空文庫（https://www.aozora.gr.jp/）から取得します。本アプリは青空文庫の公式アプリではありません。\n・買い切りアプリです。広告やアプリ内課金はありません。\n・データの収集は行いません。読書の記録は端末の中だけに保存されます。",
+      "trackId": 6821872275,
+      "trackName": "しおり - 青空文庫を縦書きで読む小説リーダー",
       "userRatingCount": 3,
       "country": "JPN"
     }

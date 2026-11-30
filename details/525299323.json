@@ -234,9 +234,6 @@
       "userRatingCount": 73
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/gammon-applications-llc/id525299152?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/f7/6f/7a/f76f7a4e-bb5a-0484-ac08-cd1aa7e0d3d4/AppIcon-0-1x_U007emarketing-0-0-85-220-0-10.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/f7/6f/7a/f76f7a4e-bb5a-0484-ac08-cd1aa7e0d3d4/AppIcon-0-1x_U007emarketing-0-0-85-220-0-10.png/100x100bb.jpg",
@@ -435,25 +432,26 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/f7/6f/7a/f76f7a4e-bb5a-0484-ac08-cd1aa7e0d3d4/AppIcon-0-1x_U007emarketing-0-0-85-220-0-10.png/512x512bb.jpg",
-      "bundleId": "com.gammonapps.landnav",
-      "averageUserRating": 4.48649,
+      "features": [
+        "iosUniversal"
+      ],
       "contentAdvisoryRating": "4+",
       "trackCensoredName": "Land Nav Assistant",
       "trackViewUrl": "https://apps.apple.com/us/app/land-nav-assistant/id525299323?uo=4",
-      "price": 2.99,
+      "averageUserRating": 4.48649,
+      "artistId": 525299152,
+      "artistName": "Gammon Applications, LLC",
       "genres": [
         "Navigation"
       ],
-      "artistId": 525299152,
-      "artistName": "Gammon Applications, LLC",
-      "primaryGenreName": "Navigation",
-      "primaryGenreId": 6010,
-      "genreIds": [
-        "6010"
-      ],
+      "price": 2.99,
+      "sellerName": "Gammon Applications, LLC",
       "trackId": 525299323,
       "trackName": "Land Nav Assistant",
       "minimumOsVersion": "9.0",
+      "releaseDate": "2012-05-18T16:59:25Z",
+      "primaryGenreName": "Navigation",
+      "primaryGenreId": 6010,
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2019-04-08T01:01:29Z",
       "releaseNotes": "Draw MGRS Grid Overlays anywhere on the map (1000m, 100m)\niOS 12 Optimization\nScreen improvements for iPhone X, XS, and XR",
@@ -469,8 +467,10 @@
       "userRatingCountForCurrentVersion": 74,
       "trackContentRating": "4+",
       "averageUserRatingForCurrentVersion": 4.48649,
-      "releaseDate": "2012-05-18T16:59:25Z",
-      "sellerName": "Gammon Applications, LLC",
+      "bundleId": "com.gammonapps.landnav",
+      "genreIds": [
+        "6010"
+      ],
       "userRatingCount": 74,
       "country": "USA"
     }

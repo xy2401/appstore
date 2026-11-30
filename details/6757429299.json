@@ -3,6 +3,9 @@
   "results": [
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -140,6 +143,9 @@
       ],
       "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%B8%85%E6%BA%90-%E6%AC%A7%E9%98%B3/id1853453095?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/52/d0/9e52d0f1-732d-0969-eaca-adb6de9447ba/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/52/d0/9e52d0f1-732d-0969-eaca-adb6de9447ba/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/46/da/bd46da8d-4bf5-297b-01c5-997a8bef0acb/ja_01_Launch_0_DE8F0F36-0DB5-4BB3-AE6C-2556DD87AA36.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/29/97/44299701-8127-2950-5028-12d13ec772a3/ja_02_IP_Tooltip_0_108FFBA5-7239-43D1-B688-F1F71D6E9AA8.png/320x480bb.jpg",
@@ -155,29 +161,18 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/c5/e8/20c5e84d-4eeb-c623-b18b-0443391b62c1/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M5_U0029_-_2026-02-20_at_19.43.53.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/52/d0/9e52d0f1-732d-0969-eaca-adb6de9447ba/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/52/d0/9e52d0f1-732d-0969-eaca-adb6de9447ba/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/52/d0/9e52d0f1-732d-0969-eaca-adb6de9447ba/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%B8%85%E6%BA%90-%E6%AC%A7%E9%98%B3/id1853453095?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistId": 1853453095,
-      "artistName": "清源 欧阳",
+      "releaseNotes": "- iPhoneとApple Watchの連携Betaモードを追加しました。iPhoneでモニタリングを開始すると、Apple Watchで自動的に記録が始まり、心拍数とアクティブエネルギーが送信されます。この機能は初期設定ではオフになっており、設定から有効にできます。iOS 17およびwatchOS 10以降が必要です。\n- 連携モードでは、iPhoneとApple Watchのどちらからでもワークアウトを一時停止・再開・終了できます。\n- ライブアクティビティと展開表示のDynamic Islandに、一時停止と再開の操作を追加しました。\n- アクティブエネルギーの表示がヘルスケアAppで選択した単位に対応し、Cal・kcal・kJで表示できるようになりました。",
       "genres": [
         "ヘルスケア／フィットネス",
         "ユーティリティ"
       ],
-      "price": 200,
-      "releaseNotes": "- iPhoneとApple Watchの連携Betaモードを追加しました。iPhoneでモニタリングを開始すると、Apple Watchで自動的に記録が始まり、心拍数とアクティブエネルギーが送信されます。この機能は初期設定ではオフになっており、設定から有効にできます。iOS 17およびwatchOS 10以降が必要です。\n- 連携モードでは、iPhoneとApple Watchのどちらからでもワークアウトを一時停止・再開・終了できます。\n- ライブアクティビティと展開表示のDynamic Islandに、一時停止と再開の操作を追加しました。\n- アクティブエネルギーの表示がヘルスケアAppで選択した単位に対応し、Cal・kcal・kJで表示できるようになりました。",
-      "releaseDate": "2026-01-08T08:00:00Z",
+      "artistId": 1853453095,
+      "artistName": "清源 欧阳",
+      "bundleId": "com.folf.heartrateOSC",
+      "minimumOsVersion": "16",
       "trackId": 6757429299,
       "trackName": "PulseOSC: VRChatで心拍数表示",
-      "minimumOsVersion": "16",
-      "genreIds": [
-        "6013",
-        "6002"
-      ],
       "primaryGenreName": "Health & Fitness",
       "primaryGenreId": 6013,
       "sellerName": "清源 欧阳",
@@ -187,11 +182,14 @@
       "wrapperType": "software",
       "currency": "JPY",
       "description": "PulseOSCは、Apple Watch、互換性のあるヘッドフォン（AirPods Pro 3、Powerbeats Pro 2）、またはサードパーティ製のBluetoothデバイスのヘルスケアデータを、VRChatやResoniteなどのOSC対応アプリケーションとシームレスに連携させます。心拍数を使ってアバターのアニメーションを動かしたり、チャットボックスに現在の心拍数を表示させたりすることが、簡単かつ確実に実現できます。\n\nリアルタイム心拍数同期: Apple Watch、互換性のあるヘッドフォン（AirPods Pro 3、Powerbeats Pro 2）、またはサードパーティ製のBluetoothデバイスのリアルタイム心拍数データを、OSCプロトコル経由で低遅延でデバイスに送信します。\nVRChat完全対応: VRChatのアバターパラメータ（アニメーションやエフェクトの制御）およびチャットボックスへの心拍数表示機能をネイティブサポート。\n高度なカスタマイズ: ターゲットIP、ポート、OSCアドレスを自由に設定でき、複雑なセットアップにも対応します。\n洗練されたデザイン: モダンで美しいインターフェースで、接続状態や心拍数データを一目で確認できます。\nプライバシー第一: あなたの健康データは完全にあなたの管理下にあります。データはあなたが指定したローカルIPまたはドメインへのみ直接送信され、外部のクラウドサーバー等は一切経由しません。\n\n*本アプリはVRChat Inc.またはYellow Dog Man Studios S.r.o.の承認、推奨、またはサポートを受けているものではありません。OSCプロトコルを通じて送信される心拍数データのみがVRChatまたはResoniteクライアントによって取得可能です。この技術的な相互作用を除き、これらとの間に提携関係はありません。",
-      "sellerUrl": "http://linktr.ee/foxxoccino",
-      "bundleId": "com.folf.heartrateOSC",
       "averageUserRatingForCurrentVersion": 4.33333,
-      "averageUserRating": 4.33333,
+      "contentAdvisoryRating": "4+",
       "trackCensoredName": "PulseOSC: VRChatで心拍数表示",
+      "trackViewUrl": "https://apps.apple.com/jp/app/pulseosc-vrchat%E3%81%A7%E5%BF%83%E6%8B%8D%E6%95%B0%E8%A1%A8%E7%A4%BA/id6757429299?uo=4",
+      "userRatingCountForCurrentVersion": 3,
+      "trackContentRating": "4+",
+      "averageUserRating": 4.33333,
+      "sellerUrl": "http://linktr.ee/foxxoccino",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -204,10 +202,12 @@
       ],
       "fileSizeBytes": "8753152",
       "formattedPrice": "¥200",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 3,
-      "trackViewUrl": "https://apps.apple.com/jp/app/pulseosc-vrchat%E3%81%A7%E5%BF%83%E6%8B%8D%E6%95%B0%E8%A1%A8%E7%A4%BA/id6757429299?uo=4",
-      "trackContentRating": "4+",
+      "genreIds": [
+        "6013",
+        "6002"
+      ],
+      "price": 200,
+      "releaseDate": "2026-01-08T08:00:00Z",
       "userRatingCount": 3,
       "country": "JPN"
     }

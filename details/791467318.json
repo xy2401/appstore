@@ -192,9 +192,6 @@
       "userRatingCount": 162
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/vargo-anesthesia-inc/id441512939?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/90/ec4390d2-b47b-69d7-6bf3-1f135538b47f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/90/ec4390d2-b47b-69d7-6bf3-1f135538b47f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
@@ -355,27 +352,27 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/90/ec4390d2-b47b-69d7-6bf3-1f135538b47f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "bundleId": "com.insertnamehere.VargoMasterApp",
-      "averageUserRating": 4.69101,
+      "features": [
+        "iosUniversal"
+      ],
       "contentAdvisoryRating": "17+",
       "trackCensoredName": "Vargo Anesthesia Mega App",
       "trackViewUrl": "https://apps.apple.com/us/app/vargo-anesthesia-mega-app/id791467318?uo=4",
-      "price": 79.99,
+      "averageUserRating": 4.69101,
+      "artistId": 441512939,
+      "artistName": "Vargo Anesthesia Inc",
       "genres": [
         "Medical",
         "Reference"
       ],
-      "artistId": 441512939,
-      "artistName": "Vargo Anesthesia Inc",
-      "primaryGenreName": "Medical",
-      "primaryGenreId": 6020,
-      "genreIds": [
-        "6020",
-        "6006"
-      ],
+      "price": 79.99,
+      "sellerName": "Vargo Anesthesia Inc",
       "trackId": 791467318,
       "trackName": "Vargo Anesthesia Mega App",
       "minimumOsVersion": "15.0",
+      "releaseDate": "2014-01-09T00:00:51Z",
+      "primaryGenreName": "Medical",
+      "primaryGenreId": 6020,
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-14T03:35:18Z",
       "releaseNotes": "bug fixes and performance improvements.",
@@ -390,10 +387,13 @@
       "formattedPrice": "$79.99",
       "userRatingCountForCurrentVersion": 178,
       "trackContentRating": "17+",
-      "sellerUrl": "http://vargoanesthesia.com",
       "averageUserRatingForCurrentVersion": 4.69101,
-      "releaseDate": "2014-01-09T00:00:51Z",
-      "sellerName": "Vargo Anesthesia Inc",
+      "sellerUrl": "http://vargoanesthesia.com",
+      "bundleId": "com.insertnamehere.VargoMasterApp",
+      "genreIds": [
+        "6020",
+        "6006"
+      ],
       "userRatingCount": 178,
       "country": "USA"
     }

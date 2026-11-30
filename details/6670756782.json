@@ -143,9 +143,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Häufig/stark ausgeprägt: medizinische/Behandlungs-Informationen"
-      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/d6/34/a8d634d6-7001-9b5e-1eb8-bd68d4e6f4a2/01-iphone-1-startseite.png/320x480bb.jpg",
@@ -171,21 +168,30 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/8c/bc/db8cbc24-0ab7-df0d-5f55-bf44dae820f9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "bundleId": "ch.zahnunfallzentrum.accident2",
+      "advisories": [
+        "Häufig/stark ausgeprägt: medizinische/Behandlungs-Informationen"
+      ],
       "trackCensoredName": "AcciDent 4.0",
       "trackViewUrl": "https://apps.apple.com/de/app/accident-4-0/id6670756782?uo=4",
       "contentAdvisoryRating": "17+",
       "averageUserRating": 5,
-      "price": 2.99,
       "artistId": 1321553968,
       "artistName": "Andreas Filippi",
+      "genres": [
+        "Medizin"
+      ],
+      "price": 2.99,
+      "bundleId": "ch.zahnunfallzentrum.accident2",
+      "trackId": 6670756782,
+      "trackName": "AcciDent 4.0",
       "releaseDate": "2024-09-11T07:00:00Z",
-      "sellerName": "Andreas Filippi",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6020"
       ],
-      "trackId": 6670756782,
-      "trackName": "AcciDent 4.0",
+      "primaryGenreName": "Medical",
+      "primaryGenreId": 6020,
+      "sellerName": "Andreas Filippi",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-20T00:20:03Z",
       "releaseNotes": "• Übersichten zu Frakturen und Dislokationen passen ohne Scrollen auf den Bildschirm\n• Startseite nutzt den Platz auf dem iPhone besser\n• Kurze Seiten lassen sich nicht mehr ins Leere scrollen\n• Kleinere Verbesserungen an Darstellung und Texten",
@@ -193,21 +199,15 @@
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Zahnunfälle nehmen zu! Und dennoch ist die Zahntraumatologie in der Praxis ein Gebiet, in dem oftmals die Routine fehlt. Hier hilft AcciDent. Ohne viel suchen zu müssen, findet man im Notfall schnell alle nötigen Informationen für eine adäquate Diagnostik und Therapie.\n\nNACHSCHLAGEN IM NOTFALL\n• Diagnostik und Klassifikation von Zahnunfällen\n• Frakturen: vom Schmelzriss bis zur Kronen-Wurzel-Fraktur\n• Dislokationen: Konkussion, Lockerung, laterale Dislokation, Extrusion, Intrusion, Avulsion\n• Milchzahntrauma, Resorptionen und Nachsorge\n• Techniken: Replantation, Schienung, partielle Pulpotomie und mehr\n\nDOKUMENTIEREN\n• Befundbogen als Schritt-für-Schritt-Assistent\n• Zahnschema mit Einzeichnen der Frakturlinie\n• Fotos direkt aus der Kamera ergänzen\n• Fertiger Befund als PDF – teilen oder archivieren\n\nARCHIV\n• Alle Befunde lokal auf dem Gerät, mit Suche und Sortierung\n• Jederzeit erneut öffnen, ergänzen und weitergeben\n\nANKYLOSE-RECHNER\n• Zu erwartende Körpergrösse und Infraposition aus den Grössen der Eltern\n\nPRAXISDATEN\n• Einmal hinterlegen – sie erscheinen automatisch auf jedem Befund\n\nAlle Daten bleiben lokal auf Ihrem Gerät. AcciDent erhebt keine Nutzungsdaten und überträgt keine Patientendaten.\n\nDeutsch und Englisch. Herausgegeben von Weiger · Krastl · Filippi.",
+      "trackContentRating": "17+",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "77601792",
       "formattedPrice": "2,99 €",
       "userRatingCountForCurrentVersion": 7,
-      "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 5,
       "sellerUrl": "https://andreas-filippi.ch",
-      "primaryGenreName": "Medical",
-      "primaryGenreId": 6020,
-      "minimumOsVersion": "15.0",
-      "genres": [
-        "Medizin"
-      ],
+      "averageUserRatingForCurrentVersion": 5,
       "userRatingCount": 7,
       "country": "DEU"
     }

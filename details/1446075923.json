@@ -233,6 +233,7 @@
       "userRatingCount": 349938
     },
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/c4/18/b8c41858-92a6-9dd8-b2e6-d9c1b00e0e1d/64f1eee5-bdf9-40ce-8458-c52559d8e303_JP-JP_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/5b/bc/175bbc83-8167-2466-1232-5d36a0a0aaa0/d593dbb1-2fc5-4fc2-9cc3-ccd55b2abe6c_JP-JP_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
@@ -249,8 +250,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bc/32/4a/bc324a7f-5031-609e-dc6d-5aaf416c630e/b7347a27-582a-4967-af23-c4c8b6e10095_JP_Tablet_-_iOS_-_MultiTitles.jpg/552x414bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/disney/id284888248?uo=4",
       "features": [
         "iosUniversal"
       ],
@@ -388,6 +391,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "kind": "software",
       "advisories": [
         "まれ／軽度な医療または治療情報",
         "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
@@ -398,11 +402,8 @@
         "まれ／軽度なホラーまたは恐怖に関するテーマ",
         "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及"
       ],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/disney/id284888248?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
-      "sellerUrl": "https://disneyplus.com",
+      "averageUserRating": 4.70479,
+      "trackCensoredName": "Disney+",
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -435,48 +436,57 @@
       ],
       "fileSizeBytes": "328974336",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 349996,
+      "contentAdvisoryRating": "12+",
+      "trackViewUrl": "https://apps.apple.com/jp/app/disney/id1446075923?uo=4",
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.70489,
-      "releaseNotes": "Disney+へようこそ。Disney+ではディズニー、ピクサー、マーベル、スター・ウォーズ、ナショナル ジオグラフィック、スターのバラエティ豊富な作品が見放題。最新作、オリジナルシリーズや映画、クラシック映画、懐かしの作品など、お楽しみください。Disney+ オリジナルシリーズの『マンダロリアン』や『ロキ』、大人気の『デッドプール』や『アナと雪の女王２』はじめ、隠れた名作や続々登場する新作をストリーミング視聴、ダウンロードできます。",
+      "userRatingCountForCurrentVersion": 350012,
+      "averageUserRatingForCurrentVersion": 4.70479,
+      "sellerUrl": "https://disneyplus.com",
       "artistId": 284888248,
       "artistName": "Disney",
       "genres": [
         "エンターテインメント"
       ],
       "price": 0,
-      "trackId": 1446075923,
-      "trackName": "Disney+",
       "bundleId": "com.disney.disneyplus",
+      "minimumOsVersion": "16.5",
       "genreIds": [
         "6016"
       ],
-      "sellerName": "Disney Electronic Content, Inc.",
+      "trackId": 1446075923,
+      "trackName": "Disney+",
+      "releaseDate": "2021-10-26T07:00:00Z",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
-      "releaseDate": "2021-10-26T07:00:00Z",
-      "minimumOsVersion": "16.5",
+      "sellerName": "Disney Electronic Content, Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
+      "releaseNotes": "Disney+へようこそ。Disney+ではディズニー、ピクサー、マーベル、スター・ウォーズ、ナショナル ジオグラフィック、スターのバラエティ豊富な作品が見放題。最新作、オリジナルシリーズや映画、クラシック映画、懐かしの作品など、お楽しみください。Disney+ オリジナルシリーズの『マンダロリアン』や『ロキ』、大人気の『デッドプール』や『アナと雪の女王２』はじめ、隠れた名作や続々登場する新作をストリーミング視聴、ダウンロードできます。",
       "version": "5.22.1",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "Disney+ではディズニー、ピクサー、マーベル、スター・ウォーズ、ナショナル ジオグラフィックなどの映画やドラマ、アニメが見放題。\n \nDisney+ オリジナルシリーズの『マンダロリアン』、『ロキ』、『一流シェフのファミリーレストラン』をはじめ、大ヒット作『ミラベルと魔法だらけの家』、『アバター』、『ガーディアンズ・オブ・ギャラクシー』、イッキ見必須のシリーズ『グレイズ・アナトミー』、『クリミナル・マインド』、『9-1-1 LA救命最前線』など、隠れた名作や次々に追加される新作をお楽しみください。\n \nDisney+のサブスクリプションには以下が含まれます。\n• 続々登場する新作オリジナル、大ヒット映画、話題のシリーズ\n• 視聴履歴に基づいたおすすめの作品の表示\n• お子さまの視聴に安心のペアレンタルコントロール\n• 追加料金なし。サブスクリプションの解約はいつでも可能（解約後は次の課金タイミングが来るまでの間、ご視聴いただけます）\n• 4台（または2台）のデバイスで同時視聴（サービス・プランによって異なります）\n• 続々追加される4Kで視聴できる作品（Disney+ プレミアムプランのみ、視聴には4K対応デバイスが必要になります）*\n• IMAX版拡大アスペクト比で楽しめる大迫力の映像（Disney+が利用可能な地域ではマーベル／ピクサー作品の一部を対応デバイスで視聴できます）*\n\nDisney+の詳細は、http://help.disneyplus.comをご覧ください  \nDisney+利用規約、その他のポリシーはhttps://disneyplus.com/legalをご確認ください。\n\n*画質と音質は、インターネットサービス、デバイスの機能、コンテンツの種類およびサービス・プランによって異なります。\nDisney+で視聴できる作品は、国や地域によって異なる場合があります。\n上記の作品を含め、一部の作品は、お住まいの国や地域では視聴できない場合があります。",
-      "trackCensoredName": "Disney+",
-      "trackViewUrl": "https://apps.apple.com/jp/app/disney/id1446075923?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.70489,
-      "userRatingCount": 349996,
+      "userRatingCount": 350012,
       "country": "JPN"
     },
     {
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/us/developer/disney/id284888248?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/91/33/1e9133b8-a215-796b-2e02-e0b06e7997bf/01._EN-US_Mobile_-_iOS_-_5.5_-_Home.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/e9/f6/f8e9f6ec-1ff1-1102-0c70-a7ad8c691d2b/02._EN-US_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/19/e4/5619e4fd-1cba-a32b-2977-6568cc57d33a/03._EN-US_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/61/bb/9261bb49-931c-b610-4cc5-c7e6f52df805/04._EN-US_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/e8/d8/ece8d882-d795-8a1f-d7a7-612d879f8cbb/05._EN-US_Mobile_-_iOS_-_5.5_-_Details.jpg/392x696bb.jpg"
       ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/7e/33/927e3317-c5e7-88da-b14e-799c998269c5/01._EN-US_Tablet_-_iOS_-_Home.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/c1/51/85c151fe-3097-5920-8dab-1a6a89163171/02._EN-US_Tablet_-_iOS_-_Originals.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/69/2f/94692f67-5fef-e0b7-258e-72741b1ba5e4/03._EN-US_Tablet_-_iOS_-_Movies.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/12/33/071233ed-7ea4-7c4a-2bbb-9db59eb598da/04._EN-US_Tablet_-_iOS_-_PCON.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/aa/96/94aa9682-96b6-fbe3-e649-1e9f19186cf3/05._EN-US_Tablet_-_iOS_-_Details_Page.jpg/552x414bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -611,6 +621,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [
         "Infrequent/Mild Medical/Treatment Information",
         "Infrequent/Mild Profanity or Crude Humor",
@@ -622,51 +635,9 @@
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References"
       ],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/91/33/1e9133b8-a215-796b-2e02-e0b06e7997bf/01._EN-US_Mobile_-_iOS_-_5.5_-_Home.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f8/e9/f6/f8e9f6ec-1ff1-1102-0c70-a7ad8c691d2b/02._EN-US_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/19/e4/5619e4fd-1cba-a32b-2977-6568cc57d33a/03._EN-US_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/61/bb/9261bb49-931c-b610-4cc5-c7e6f52df805/04._EN-US_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/e8/d8/ece8d882-d795-8a1f-d7a7-612d879f8cbb/05._EN-US_Mobile_-_iOS_-_5.5_-_Details.jpg/392x696bb.jpg"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/7e/33/927e3317-c5e7-88da-b14e-799c998269c5/01._EN-US_Tablet_-_iOS_-_Home.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/c1/51/85c151fe-3097-5920-8dab-1a6a89163171/02._EN-US_Tablet_-_iOS_-_Originals.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/69/2f/94692f67-5fef-e0b7-258e-72741b1ba5e4/03._EN-US_Tablet_-_iOS_-_Movies.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/12/33/071233ed-7ea4-7c4a-2bbb-9db59eb598da/04._EN-US_Tablet_-_iOS_-_PCON.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/aa/96/94aa9682-96b6-fbe3-e649-1e9f19186cf3/05._EN-US_Tablet_-_iOS_-_Details_Page.jpg/552x414bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "releaseNotes": "Disney+ now has even more content on our never-ending quest to create and share the best stories from Disney, Pixar, Marvel, Star Wars and National Geographic. We will continue to be a place for you to feel something with every story, whatever your mood, wherever you might be.",
-      "trackCensoredName": "Disney+",
-      "trackViewUrl": "https://apps.apple.com/us/app/disney/id1446075923?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.58811,
-      "artistId": 284888248,
-      "artistName": "Disney",
-      "genres": [
-        "Entertainment"
-      ],
-      "price": 0,
-      "bundleId": "com.disney.disneyplus",
-      "releaseDate": "2019-11-11T08:00:00Z",
-      "minimumOsVersion": "16.5",
-      "trackId": 1446075923,
-      "trackName": "Disney+",
-      "genreIds": [
-        "6016"
-      ],
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "sellerName": "Disney Electronic Content, Inc.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
-      "version": "5.22.1",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Disney+ is the streaming home of your favorite stories. With beloved movies and series from Disney, Pixar, Marvel, Star Wars, National Geographic, there's always something to explore. Stream the latest movie releases, exclusive Original series, and highly anticipated matchups all in Disney+.\n\nStream Originals like Marvel Studios’ Loki and fan favorites like Encanto and The Simpsons.\n\nWith a Disney+ subscription plan you will get to experience:\n• Exclusive new Originals from Disney, Pixar, Marvel, Star Wars, and National Geographic.\n• Access to new releases, timeless classics, and past seasons of your favorite TV shows.\n• A live feed of ABC News and Streams that offer carefully curated, continuous programming based on seasonality or interest, from across the Disney+ library*\n• Over 100 titles in 4K UHD and HDR.\n• The ability to watch on multiple screens at once at no extra cost.\n• Multiple parental control features including Profile PIN and Kid-Proof Exit. Easily adjust a profile’s Content Rating settings for a viewing experience that suits everyone\n• IMAX Enhanced, see the full scale and scope with IMAX's expanded aspect ratio. Available with certain Marvel and Pixar titles and accessible on all devices where Disney+ is supported.\n• A curated selection of unlocked Hulu content in the Hulu hub within the Disney+ app.**\n• A curated selection of highly anticipated live sports events, ESPN Originals, and studio programming in the ESPN hub within the Disney+ app**\n\nFor help with Disney+, please visit: http://help.disneyplus.com\nFor our Subscriber Agreement and other policies please visit: https://disneyplus.com/legal/subscriber-agreement\nYour California Privacy Rights: https://www.disneyplus.com/legal/your-california-privacy-rights\nDo Not Sell My Information: https://www.disneyplus.com/legal/privacy-policy\n\nThe content available on Disney+ may vary by region. Some titles shown above may not be available in your country.\n\n*Select Streams are currently available only with the Disney+ Premium plan. ABC News is not rated and will require a profile's Content Rating settings to be set to TV-MA. All other Streams are rated on a program-by-program basis.\n\n**Content subject to change. U.S. residents, 18+ only. A limited selection of content from Hulu and ESPN+ are now available to all Disney+ subscribers. To access the full ESPN+ on Disney+ and Hulu on Disney+ experiences, you must bundle those services with your Disney+ subscription.",
-      "sellerUrl": "https://disneyplus.com",
+      "artistViewUrl": "https://apps.apple.com/us/developer/disney/id284888248?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -699,17 +670,73 @@
       ],
       "fileSizeBytes": "328974336",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 1979475,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.58811,
-      "userRatingCount": 1979475,
+      "bundleId": "com.disney.disneyplus",
+      "averageUserRatingForCurrentVersion": 4.58793,
+      "sellerUrl": "https://disneyplus.com",
+      "userRatingCountForCurrentVersion": 1979986,
+      "artistId": 284888248,
+      "artistName": "Disney",
+      "genres": [
+        "Entertainment"
+      ],
+      "price": 0,
+      "trackId": 1446075923,
+      "trackName": "Disney+",
+      "minimumOsVersion": "16.5",
+      "releaseNotes": "Disney+ now has even more content on our never-ending quest to create and share the best stories from Disney, Pixar, Marvel, Star Wars and National Geographic. We will continue to be a place for you to feel something with every story, whatever your mood, wherever you might be.",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "sellerName": "Disney Electronic Content, Inc.",
+      "releaseDate": "2019-11-11T08:00:00Z",
+      "genreIds": [
+        "6016"
+      ],
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
+      "version": "5.22.1",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Disney+ is the streaming home of your favorite stories. With beloved movies and series from Disney, Pixar, Marvel, Star Wars, National Geographic, there's always something to explore. Stream the latest movie releases, exclusive Original series, and highly anticipated matchups all in Disney+.\n\nStream Originals like Marvel Studios’ Loki and fan favorites like Encanto and The Simpsons.\n\nWith a Disney+ subscription plan you will get to experience:\n• Exclusive new Originals from Disney, Pixar, Marvel, Star Wars, and National Geographic.\n• Access to new releases, timeless classics, and past seasons of your favorite TV shows.\n• A live feed of ABC News and Streams that offer carefully curated, continuous programming based on seasonality or interest, from across the Disney+ library*\n• Over 100 titles in 4K UHD and HDR.\n• The ability to watch on multiple screens at once at no extra cost.\n• Multiple parental control features including Profile PIN and Kid-Proof Exit. Easily adjust a profile’s Content Rating settings for a viewing experience that suits everyone\n• IMAX Enhanced, see the full scale and scope with IMAX's expanded aspect ratio. Available with certain Marvel and Pixar titles and accessible on all devices where Disney+ is supported.\n• A curated selection of unlocked Hulu content in the Hulu hub within the Disney+ app.**\n• A curated selection of highly anticipated live sports events, ESPN Originals, and studio programming in the ESPN hub within the Disney+ app**\n\nFor help with Disney+, please visit: http://help.disneyplus.com\nFor our Subscriber Agreement and other policies please visit: https://disneyplus.com/legal/subscriber-agreement\nYour California Privacy Rights: https://www.disneyplus.com/legal/your-california-privacy-rights\nDo Not Sell My Information: https://www.disneyplus.com/legal/privacy-policy\n\nThe content available on Disney+ may vary by region. Some titles shown above may not be available in your country.\n\n*Select Streams are currently available only with the Disney+ Premium plan. ABC News is not rated and will require a profile's Content Rating settings to be set to TV-MA. All other Streams are rated on a program-by-program basis.\n\n**Content subject to change. U.S. residents, 18+ only. A limited selection of content from Hulu and ESPN+ are now available to all Disney+ subscribers. To access the full ESPN+ on Disney+ and Hulu on Disney+ experiences, you must bundle those services with your Disney+ subscription.",
+      "averageUserRating": 4.58793,
+      "trackCensoredName": "Disney+",
+      "trackViewUrl": "https://apps.apple.com/us/app/disney/id1446075923?uo=4",
+      "contentAdvisoryRating": "12+",
+      "userRatingCount": 1979986,
       "country": "USA"
     },
     {
       "artistViewUrl": "https://apps.apple.com/de/developer/disney/id284888248?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/ea/9e/51ea9eb9-92c1-5174-9550-16e73aa02cf6/DE-DE_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/da/2d/cbda2d66-5bb0-574a-4105-3b45c64aa581/DE-DE_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/77/49/b67749d9-2d8e-aba8-08c3-e1bc7c502a10/DE-DE_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/8b/22/d48b2204-f8ca-6076-39d1-48d013682382/DE-DE_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/25/17/f72517f5-3a9f-3ce0-65f5-6c8ce01d501d/DE-DE_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/fb/c7/93fbc774-6bdb-e9f3-3401-e617db100f2c/DE-DE_Mobile_-_iOS_-_5.5_-_MultiTitles.jpg/392x696bb.jpg"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/77/6e/17776eaf-56e9-e827-31e2-25e207af3c14/DE-DE_Tablet_-_iOS_-_Home.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/92/cc/dc92cc0c-5321-5b37-2fdd-337e5e83787a/DE-DE_Tablet_-_iOS_-_Originals.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/42/0c/c1420c2d-8d25-3f54-ffb6-96f7082c4466/DE-DE_Tablet_-_iOS_-_Movies.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0f/8c/510f8c2a-09d5-99f6-051e-c719dbb0e560/DE-DE_Tablet_-_iOS_-_PCON.jpg/552x414bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/f3/6c/7cf36cca-fd80-0128-2966-fae74476096a/DE-DE_Tablet_-_iOS_-_MultiTitles.jpg/552x414bb.jpg"
+      ],
+      "advisories": [
+        "Selten/schwach ausgeprägt: medizinische/Behandlungs-Informationen",
+        "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor",
+        "Selten/schwach ausgeprägt: sexuelle Inhalte oder Nacktheit",
+        "Selten/schwach ausgeprägt: Zeichentrick- oder Fantasy-Gewalt",
+        "Selten/schwach ausgeprägt: Szenen mit erotischen Anspielungen",
+        "Selten/schwach ausgeprägt: realistisch dargestellte Gewalt",
+        "Selten/schwach ausgeprägt: Horror-/Gruselszenen",
+        "Selten/schwach ausgeprägt: Gebrauch von Alkohol, Tabak oder Drogen bzw. Verweise hierzu"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -844,65 +871,16 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Selten/schwach ausgeprägt: medizinische/Behandlungs-Informationen",
-        "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor",
-        "Selten/schwach ausgeprägt: sexuelle Inhalte oder Nacktheit",
-        "Selten/schwach ausgeprägt: Zeichentrick- oder Fantasy-Gewalt",
-        "Selten/schwach ausgeprägt: Szenen mit erotischen Anspielungen",
-        "Selten/schwach ausgeprägt: realistisch dargestellte Gewalt",
-        "Selten/schwach ausgeprägt: Horror-/Gruselszenen",
-        "Selten/schwach ausgeprägt: Gebrauch von Alkohol, Tabak oder Drogen bzw. Verweise hierzu"
-      ],
       "kind": "software",
       "features": [
         "iosUniversal"
       ],
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/ea/9e/51ea9eb9-92c1-5174-9550-16e73aa02cf6/DE-DE_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cb/da/2d/cbda2d66-5bb0-574a-4105-3b45c64aa581/DE-DE_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/77/49/b67749d9-2d8e-aba8-08c3-e1bc7c502a10/DE-DE_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/8b/22/d48b2204-f8ca-6076-39d1-48d013682382/DE-DE_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/25/17/f72517f5-3a9f-3ce0-65f5-6c8ce01d501d/DE-DE_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/fb/c7/93fbc774-6bdb-e9f3-3401-e617db100f2c/DE-DE_Mobile_-_iOS_-_5.5_-_MultiTitles.jpg/392x696bb.jpg"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/77/6e/17776eaf-56e9-e827-31e2-25e207af3c14/DE-DE_Tablet_-_iOS_-_Home.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/92/cc/dc92cc0c-5321-5b37-2fdd-337e5e83787a/DE-DE_Tablet_-_iOS_-_Originals.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/42/0c/c1420c2d-8d25-3f54-ffb6-96f7082c4466/DE-DE_Tablet_-_iOS_-_Movies.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0f/8c/510f8c2a-09d5-99f6-051e-c719dbb0e560/DE-DE_Tablet_-_iOS_-_PCON.jpg/552x414bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/f3/6c/7cf36cca-fd80-0128-2966-fae74476096a/DE-DE_Tablet_-_iOS_-_MultiTitles.jpg/552x414bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "averageUserRating": 4.59588,
       "trackCensoredName": "Disney+",
       "trackViewUrl": "https://apps.apple.com/de/app/disney/id1446075923?uo=4",
       "contentAdvisoryRating": "12+",
-      "genres": [
-        "Unterhaltung"
-      ],
-      "artistId": 284888248,
-      "artistName": "Disney",
-      "minimumOsVersion": "16.5",
-      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "sellerName": "Disney Electronic Content, Inc.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6016"
-      ],
-      "releaseDate": "2020-03-23T07:00:00Z",
-      "releaseNotes": "Diese neue Version von Disney+ enthält Aktualisierungen und Problembehebungen, die das Streaming-Erlebnis auf sämtlichen Endgeräten verbessern.",
-      "version": "5.22.1",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Hol dir mit Disney+ unbegrenzte Unterhaltung nach Hause und streame aktuelle Neuerscheinungen von Disney, Pixar, Marvel, Star Wars, National Geographic und weiteren.\n \nDich erwarten erstklassige Originals wie The Mandalorian, Loki und The Bear: King of the Kitchen, Blockbuster wie Encanto, Avatar und Guardians of the Galaxy sowie Serien zum Binge-Watching wie Die Simpsons, Criminal Minds und Grey's Anatomy.\n \nMit Disney+ genießt du folgende Vorteile:\n• Jede Woche brandneue Originals, Blockbuster und unvergessliche Serien\n• Personalisierte Empfehlungen basierend auf deinen Favoriten\n• Zuverlässige Kindersicherung für familienfreundliches Streamen\n• Ohne versteckte Kosten, Kündigung jederzeit möglich*\n \nHilfe zu Disney+ erhältst du unter: http://help.disneyplus.com. Unseren Nutzungsvertrag und andere Richtlinien findest du unter: https://disneyplus.com/legal/subscriber-agreement \n* Zum Ende des Abrechnungszeitraums wirksam. \nDie Inhalte auf Disney+ können je nach Land variieren.\nEinige der oben genannten Titel sind in deinem Land ggf. nicht verfügbar.",
-      "averageUserRatingForCurrentVersion": 4.59588,
-      "bundleId": "com.disney.disneyplus",
+      "averageUserRating": 4.59582,
+      "averageUserRatingForCurrentVersion": 4.59582,
       "sellerUrl": "https://disneyplus.com",
-      "userRatingCountForCurrentVersion": 179539,
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -935,38 +913,37 @@
       ],
       "fileSizeBytes": "328974336",
       "formattedPrice": "Gratis",
+      "userRatingCountForCurrentVersion": 179667,
       "trackContentRating": "12+",
+      "genres": [
+        "Unterhaltung"
+      ],
+      "price": 0,
+      "artistId": 284888248,
+      "artistName": "Disney",
+      "bundleId": "com.disney.disneyplus",
+      "minimumOsVersion": "16.5",
       "trackName": "Disney+",
       "trackId": 1446075923,
-      "price": 0,
-      "userRatingCount": 179539,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "releaseDate": "2020-03-23T07:00:00Z",
+      "sellerName": "Disney Electronic Content, Inc.",
+      "releaseNotes": "Diese neue Version von Disney+ enthält Aktualisierungen und Problembehebungen, die das Streaming-Erlebnis auf sämtlichen Endgeräten verbessern.",
+      "version": "5.22.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Hol dir mit Disney+ unbegrenzte Unterhaltung nach Hause und streame aktuelle Neuerscheinungen von Disney, Pixar, Marvel, Star Wars, National Geographic und weiteren.\n \nDich erwarten erstklassige Originals wie The Mandalorian, Loki und The Bear: King of the Kitchen, Blockbuster wie Encanto, Avatar und Guardians of the Galaxy sowie Serien zum Binge-Watching wie Die Simpsons, Criminal Minds und Grey's Anatomy.\n \nMit Disney+ genießt du folgende Vorteile:\n• Jede Woche brandneue Originals, Blockbuster und unvergessliche Serien\n• Personalisierte Empfehlungen basierend auf deinen Favoriten\n• Zuverlässige Kindersicherung für familienfreundliches Streamen\n• Ohne versteckte Kosten, Kündigung jederzeit möglich*\n \nHilfe zu Disney+ erhältst du unter: http://help.disneyplus.com. Unseren Nutzungsvertrag und andere Richtlinien findest du unter: https://disneyplus.com/legal/subscriber-agreement \n* Zum Ende des Abrechnungszeitraums wirksam. \nDie Inhalte auf Disney+ können je nach Land variieren.\nEinige der oben genannten Titel sind in deinem Land ggf. nicht verfügbar.",
+      "genreIds": [
+        "6016"
+      ],
+      "userRatingCount": 179667,
       "country": "DEU"
     },
     {
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [
-        "Scènes rares/modérées de contenu à caractère médical",
-        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
-        "Scènes rares/modérées à caractère sexuel ou de nudité",
-        "Scènes rares/modérées de violence (animation ou fantastique)",
-        "Scènes rares/modérées réservées aux adultes (suggestives)",
-        "Scènes rares/modérées de violence réaliste",
-        "Scènes rares/modérées d’horreur ou d’épouvante",
-        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue"
-      ],
-      "kind": "software",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/0a/d0/400ad0c8-18e6-80ed-ee8d-c54b84065098/FR-FR_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/19/49/d9194906-0869-6ed0-0ccf-12cbc3cab1ad/FR-FR_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/d8/35/12d835ec-3da3-cdff-17f4-ed4777623a95/FR-FR_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/fc/0e/7dfc0ebf-8ca0-8e76-3799-7ca8255f2a76/FR-FR_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/72/90/307290ca-abfb-6a0d-a2cd-e0b490fd8362/FR-FR_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/1a/0f/e51a0f65-bf73-6258-941c-6521287506cc/FR-FR_Mobile_-_iOS_-_5.5_-_MultiTitles.jpg/392x696bb.jpg"
-      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/1e/b4/291eb428-1547-47b2-9bd6-9205fb8c98c3/FR-FR_Tablet_-_iOS_-_Home.jpg/552x414bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/22/db/0022db23-9a56-3bdd-6bb5-4b650cd248f9/FR-FR_Tablet_-_iOS_-_Originals.jpg/552x414bb.jpg",
@@ -975,9 +952,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/03/29/540329b5-bd2e-1320-0c97-15f61a2b88aa/FR-FR_Tablet_-_iOS_-_MultiTitles.jpg/552x414bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/disney/id284888248?uo=4",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/0a/d0/400ad0c8-18e6-80ed-ee8d-c54b84065098/FR-FR_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/19/49/d9194906-0869-6ed0-0ccf-12cbc3cab1ad/FR-FR_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/d8/35/12d835ec-3da3-cdff-17f4-ed4777623a95/FR-FR_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/fc/0e/7dfc0ebf-8ca0-8e76-3799-7ca8255f2a76/FR-FR_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/72/90/307290ca-abfb-6a0d-a2cd-e0b490fd8362/FR-FR_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/1a/0f/e51a0f65-bf73-6258-941c-6521287506cc/FR-FR_Mobile_-_iOS_-_5.5_-_MultiTitles.jpg/392x696bb.jpg"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1112,28 +1095,23 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "Cette nouvelle version de Disney+ comprend des mises à jour et des correctifs qui contribuent à améliorer l'expérience sur tous les appareils.",
-      "price": 0,
-      "genres": [
-        "Divertissement"
+      "advisories": [
+        "Scènes rares/modérées de contenu à caractère médical",
+        "Scènes rares/modérées d’humour vulgaire ou blasphématoire",
+        "Scènes rares/modérées à caractère sexuel ou de nudité",
+        "Scènes rares/modérées de violence (animation ou fantastique)",
+        "Scènes rares/modérées réservées aux adultes (suggestives)",
+        "Scènes rares/modérées de violence réaliste",
+        "Scènes rares/modérées d’horreur ou d’épouvante",
+        "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue"
       ],
-      "artistId": 284888248,
-      "artistName": "Disney",
-      "releaseDate": "2020-04-06T07:00:00Z",
-      "genreIds": [
-        "6016"
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/disney/id284888248?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
       ],
-      "sellerName": "Disney Electronic Content, Inc.",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "5.22.1",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Disney+ vous offre un monde de divertissement sans limites en vous proposant le catalogue le plus riche des productions de Disney, Pixar, Marvel, Star Wars, National Geographic et bien d'autres encore.\n\nRegardez en streaming des programmes originaux incontournables comme The Mandalorian, Loki et The Bear, des grands films comme Encanto, Avatar ou Les Gardiens de la Galaxie, ainsi que des séries cultes comme Les Simpson, Esprits criminels ou Grey's Anatomy.\n\nAvec Disney+, vous profiterez de tous ces avantages :\n- Des nouvelles productions originales, des films à succès et des séries spectaculaires ajoutés chaque semaine\n- Des recommandations personnalisées basées sur vos préférences de lecture \n- Un contrôle parental robuste pour un usage adapté à toute la famille\n- Sans coût supplémentaire, et avec la possibilité de résilier à tout moment*\n\n\nPour obtenir de l'aide sur Disney+, veuillez consulter : http://help.disneyplus.com.\nPour consulter nos Conditions générales d'abonnement et nos autres conditions, rendez-vous sur : \nhttps://disneyplus.com/legal/subscriber-agreement\n* Résiliation effective à la fin de la période de facturation en cours.\nLe contenu disponible sur Disney+ peut varier selon les zones géographiques.\nCertains titres présentés ci-dessus peuvent ne pas être disponibles dans votre pays.",
-      "sellerUrl": "https://disneyplus.com",
-      "averageUserRating": 4.64473,
-      "trackCensoredName": "Disney+",
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -1166,23 +1144,46 @@
       ],
       "fileSizeBytes": "328974336",
       "formattedPrice": "Gratuit",
-      "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 187696,
-      "trackViewUrl": "https://apps.apple.com/fr/app/disney/id1446075923?uo=4",
+      "userRatingCountForCurrentVersion": 187848,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.64473,
+      "averageUserRatingForCurrentVersion": 4.6447,
+      "sellerUrl": "https://disneyplus.com",
+      "artistId": 284888248,
+      "artistName": "Disney",
+      "genres": [
+        "Divertissement"
+      ],
+      "price": 0,
       "bundleId": "com.disney.disneyplus",
       "trackId": 1446075923,
       "trackName": "Disney+",
-      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
+      "releaseDate": "2020-04-06T07:00:00Z",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "sellerName": "Disney Electronic Content, Inc.",
+      "isVppDeviceBasedLicensingEnabled": true,
       "minimumOsVersion": "16.5",
-      "userRatingCount": 187696,
+      "genreIds": [
+        "6016"
+      ],
+      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
+      "releaseNotes": "Cette nouvelle version de Disney+ comprend des mises à jour et des correctifs qui contribuent à améliorer l'expérience sur tous les appareils.",
+      "version": "5.22.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Disney+ vous offre un monde de divertissement sans limites en vous proposant le catalogue le plus riche des productions de Disney, Pixar, Marvel, Star Wars, National Geographic et bien d'autres encore.\n\nRegardez en streaming des programmes originaux incontournables comme The Mandalorian, Loki et The Bear, des grands films comme Encanto, Avatar ou Les Gardiens de la Galaxie, ainsi que des séries cultes comme Les Simpson, Esprits criminels ou Grey's Anatomy.\n\nAvec Disney+, vous profiterez de tous ces avantages :\n- Des nouvelles productions originales, des films à succès et des séries spectaculaires ajoutés chaque semaine\n- Des recommandations personnalisées basées sur vos préférences de lecture \n- Un contrôle parental robuste pour un usage adapté à toute la famille\n- Sans coût supplémentaire, et avec la possibilité de résilier à tout moment*\n\n\nPour obtenir de l'aide sur Disney+, veuillez consulter : http://help.disneyplus.com.\nPour consulter nos Conditions générales d'abonnement et nos autres conditions, rendez-vous sur : \nhttps://disneyplus.com/legal/subscriber-agreement\n* Résiliation effective à la fin de la période de facturation en cours.\nLe contenu disponible sur Disney+ peut varier selon les zones géographiques.\nCertains titres présentés ci-dessus peuvent ne pas être disponibles dans votre pays.",
+      "contentAdvisoryRating": "12+",
+      "trackCensoredName": "Disney+",
+      "trackViewUrl": "https://apps.apple.com/fr/app/disney/id1446075923?uo=4",
+      "averageUserRating": 4.6447,
+      "userRatingCount": 187848,
       "country": "FRA"
     },
     {
       "artistViewUrl": "https://apps.apple.com/gb/developer/disney/id284888248?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
@@ -1320,7 +1321,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "isGameCenterEnabled": false,
       "advisories": [
         "Infrequent/Mild Medical/Treatment Information",
         "Infrequent/Mild Profanity or Crude Humour",
@@ -1332,14 +1332,6 @@
         "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References"
       ],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/7a/52/c07a5236-65e3-9714-0111-2fe96be48537/01.EN-GB_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/68/fd/d868fda5-eb23-0470-3d15-d3d230047bf5/02.EN-GB_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/8b/90/1b8b908a-3fc0-0e58-1333-d57de9e6eaee/03.EN-GB_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/c0/6a/73c06a79-f7b6-88f9-85f4-849d15489c19/04EN-GB_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/98/0d/e9980d37-b64d-f514-5cdb-94e029a054b9/05.EN-GB_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/c1/74/77c174a2-38b0-668b-e348-16dd90489171/06.EN-GB_Mobile_-_iOS_-_5.5_-_MultiTitles.jpg/392x696bb.jpg"
-      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/73/88/ee7388bc-73a5-91ae-e5c2-57a3749c119d/01.EN-GB_Tablet_-_iOS_-_Home.jpg/552x414bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/7a/4d/3c7a4d18-21ad-9bc9-2cfd-4371a08da899/02.EN-GB_Tablet_-_iOS_-_Originals.jpg/552x414bb.jpg",
@@ -1349,35 +1341,37 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/04/20/c9042033-641e-f439-37eb-4ce174e477ff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
-      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
-      "releaseNotes": "Keep your Disney+ app updated to make sure you don’t miss out on the best possible streaming experience.",
-      "averageUserRating": 4.6905,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/7a/52/c07a5236-65e3-9714-0111-2fe96be48537/01.EN-GB_Mobile_-_iOS_-_5.5_-_Home_-_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/68/fd/d868fda5-eb23-0470-3d15-d3d230047bf5/02.EN-GB_Mobile_-_iOS_-_5.5_-_Home_-_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/8b/90/1b8b908a-3fc0-0e58-1333-d57de9e6eaee/03.EN-GB_Mobile_-_iOS_-_5.5_-_Originals.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/c0/6a/73c06a79-f7b6-88f9-85f4-849d15489c19/04EN-GB_Mobile_-_iOS_-_5.5_-_Movies.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/98/0d/e9980d37-b64d-f514-5cdb-94e029a054b9/05.EN-GB_Mobile_-_iOS_-_5.5_-_PCON.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/c1/74/77c174a2-38b0-668b-e348-16dd90489171/06.EN-GB_Mobile_-_iOS_-_5.5_-_MultiTitles.jpg/392x696bb.jpg"
+      ],
+      "averageUserRating": 4.69047,
       "trackCensoredName": "Disney+",
       "trackViewUrl": "https://apps.apple.com/gb/app/disney/id1446075923?uo=4",
       "contentAdvisoryRating": "12+",
       "genres": [
         "Entertainment"
       ],
+      "price": 0,
       "artistId": 284888248,
       "artistName": "Disney",
-      "price": 0,
-      "bundleId": "com.disney.disneyplus",
-      "releaseDate": "2020-03-23T07:00:00Z",
-      "minimumOsVersion": "16.5",
-      "trackId": 1446075923,
-      "trackName": "Disney+",
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
-      "genreIds": [
-        "6016"
-      ],
       "sellerName": "Disney Electronic Content, Inc.",
+      "minimumOsVersion": "16.5",
+      "currentVersionReleaseDate": "2026-11-19T20:50:57Z",
       "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 1446075923,
+      "trackName": "Disney+",
+      "releaseNotes": "Keep your Disney+ app updated to make sure you don’t miss out on the best possible streaming experience.",
       "version": "5.22.1",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "**NEW APP**\nWith the world’s greatest stories from Disney, Pixar, Marvel, Star Wars and National Geographic, plus general entertainment with Hulu, discover everything you imagined, plus more, with Disney+. Watch the latest blockbuster movies, award-winning original series, documentaries, classics, exclusive specials, all in one place.\n\nStream and download original series like Only Murders in the Building, Andor, and Daredevil: Born Again plus fan favourites including The Simpsons, Grey's Anatomy and Mufasa: The Lion King. With fresh stories added regularly, there's also something new to explore.\n\nWith Disney+, you get:\n\n• Exclusive originals from the creators of Disney, Pixar, Marvel, Star Wars, National Geographic and Hulu\n• ESPN Africa’s two linear channels\n• Access to hit TV series, movies, throwbacks, and timeless classics\n• Easy-to-use parental controls for family-friendly viewing\n• An ever-growing selection of titles in 4K (compatible equipment required)\n• The capacity to watch on four devices at once at no extra cost\n• Recommendations tailored to you\n\nFor help with Disney+, please visit: help.apps.disneyplus.com\nFor our Subscriber Agreement and other policies please visit: https://www.apps.disneyplus.com/subscriberagreement\n\nThe content available on Disney+ may vary by region. Some titles shown above may not be available in your country.",
-      "sellerUrl": "https://disneyplus.com",
       "languageCodesISO2A": [
         "AR",
         "HR",
@@ -1410,10 +1404,16 @@
       ],
       "fileSizeBytes": "328974336",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 319043,
+      "userRatingCountForCurrentVersion": 319057,
       "trackContentRating": "12+",
-      "averageUserRatingForCurrentVersion": 4.6905,
-      "userRatingCount": 319043,
+      "sellerUrl": "https://disneyplus.com",
+      "averageUserRatingForCurrentVersion": 4.69047,
+      "bundleId": "com.disney.disneyplus",
+      "genreIds": [
+        "6016"
+      ],
+      "releaseDate": "2020-03-23T07:00:00Z",
+      "userRatingCount": 319057,
       "country": "GBR"
     }
   ]

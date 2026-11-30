@@ -200,10 +200,13 @@
       "userRatingCount": 63649
     },
     {
-      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
+      "artistViewUrl": "https://apps.apple.com/us/developer/nasa/id355542146?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/b1/c7/49b1c750-82fc-69bd-dce4-db06959b8899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/b1/c7/49b1c750-82fc-69bd-dce4-db06959b8899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -340,9 +343,6 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/nasa/id355542146?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/b1/c7/49b1c750-82fc-69bd-dce4-db06959b8899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/b1/c7/49b1c750-82fc-69bd-dce4-db06959b8899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/44/7e/9f447ecf-f8b0-c6f9-50fb-6015f496c7bd/2bb8e61e-b4a1-49fd-a1c0-520660a9912d_IMG_2870-5.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/56/74/e956746a-aa18-be75-151e-64dc38a92b31/c6ba9a80-d965-4761-8956-3e2eb96e533b_IMG_2871-5.PNG/392x696bb.png",
@@ -361,46 +361,46 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/b1/c7/49b1c750-82fc-69bd-dce4-db06959b8899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/512x512bb.jpg",
+      "contentAdvisoryRating": "4+",
+      "bundleId": "gov.nasa.NASA",
+      "trackCensoredName": "NASA",
+      "trackViewUrl": "https://apps.apple.com/us/app/nasa/id334325516?uo=4",
+      "averageUserRating": 4.82554,
       "currentVersionReleaseDate": "2026-11-20T03:19:15Z",
+      "releaseNotes": "- Added guardrail to verify correct image is shown in the image browser when selected from an image rail in the Home tab or the Images tab\n- Fixed loading of image notifications to the correct image\n- Fixed issue where the Use Location Services would sometimes disappear from the location picker\n- Fixed issue when media.video is first loaded and the loader gets ahead of the data source\n- Fixed issue where sky view gets behind the realtime position in the sky\n- Added the location picker button to the visible pass view (list) so users can select from this view\n- Fixed display of location in the visible pass view when coming from the this week calendar view",
+      "price": 0,
       "artistId": 355542146,
       "artistName": "NASA",
       "trackId": 334325516,
       "trackName": "NASA",
-      "bundleId": "gov.nasa.NASA",
-      "releaseNotes": "- Added guardrail to verify correct image is shown in the image browser when selected from an image rail in the Home tab or the Images tab\n- Fixed loading of image notifications to the correct image\n- Fixed issue where the Use Location Services would sometimes disappear from the location picker\n- Fixed issue when media.video is first loaded and the loader gets ahead of the data source\n- Fixed issue where sky view gets behind the realtime position in the sky\n- Added the location picker button to the visible pass view (list) so users can select from this view\n- Fixed display of location in the visible pass view when coming from the this week calendar view",
-      "releaseDate": "2009-10-23T07:00:00Z",
       "minimumOsVersion": "17.0",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "genreIds": [
         "6017",
         "6006"
       ],
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
       "sellerName": "NASA",
       "isVppDeviceBasedLicensingEnabled": true,
       "version": "6.94",
       "wrapperType": "software",
       "currency": "USD",
       "description": "The redesigned NASA App unlocks access to the new NASA+ video streaming service, plus all the latest NASA images, news, mission information, podcasts, and interactive augmented reality experiences to explore -- putting the universe at your fingertips!\n\nWith the NASA App, you'll be able to:\n•\tExplore with unlimited access to NASA+, featuring all of NASA's official live coverage and original on-demand video series. No subscription required.\n•\tEasily view over 21,000 of the latest NASA images\n•\tRate images and explore all of the highest rated ones\n•\tRead all the latest NASA news and feature articles\n•\tGet the latest updates on Artemis, the James Webb Space Telescope, and other exciting NASA missions. \n•\tListen to our podcasts featuring astronauts and experts who take you on a tour of the galaxy without ever leaving Earth.\n•\tSet an alert for when the International Space Station will fly over your location and use the Sky View feature to help you locate the station during the visible pass\n•\tExperience our rovers and rockets up close and personal with augmented reality. \n•\tAnd so much more!\n\nDownload the updated NASA App now!",
-      "averageUserRating": 4.82557,
-      "trackCensoredName": "NASA",
-      "trackViewUrl": "https://apps.apple.com/us/app/nasa/id334325516?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.82557,
-      "userRatingCountForCurrentVersion": 63700,
+      "averageUserRatingForCurrentVersion": 4.82554,
+      "formattedPrice": "Free",
+      "userRatingCountForCurrentVersion": 63704,
       "trackContentRating": "4+",
       "sellerUrl": "http://www.nasa.gov/nasa-app",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "54276096",
-      "formattedPrice": "Free",
-      "price": 0,
+      "releaseDate": "2009-10-23T07:00:00Z",
       "genres": [
         "Education",
         "Reference"
       ],
-      "userRatingCount": 63700,
+      "userRatingCount": 63704,
       "country": "USA"
     }
   ]

@@ -213,10 +213,6 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/17/03/b0170317-5644-bd55-6140-76ed466b3366/AppIcon-Release-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -351,18 +347,22 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/17/03/b0170317-5644-bd55-6140-76ed466b3366/AppIcon-Release-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/17/03/b0170317-5644-bd55-6140-76ed466b3366/AppIcon-Release-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.03763,
       "sellerUrl": "https://www.xbox.com/en-US/apps/family-settings-app",
-      "averageUserRatingForCurrentVersion": 4.03925,
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "89627648",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 6367,
+      "userRatingCountForCurrentVersion": 6376,
       "trackContentRating": "4+",
       "releaseNotes": "Minor bug fixes and Enhancements.",
       "artistId": 298856275,
@@ -372,29 +372,29 @@
         "Entertainment"
       ],
       "price": 0,
-      "releaseDate": "2020-09-23T07:00:00Z",
       "bundleId": "com.microsoft.XboxFamily",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "primaryGenreName": "Lifestyle",
+      "primaryGenreId": 6012,
+      "sellerName": "Microsoft Corporation",
+      "releaseDate": "2020-09-23T07:00:00Z",
+      "trackId": 1507406707,
+      "trackName": "XBOX Family Settings",
+      "minimumOsVersion": "16",
       "genreIds": [
         "6012",
         "6016"
       ],
-      "minimumOsVersion": "16",
-      "primaryGenreName": "Lifestyle",
-      "primaryGenreId": 6012,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Microsoft Corporation",
-      "trackId": 1507406707,
-      "trackName": "XBOX Family Settings",
       "currentVersionReleaseDate": "2026-11-02T04:06:04Z",
       "version": "2026.10.30",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Game time now comes with more peace of mind with the XBOX Family Settings app. Easily manage your children’s activities on XBOX consoles and enable gaming options that are right for your family. Quickly get into the fun by adding your children to your family account in a snap. Set screen time, update content restrictions, and stay on top of incoming friend requests, all in real time.\n \nPlease refer to Microsoft’s EULA for Terms of Service for Microsoft’s gaming applications on iOS. By installing the app, you agree to these terms and conditions: https://aka.ms/MobileGamingEULA",
+      "averageUserRating": 4.03763,
       "trackCensoredName": "XBOX Family Settings",
       "trackViewUrl": "https://apps.apple.com/us/app/xbox-family-settings/id1507406707?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.03925,
-      "userRatingCount": 6367,
+      "userRatingCount": 6376,
       "country": "USA"
     }
   ]

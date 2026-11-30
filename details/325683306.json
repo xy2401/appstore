@@ -212,9 +212,6 @@
       "userRatingCount": 42717
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/aviation-data-systems-inc/id294802544?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/9b/88/df9b884f-ac3f-08f9-4166-485fd4fff68a/MyRadarProIOS-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/9b/88/df9b884f-ac3f-08f9-4166-485fd4fff68a/MyRadarProIOS-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
@@ -377,27 +374,27 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/9b/88/df9b884f-ac3f-08f9-4166-485fd4fff68a/MyRadarProIOS-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "bundleId": "com.fboweb.MyRadarPro",
-      "averageUserRating": 4.836,
+      "features": [
+        "iosUniversal"
+      ],
       "contentAdvisoryRating": "4+",
       "trackCensoredName": "MyRadar Weather Radar Pro",
       "trackViewUrl": "https://apps.apple.com/us/app/myradar-weather-radar-pro/id325683306?uo=4",
-      "price": 5.99,
+      "averageUserRating": 4.83607,
+      "artistId": 294802544,
+      "artistName": "Aviation Data Systems, Inc",
       "genres": [
         "Weather",
         "Navigation"
       ],
-      "artistId": 294802544,
-      "artistName": "Aviation Data Systems, Inc",
-      "primaryGenreName": "Weather",
-      "primaryGenreId": 6001,
-      "genreIds": [
-        "6001",
-        "6010"
-      ],
+      "price": 5.99,
+      "sellerName": "Aviation Data Systems, Inc",
       "trackId": 325683306,
       "trackName": "MyRadar Weather Radar Pro",
       "minimumOsVersion": "16.6",
+      "releaseDate": "2009-08-10T00:09:30Z",
+      "primaryGenreName": "Weather",
+      "primaryGenreId": 6001,
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-09T22:18:53Z",
       "releaseNotes": "This release is a general bug fix and performance improvement release!\n\nNotable fixes in this release:\n- Fixed an issue that caused photos taken while an iPhone Duo was unfolded to appear sideways on the upload screen.\n- Fixed an issue that caused the Forecast Bar to cover the toolbar or appear in the wrong place when MyRadar was in Split View on an iPhone Duo.\n- Fixed an issue that made it difficult to view or select map types in Map Options on an upright, unfolded iPhone Duo.\n- Fixed an issue that could cause the app to freeze on iPad after expanding the Forecast Bar or rotating the screen.\n- Fixed a crash that could occur when a video ad started—for example, after closing and reopening a traffic camera.\n- Fixed a crash that could occur on iPhone Duo when switching away from MyRadar.",
@@ -418,13 +415,16 @@
       ],
       "fileSizeBytes": "245789696",
       "formattedPrice": "$5.99",
-      "userRatingCountForCurrentVersion": 43103,
+      "userRatingCountForCurrentVersion": 43109,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.83607,
       "sellerUrl": "https://myradar.com",
-      "averageUserRatingForCurrentVersion": 4.836,
-      "releaseDate": "2009-08-10T00:09:30Z",
-      "sellerName": "Aviation Data Systems, Inc",
-      "userRatingCount": 43103,
+      "bundleId": "com.fboweb.MyRadarPro",
+      "genreIds": [
+        "6001",
+        "6010"
+      ],
+      "userRatingCount": 43109,
       "country": "USA"
     }
   ]

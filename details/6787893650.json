@@ -2,8 +2,13 @@
   "resultCount": 1,
   "results": [
     {
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/fr/developer/kitva-limited/id6784130432?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -139,9 +144,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/95/84/06958403-d19e-c950-1744-780ebd857eae/03_see_who_is_live.png/320x480bb.jpg",
@@ -159,30 +162,34 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/kitva-limited/id6784130432?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/04/67/de046725-caf4-69c4-3da5-9c065524ac9a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "price": 0.99,
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 1,
+      "trackCensoredName": "i-Walkie",
+      "trackViewUrl": "https://apps.apple.com/fr/app/i-walkie/id6787893650?uo=4",
+      "artistId": 6784130432,
+      "artistName": "KitVa Limited",
       "genres": [
         "Utilitaires",
         "Divertissement"
       ],
-      "artistId": 6784130432,
-      "artistName": "KitVa Limited",
-      "minimumOsVersion": "15.6",
-      "sellerName": "KitVa Limited",
+      "price": 0.99,
       "bundleId": "kitva.ios.iwalkie",
+      "genreIds": [
+        "6002",
+        "6016"
+      ],
+      "minimumOsVersion": "15.6",
+      "releaseDate": "2026-08-01T07:00:00Z",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "trackId": 6787893650,
-      "trackName": "i-Walkie",
+      "sellerName": "KitVa Limited",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2026-08-01T07:00:00Z",
       "releaseNotes": "- iPhone Duo Support\n- Bug Fixes\n- Improved Connectivity",
       "version": "2.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Walkie-Talkie that allows you to connect with others and stay in touch.\nAny apple devices!",
+      "averageUserRatingForCurrentVersion": 1,
       "sellerUrl": "http://www.kitva.ai",
       "languageCodesISO2A": [
         "EN",
@@ -196,16 +203,9 @@
       "formattedPrice": "0,99 €",
       "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 1,
-      "averageUserRating": 1,
-      "trackCensoredName": "i-Walkie",
-      "trackViewUrl": "https://apps.apple.com/fr/app/i-walkie/id6787893650?uo=4",
-      "contentAdvisoryRating": "4+",
+      "trackId": 6787893650,
+      "trackName": "i-Walkie",
       "currentVersionReleaseDate": "2026-11-18T21:41:07Z",
-      "genreIds": [
-        "6002",
-        "6016"
-      ],
       "userRatingCount": 1,
       "country": "FRA"
     }

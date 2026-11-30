@@ -205,7 +205,6 @@
       "userRatingCount": 118200
     },
     {
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/a6/a7/4aa6a747-3f3f-84d8-6cee-82ea65b0c597/ae798bfa-45f7-41bf-9555-7bb005972d07_screen_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/0c/0e/e10c0e21-ff4e-a23f-8305-70ddef543b23/e6ad3724-e5a7-4e93-bf08-0f95e61b7283_screen_2.png/392x696bb.png",
@@ -229,19 +228,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/26/03/1b26037c-7131-ad6a-3f99-6b95824b0e9a/screen_9.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/1c/2a/cb1c2a84-ac64-eaa9-9cea-dc132c56b511/AppIcon-0-0-1x_U007epad-0-5-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/1c/2a/cb1c2a84-ac64-eaa9-9cea-dc132c56b511/AppIcon-0-0-1x_U007epad-0-5-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/1c/2a/cb1c2a84-ac64-eaa9-9cea-dc132c56b511/AppIcon-0-0-1x_U007epad-0-5-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/t-media-tech-llc/id1586018947?uo=4",
-      "advisories": [
-        "Infrequent/Mild Contests",
-        "Infrequent/Mild Realistic Violence",
-        "Infrequent/Mild Medical/Treatment Information",
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Infrequent/Mild Cartoon or Fantasy Violence",
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Mature/Suggestive Themes"
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/c7/14/71c71402-37a8-4bf8-41cd-e515b8f9b44a/AppIcon-0-0-1x_U007epad-0-5-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
       ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -377,12 +367,20 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
+      "advisories": [
+        "Infrequent/Mild Medical/Treatment Information",
+        "Infrequent/Mild Cartoon or Fantasy Violence",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Contests",
+        "Infrequent/Mild Profanity or Crude Humor",
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Realistic Violence"
       ],
-      "averageUserRating": 4.51671,
-      "trackCensoredName": "Truth Social",
+      "kind": "software",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/c7/14/71c71402-37a8-4bf8-41cd-e515b8f9b44a/AppIcon-0-0-1x_U007epad-0-5-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/t-media-tech-llc/id1586018947?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/c7/14/71c71402-37a8-4bf8-41cd-e515b8f9b44a/AppIcon-0-0-1x_U007epad-0-5-85-220.png/60x60bb.jpg",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -399,14 +397,13 @@
         "TR",
         "VI"
       ],
-      "fileSizeBytes": "114925568",
+      "fileSizeBytes": "119614464",
       "formattedPrice": "Free",
-      "contentAdvisoryRating": "17+",
-      "userRatingCountForCurrentVersion": 118436,
-      "trackViewUrl": "https://apps.apple.com/us/app/truth-social/id1586018825?uo=4",
+      "userRatingCountForCurrentVersion": 118441,
       "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.51661,
       "sellerUrl": "https://truthsocial.com",
-      "averageUserRatingForCurrentVersion": 4.51671,
+      "releaseNotes": "Text overlays in Creator Studio\nYou can now add text to your videos in Creator Studio. Pick from a range of fonts, templates and animations, then place and style your text right on the video.\n\nBug fixes and improvements",
       "artistId": 1586018947,
       "artistName": "T Media Tech LLC",
       "genres": [
@@ -415,25 +412,28 @@
       ],
       "price": 0,
       "bundleId": "com.tmediatech.truthsocial",
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2022-02-21T08:00:00Z",
       "minimumOsVersion": "16.0",
+      "trackName": "Truth Social",
+      "trackId": 1586018825,
       "genreIds": [
         "6005",
         "6009"
       ],
-      "releaseDate": "2022-02-21T08:00:00Z",
-      "trackName": "Truth Social",
-      "trackId": 1586018825,
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
       "sellerName": "T Media Tech LLC",
-      "currentVersionReleaseDate": "2026-11-16T14:03:38Z",
-      "releaseNotes": "- Translate posts and replies right in the app\n- Improved UI for Truth Social links in Truths\n- Improved tap handling on Truths\n- Bug fixes and improvements",
-      "version": "1.28.4",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-25T14:24:26Z",
+      "version": "1.29.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Follow the Truth!\n\nWhat exactly is Truth Social's \"Big Tent\" approach?\n\nThink of a giant outdoor event tent at your best friend's wedding. Who's there? The combination of multiple families from all over the United States, and the world. Uncle Jim from Atlanta is a proud libertarian. Aunt Kellie from Texas is a staunch conservative. Your cousin John from California is a die-hard liberal. And guess what? They're all together to have an amazing time and share their different viewpoints on the world. Although we don't always agree with each other, we welcome these varied opinions and the robust conversation they bring.\n\nLet your voice be heard. Sign up, join the conversation, and share your unique opinion by posting a Truth, Re-Truth, photo, news story, or video link to communicate with your friends, customers, and the world. Stay informed about breaking news while staying directly connected with the people who influence you – don't be shocked if they take your Truth viral!\n\nKey Features\nProfile - Express your unique personality by setting up a profile, avatar, and background. Begin to track your personal connections through follower and following counts as well as history for your posts and likes.\n\nTruth Feed - Get the scoop on the latest thoughts and activities from the people, organizations, and news outlets that interest you. The Truth Feed contains posts from all those you follow brought to life with the help of thumbnail photos, links, and more.\n\nSearch - Truth Social really starts to become interesting as you connect with others. Search for a voice that you find interesting and easily follow them right from the search list or view their profile first before deciding.\n\nNotifications - Stay engaged as you build a following. See who's following you and who's interacting with your Truth's.\n\nTerms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "userRatingCount": 118436,
+      "trackCensoredName": "Truth Social",
+      "trackViewUrl": "https://apps.apple.com/us/app/truth-social/id1586018825?uo=4",
+      "contentAdvisoryRating": "17+",
+      "averageUserRating": 4.51661,
+      "userRatingCount": 118441,
       "country": "USA"
     }
   ]

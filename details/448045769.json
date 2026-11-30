@@ -2,6 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/fr/developer/deep-scoring-ltd/id417113541?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/91/e4/ae91e416-0249-f3ef-c1a3-ceac2aa5baec/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/91/e4/ae91e416-0249-f3ef-c1a3-ceac2aa5baec/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/01/ba/a601ba65-db43-89e5-505b-7710703c3485/iPhone_18_Pro_Max-1-Single_Session.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/26/96/b9269661-e927-f993-7d3c-f1de497904b4/iPhone_18_Pro_Max-2-Preview.png/320x480bb.jpg",
@@ -23,10 +26,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/7c/51/407c5188-f851-39ce-cc46-606bba278270/iPad_Pro_13-inch__U0028M5_U0029-8-Charts.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/91/e4/ae91e416-0249-f3ef-c1a3-ceac2aa5baec/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/91/e4/ae91e416-0249-f3ef-c1a3-ceac2aa5baec/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ae/91/e4/ae91e416-0249-f3ef-c1a3-ceac2aa5baec/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/deep-scoring-ltd/id417113541?uo=4",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
@@ -161,13 +161,16 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [],
       "kind": "software",
+      "averageUserRating": 4.7072,
+      "contentAdvisoryRating": "4+",
+      "bundleId": "com.gabrowski.targetscan",
       "sellerUrl": "https://targetshootingapp.com/",
-      "averageUserRatingForCurrentVersion": 4.70946,
-      "averageUserRating": 4.70946,
       "trackCensoredName": "TargetScan - Pistol & Rifle",
       "languageCodesISO2A": [
         "CS",
@@ -184,37 +187,36 @@
       ],
       "fileSizeBytes": "6928384",
       "formattedPrice": "19,99 €",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 623,
+      "userRatingCountForCurrentVersion": 625,
       "trackViewUrl": "https://apps.apple.com/fr/app/targetscan-pistol-rifle/id448045769?uo=4",
       "trackContentRating": "4+",
-      "releaseNotes": "• Redesigned for iOS 27 with the new Liquid Glass look\n• Larger camera button, easier to press with cold fingers\n• Edit the session date directly in the session details\n• Long-press folders and sessions for quick actions\n• Gentle haptic feedback when selecting a shot in the scan preview\n• Share the summary target to more apps, including Journal, in higher resolution\n• Add SE 300m ELR target\n• Old iCloud sync between devices has been removed; your data stays on each device. New more reliable sync will be added in a future release\n• Requires iOS 17 or later",
+      "averageUserRatingForCurrentVersion": 4.7072,
+      "artistId": 417113541,
+      "artistName": "Deep Scoring Ltd",
       "genres": [
         "Sports",
         "Utilitaires"
       ],
-      "artistId": 417113541,
-      "artistName": "Deep Scoring Ltd",
-      "bundleId": "com.gabrowski.targetscan",
+      "price": 19.99,
+      "currentVersionReleaseDate": "2026-10-02T16:35:54Z",
       "releaseDate": "2011-07-12T00:54:44Z",
-      "primaryGenreName": "Sports",
-      "primaryGenreId": 6004,
-      "sellerName": "Deep Scoring Ltd",
       "minimumOsVersion": "17.0",
+      "releaseNotes": "• Redesigned for iOS 27 with the new Liquid Glass look\n• Larger camera button, easier to press with cold fingers\n• Edit the session date directly in the session details\n• Long-press folders and sessions for quick actions\n• Gentle haptic feedback when selecting a shot in the scan preview\n• Share the summary target to more apps, including Journal, in higher resolution\n• Add SE 300m ELR target\n• Old iCloud sync between devices has been removed; your data stays on each device. New more reliable sync will be added in a future release\n• Requires iOS 17 or later",
+      "trackId": 448045769,
+      "trackName": "TargetScan - Pistol & Rifle",
       "genreIds": [
         "6004",
         "6002"
       ],
-      "trackId": 448045769,
-      "trackName": "TargetScan - Pistol & Rifle",
+      "primaryGenreName": "Sports",
+      "primaryGenreId": 6004,
+      "sellerName": "Deep Scoring Ltd",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-02T16:35:54Z",
       "version": "8.0.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Scannez. Analysez. Améliorez.\nTargetScan compte les points de vos cibles papier à partir d'une photo. Photographiez la cible : TargetScan repère les impacts, calcule le score et analyse votre groupement, pour que vous sachiez exactement sur quoi travailler.\n\nSCORE\n• Score instantané, avec mouches et score au dixième\n• Reconnaissance automatique de la cible et des impacts, avec l'appareil photo ou depuis vos photos\n• Loupe « Eagle Eye » pour vérifier les impacts litigieux et ajuster leur position\n• Précision proche d'une jauge de mesure (0,2–0,5 mm selon le profil du projectile)\n\nANALYSE DU GROUPEMENT\n• Point d'impact moyen (PIM) : dérive et élévation pour régler vos organes de visée\n• Rayon moyen et dispersion maximale pour mesurer votre groupement\n• Analyse du score : voyez combien de points vous perdez à cause du réglage de la visée et combien à cause de la taille du groupement\n• Cible récapitulative avec tous les impacts de la session\n• Carte thermique de vos impacts sur plusieurs jours, semaines ou mois\n• Graphiques du score et du groupement sur plusieurs sessions\n\nJOURNAL DE TIR\n• Classez vos sessions dans des dossiers et suivez votre progression\n• Ajoutez des notes à vos sessions et videz votre tiroir : vos anciens résultats restent toujours accessibles\n• Sauvegarde dans iCloud et restauration à tout moment\n\nPARTAGE\n• Rapport de session en PDF à imprimer avec AirPrint ou à envoyer par e-mail\n• Partagez la cible récapitulative avec Messages, Mail, Journal et d'autres apps\n• Export des données au format CSV\n\nTABLE LUMINEUSE\n• Utilisez un deuxième iPhone ou iPad comme rétroéclairage pour faire ressortir les impacts\n\nCONFIDENTIALITÉ\n• Aucun compte, aucune publicité, aucun pistage. Vos données restent sur votre appareil\n\n***********************\n« Un super outil pour découvrir la répartition de ses touchés et faire des ajustements. Et elle est sympa à utiliser. »\nS7evie P\n\n« C'est la meilleure appli de tir que j'ai utilisée et que je vais continuer à utiliser. Le prix est intéressant aussi, avec tous les bénéfices d'un système d'entraînement complet pour une fraction du prix. »\nDusan Jakic\n\n« Cette appli a permis de rendre respectables les scores les plus embarrassants de nos tireurs en quelques petites semaines. »\nNorth of 68, Coach, Canada's Arctic\n\n« Cette appli m'a permis d'identifier mes habitudes de tir. C'est un super outil. Elle a renouvelé mon enthousiasme pour le sport. Je l'adore. »\nFridayB111\n***********************\n\nCIBLES PRISES EN CHARGE\nTargetScan prend en charge plus de 230 cibles, dont :\n\n・ Pistolet à air comprimé (4,5mm) - ISSF 10m \n・ Carabine à air comprimé (4,5mm) - ISSF 10m\n・ Pistolet (.22\", .30\", 38\", 9mm, .45\" ACP) - ISSF 25/50m\n・ Carabine de petits calibres (.22\", 6mm BR, .308 Win) - ISSF 50m\n\nDes questions, des problèmes, des commentaires ? Écrivez-nous à support@targetshootingapp.com\n\nVos cibles ne mentent pas. Analysez dès aujourd'hui vos anciennes cibles et progressez !",
-      "price": 19.99,
-      "userRatingCount": 623,
+      "userRatingCount": 625,
       "country": "FRA"
     }
   ]

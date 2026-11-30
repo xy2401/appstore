@@ -187,9 +187,6 @@
       "userRatingCount": 95
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "artistViewUrl": "https://apps.apple.com/us/developer/asa/id334278379?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/d3/50/8cd3503a-405a-a59e-1044-85ff649cf9ce/AppIcon-Remote-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/d3/50/8cd3503a-405a-a59e-1044-85ff649cf9ce/AppIcon-Remote-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
@@ -344,27 +341,27 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/d3/50/8cd3503a-405a-a59e-1044-85ff649cf9ce/AppIcon-Remote-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "bundleId": "com.asa2fly.Remote",
-      "averageUserRating": 4.19417,
+      "features": [
+        "iosUniversal"
+      ],
       "contentAdvisoryRating": "4+",
       "trackCensoredName": "Prepware Remote Pilot UAS",
       "trackViewUrl": "https://apps.apple.com/us/app/prepware-remote-pilot-uas/id1135991142?uo=4",
-      "price": 4.99,
+      "averageUserRating": 4.19417,
+      "artistId": 334278379,
+      "artistName": "ASA",
       "genres": [
         "Education",
         "Reference"
       ],
-      "artistId": 334278379,
-      "artistName": "ASA",
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "genreIds": [
-        "6017",
-        "6006"
-      ],
+      "price": 4.99,
+      "sellerName": "Aviation Supplies and Academics, Inc.",
       "trackId": 1135991142,
       "trackName": "Prepware Remote Pilot UAS",
       "minimumOsVersion": "15.0",
+      "releaseDate": "2016-07-21T00:11:19Z",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-10-21T19:02:09Z",
       "releaseNotes": "Updated the user interface for improved display and compatibility with iOS 27 and iPadOS 27.",
@@ -379,10 +376,13 @@
       "formattedPrice": "$4.99",
       "userRatingCountForCurrentVersion": 103,
       "trackContentRating": "4+",
-      "sellerUrl": "http://www.asa2fly.com",
       "averageUserRatingForCurrentVersion": 4.19417,
-      "releaseDate": "2016-07-21T00:11:19Z",
-      "sellerName": "Aviation Supplies and Academics, Inc.",
+      "sellerUrl": "http://www.asa2fly.com",
+      "bundleId": "com.asa2fly.Remote",
+      "genreIds": [
+        "6017",
+        "6006"
+      ],
       "userRatingCount": 103,
       "country": "USA"
     }
