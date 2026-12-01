@@ -2,13 +2,23 @@
   "resultCount": 3,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/and-a-dinosaur/id475577301?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/de/developer/and-a-dinosaur/id475577301?uo=4",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/de/40/46de40ca-61ec-e070-cc2a-9307fbfc8ce0/f261a659-acf5-4174-a3ea-a536708202bc_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/4f/01/6a4f0133-8f50-b5a5-4234-54ca232edecf/857e2af5-a81f-4a53-b784-8e4da5ada933_2.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/80/80/6b/80806bc3-c689-0fd3-f175-287a2f6f1f43/081c4099-53b0-4d30-9873-13da5c862337_1.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/80/f8/19/80f819d0-b27f-deb6-a68a-012fd6795204/77a81289-667c-43c7-8d97-73ebea556fa4_2.png/552x414bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
       "features": [
         "iosUniversal"
       ],
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -146,41 +156,10 @@
       ],
       "advisories": [],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/de/40/46de40ca-61ec-e070-cc2a-9307fbfc8ce0/f261a659-acf5-4174-a3ea-a536708202bc_1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/4f/01/6a4f0133-8f50-b5a5-4234-54ca232edecf/857e2af5-a81f-4a53-b784-8e4da5ada933_2.png/392x696bb.png"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/80/80/6b/80806bc3-c689-0fd3-f175-287a2f6f1f43/081c4099-53b0-4d30-9873-13da5c862337_1.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/80/f8/19/80f819d0-b27f-deb6-a68a-012fd6795204/77a81289-667c-43c7-8d97-73ebea556fa4_2.png/552x414bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "contentAdvisoryRating": "4+",
       "trackCensoredName": "Vinegar - Tube Cleaner",
       "trackViewUrl": "https://apps.apple.com/de/app/vinegar-tube-cleaner/id1591303229?uo=4",
-      "contentAdvisoryRating": "4+",
       "averageUserRating": 4.35637,
-      "releaseNotes": "- The PiP button should keep working after a video finishes in PiP\n- Fixed a clash with some adblockers",
-      "artistId": 475577301,
-      "price": 1.99,
-      "artistName": "And a Dinosaur",
-      "releaseDate": "2021-11-06T07:00:00Z",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "And a Dinosaur",
-      "minimumOsVersion": "15.0",
-      "trackId": 1591303229,
-      "trackName": "Vinegar - Tube Cleaner",
-      "genreIds": [
-        "6002",
-        "6008"
-      ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-18T17:22:00Z",
-      "version": "3.5.7",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.\n\nIt removes ads, restores picture-in-picture, and allows videos to play in the background when set to audio-only quality.\n\nNote: The phrase 'can read and alter webpages' in the permissions section is just an unfortunate choice of words. Vinegar needs access to the webpage to find the YouTube player and replace it. It's not doing anything creepy!\n\n(Also, do check out Vinegar's companion app, Baking Soda. It's essentially a less powerful version of Vinegar, but it works on all websites except YouTube.)",
       "averageUserRatingForCurrentVersion": 4.35637,
       "sellerUrl": "https://andadinosaur.com/launch-vinegar",
       "languageCodesISO2A": [
@@ -190,11 +169,32 @@
       "formattedPrice": "1,99 €",
       "userRatingCountForCurrentVersion": 463,
       "trackContentRating": "4+",
-      "bundleId": "com.andadinosaur.Vinegar",
+      "artistId": 475577301,
+      "artistName": "And a Dinosaur",
       "genres": [
         "Dienst­programme",
         "Foto und Video"
       ],
+      "price": 1.99,
+      "genreIds": [
+        "6002",
+        "6008"
+      ],
+      "trackId": 1591303229,
+      "trackName": "Vinegar - Tube Cleaner",
+      "minimumOsVersion": "15.0",
+      "releaseDate": "2021-11-06T07:00:00Z",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "sellerName": "And a Dinosaur",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-18T17:22:00Z",
+      "releaseNotes": "- The PiP button should keep working after a video finishes in PiP\n- Fixed a clash with some adblockers",
+      "version": "3.5.7",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.\n\nIt removes ads, restores picture-in-picture, and allows videos to play in the background when set to audio-only quality.\n\nNote: The phrase 'can read and alter webpages' in the permissions section is just an unfortunate choice of words. Vinegar needs access to the webpage to find the YouTube player and replace it. It's not doing anything creepy!\n\n(Also, do check out Vinegar's companion app, Baking Soda. It's essentially a less powerful version of Vinegar, but it works on all websites except YouTube.)",
+      "bundleId": "com.andadinosaur.Vinegar",
       "userRatingCount": 463,
       "country": "DEU"
     },
@@ -202,20 +202,7 @@
       "artistViewUrl": "https://apps.apple.com/fr/developer/and-a-dinosaur/id475577301?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/de/40/46de40ca-61ec-e070-cc2a-9307fbfc8ce0/f261a659-acf5-4174-a3ea-a536708202bc_1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/4f/01/6a4f0133-8f50-b5a5-4234-54ca232edecf/857e2af5-a81f-4a53-b784-8e4da5ada933_2.png/392x696bb.png"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/80/80/6b/80806bc3-c689-0fd3-f175-287a2f6f1f43/081c4099-53b0-4d30-9873-13da5c862337_1.png/552x414bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/80/f8/19/80f819d0-b27f-deb6-a68a-012fd6795204/77a81289-667c-43c7-8d97-73ebea556fa4_2.png/552x414bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -353,49 +340,65 @@
       ],
       "advisories": [],
       "kind": "software",
-      "averageUserRating": 4.15503,
-      "contentAdvisoryRating": "4+",
-      "bundleId": "com.andadinosaur.Vinegar",
-      "sellerUrl": "https://andadinosaur.com/launch-vinegar",
+      "features": [
+        "iosUniversal"
+      ],
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/de/40/46de40ca-61ec-e070-cc2a-9307fbfc8ce0/f261a659-acf5-4174-a3ea-a536708202bc_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/4f/01/6a4f0133-8f50-b5a5-4234-54ca232edecf/857e2af5-a81f-4a53-b784-8e4da5ada933_2.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/80/80/6b/80806bc3-c689-0fd3-f175-287a2f6f1f43/081c4099-53b0-4d30-9873-13da5c862337_1.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/80/f8/19/80f819d0-b27f-deb6-a68a-012fd6795204/77a81289-667c-43c7-8d97-73ebea556fa4_2.png/552x414bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
       "trackCensoredName": "Vinegar - Tube Cleaner",
+      "trackViewUrl": "https://apps.apple.com/fr/app/vinegar-tube-cleaner/id1591303229?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.15503,
+      "artistName": "And a Dinosaur",
+      "artistId": 475577301,
+      "genres": [
+        "Utilitaires",
+        "Photo et vidéo"
+      ],
+      "sellerName": "And a Dinosaur",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2021-11-06T07:00:00Z",
+      "releaseNotes": "- The PiP button should keep working after a video finishes in PiP\n- Fixed a clash with some adblockers",
+      "version": "3.5.7",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.\n\nIt removes ads, restores picture-in-picture, and allows videos to play in the background when set to audio-only quality.\n\nNote: The phrase 'can read and alter webpages' in the permissions section is just an unfortunate choice of words. Vinegar needs access to the webpage to find the YouTube player and replace it. It's not doing anything creepy!\n\n(Also, do check out Vinegar's companion app, Baking Soda. It's essentially a less powerful version of Vinegar, but it works on all websites except YouTube.)",
+      "bundleId": "com.andadinosaur.Vinegar",
+      "averageUserRatingForCurrentVersion": 4.15503,
+      "sellerUrl": "https://andadinosaur.com/launch-vinegar",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "9711616",
       "formattedPrice": "1,99 €",
       "userRatingCountForCurrentVersion": 129,
-      "trackViewUrl": "https://apps.apple.com/fr/app/vinegar-tube-cleaner/id1591303229?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.15503,
-      "artistId": 475577301,
-      "artistName": "And a Dinosaur",
-      "genres": [
-        "Utilitaires",
-        "Photo et vidéo"
-      ],
-      "price": 1.99,
-      "currentVersionReleaseDate": "2026-11-18T17:22:00Z",
-      "releaseDate": "2021-11-06T07:00:00Z",
       "minimumOsVersion": "15.0",
-      "releaseNotes": "- The PiP button should keep working after a video finishes in PiP\n- Fixed a clash with some adblockers",
-      "trackId": 1591303229,
-      "trackName": "Vinegar - Tube Cleaner",
       "genreIds": [
         "6002",
         "6008"
       ],
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "sellerName": "And a Dinosaur",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "3.5.7",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.\n\nIt removes ads, restores picture-in-picture, and allows videos to play in the background when set to audio-only quality.\n\nNote: The phrase 'can read and alter webpages' in the permissions section is just an unfortunate choice of words. Vinegar needs access to the webpage to find the YouTube player and replace it. It's not doing anything creepy!\n\n(Also, do check out Vinegar's companion app, Baking Soda. It's essentially a less powerful version of Vinegar, but it works on all websites except YouTube.)",
+      "currentVersionReleaseDate": "2026-11-18T17:22:00Z",
+      "price": 1.99,
+      "trackId": 1591303229,
+      "trackName": "Vinegar - Tube Cleaner",
       "userRatingCount": 129,
       "country": "FRA"
     },
     {
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/de/40/46de40ca-61ec-e070-cc2a-9307fbfc8ce0/f261a659-acf5-4174-a3ea-a536708202bc_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/4f/01/6a4f0133-8f50-b5a5-4234-54ca232edecf/857e2af5-a81f-4a53-b784-8e4da5ada933_2.png/392x696bb.png"
@@ -405,11 +408,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/80/f8/19/80f819d0-b27f-deb6-a68a-012fd6795204/77a81289-667c-43c7-8d97-73ebea556fa4_2.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/and-a-dinosaur/id475577301?uo=4",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -545,13 +546,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/and-a-dinosaur/id475577301?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.jpg",
+      "bundleId": "com.andadinosaur.Vinegar",
       "averageUserRatingForCurrentVersion": 4.375,
-      "averageUserRating": 4.375,
       "sellerUrl": "https://andadinosaur.com/launch-vinegar",
       "languageCodesISO2A": [
         "EN"
@@ -560,20 +560,13 @@
       "formattedPrice": "£1.99",
       "userRatingCountForCurrentVersion": 184,
       "trackContentRating": "4+",
-      "trackCensoredName": "Vinegar - Tube Cleaner",
-      "trackViewUrl": "https://apps.apple.com/gb/app/vinegar-tube-cleaner/id1591303229?uo=4",
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "Utilities",
-        "Photo & Video"
-      ],
       "artistId": 475577301,
       "artistName": "And a Dinosaur",
+      "price": 1.99,
+      "releaseDate": "2021-11-06T07:00:00Z",
       "trackId": 1591303229,
       "trackName": "Vinegar - Tube Cleaner",
-      "price": 1.99,
       "minimumOsVersion": "15.0",
-      "releaseNotes": "- The PiP button should keep working after a video finishes in PiP\n- Fixed a clash with some adblockers",
       "genreIds": [
         "6002",
         "6008"
@@ -583,12 +576,19 @@
       "sellerName": "And a Dinosaur",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-18T17:22:00Z",
+      "releaseNotes": "- The PiP button should keep working after a video finishes in PiP\n- Fixed a clash with some adblockers",
       "version": "3.5.7",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Vinegar is a Safari extension that replaces the YouTube player with a minimal HTML video tag.\n\nIt removes ads, restores picture-in-picture, and allows videos to play in the background when set to audio-only quality.\n\nNote: The phrase 'can read and alter webpages' in the permissions section is just an unfortunate choice of words. Vinegar needs access to the webpage to find the YouTube player and replace it. It's not doing anything creepy!\n\n(Also, do check out Vinegar's companion app, Baking Soda. It's essentially a less powerful version of Vinegar, but it works on all websites except YouTube.)",
-      "releaseDate": "2021-11-06T07:00:00Z",
-      "bundleId": "com.andadinosaur.Vinegar",
+      "averageUserRating": 4.375,
+      "trackCensoredName": "Vinegar - Tube Cleaner",
+      "trackViewUrl": "https://apps.apple.com/gb/app/vinegar-tube-cleaner/id1591303229?uo=4",
+      "contentAdvisoryRating": "4+",
+      "genres": [
+        "Utilities",
+        "Photo & Video"
+      ],
       "userRatingCount": 184,
       "country": "GBR"
     }

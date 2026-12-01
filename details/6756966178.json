@@ -192,7 +192,9 @@
       "userRatingCount": 42
     },
     {
-      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/hexa-software/id1702698881?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/0f/28/0f0f28b8-5bc4-8d83-20c7-2877d7d5f31d/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/0f/28/0f0f28b8-5bc4-8d83-20c7-2877d7d5f31d/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/05/a0/a305a052-9668-16d7-7e0f-2b4b45827328/1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/9c/5d/129c5dda-bc35-ee14-c82c-2b5fc0d43477/3.png/320x480bb.jpg",
@@ -208,7 +210,8 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/a9/00/c2a900dc-6e65-bb4e-28c4-c7d6f6550fbf/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-12-24_at_17.10.18.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/5a/23/5b5a23e7-a85c-ec63-50a3-6456d9f82f30/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/0f/28/0f0f28b8-5bc4-8d83-20c7-2877d7d5f31d/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -343,14 +346,14 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
+      "kind": "software",
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/hexa-software/id1702698881?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/5a/23/5b5a23e7-a85c-ec63-50a3-6456d9f82f30/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/5a/23/5b5a23e7-a85c-ec63-50a3-6456d9f82f30/V2boxPro-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "V2Box Pro - V2ray Client",
+      "trackViewUrl": "https://apps.apple.com/us/app/v2box-pro-v2ray-client/id6756966178?uo=4",
       "averageUserRatingForCurrentVersion": 3.96629,
       "languageCodesISO2A": [
         "AR",
@@ -363,39 +366,36 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "163779584",
+      "fileSizeBytes": "142099456",
       "formattedPrice": "$2.99",
       "userRatingCountForCurrentVersion": 89,
       "trackContentRating": "4+",
       "sellerUrl": "https://hexasoftware.dev/",
+      "averageUserRating": 3.96629,
       "artistId": 1702698881,
       "artistName": "Hexa Software",
       "genres": [
         "Utilities"
       ],
       "price": 2.99,
-      "trackId": 6756966178,
       "trackName": "V2Box Pro - V2ray Client",
-      "minimumOsVersion": "15.0",
-      "currentVersionReleaseDate": "2026-10-31T18:03:03Z",
-      "releaseDate": "2026-05-16T07:00:00Z",
+      "trackId": 6756966178,
       "genreIds": [
         "6002"
       ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "HEXA SOFTWARE YAZILIM LIMITED SIRKETI",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "• Smart Connect now skips a server that can't load, instead of failing to connect\n• WebSocket and HTTPUpgrade configs behind a CDN (such as Cloudflare) now connect\n• mKCP configs with a header type (dtls, srtp, utp, wechat-video, wireguard, dns) connect again\n• New .v2box file format: stronger encryption, and files that open only on the devices you choose, using their Public key (find yours in Settings)\n• .v2box files can now carry a whole subscription\n• Export has a \"Compatible with older apps\" option for people on older versions\n• Redesigned slide-to-connect in the Legacy layout: it shows when the VPN is connecting and when it's connected, and connects once you slide it most of the way\n• Better layouts on iPad and the iPhone Duo: screens sit in a centered column instead of stretching edge to edge, and adjust when you resize an iPad window\n• Fixed a VPN crash when the device wakes from sleep\n• Fixed the Control Center and Home Screen widget buttons, which often failed to start the VPN",
-      "version": "10.2.0",
+      "minimumOsVersion": "15.0",
+      "sellerName": "HEXA SOFTWARE YAZILIM LIMITED SIRKETI",
+      "releaseDate": "2026-05-16T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-30T14:40:35Z",
+      "releaseNotes": "New\n• Updated to Xray-core v26.11.9\n• MASQUE protocol support, including Cloudflare WARP\n• Hysteria2 gecko obfuscation\n• Paste a single Xray outbound into Custom Server, and the app builds the rest around it with your routing and DNS settings\n• Fetch a server's certificate fingerprint right from the edit screen\n\nImprovements\n• IPv6 traffic now goes through the VPN while FakeDNS is on, instead of around it\n• Better direct routing for Apple services, including push notifications\n• WireGuard now uses the DNS servers from your links and .conf files, and supports IPv6 endpoints\n• Hysteria2 links without a port now default to 443\n• JSON configs now keep newer Xray settings\n\nFixes\n• Hysteria2 port hopping now actually switches ports\n• Stop on Sleep now fully disconnects the VPN while your device sleeps, fixing battery drain on Mac\n• Auto-update no longer skips subscriptions when you leave the app",
+      "version": "10.2.1",
       "wrapperType": "software",
       "currency": "USD",
-      "description": "V2box Pro - VPN Internet network proxy , Supports multiple proxy protocols, such as Shadowsocks, V2ray, Vmess, Trojan , SSH , Socks, hysteria2, Ping Tunnel, Wireguard, DNSTT\n\n\n\nFeatures:\n\n- Support for adding custom servers proxy (Shadowsocks, v2ray, trojan, vless, vmess, SSH, hysteria2, Ping Tunnel, Wireguard)\n- Support Reality (xray)\n- Support vless vision\n- Support utls\n- Support SSH with UDP Gateway (udpgw)\n\n- Network Combiner, Improve speed and stability (Merge WiFi & Cellular)\n- Stop on Sleep (Improve Battery usage)\n- Share on Local SOCKS5 / HTTP (accessible over network)\n- Custom DNS setup (DOU,DOH,DOT)\n- Custom Flexible Routing\n\n\n\n- Multiple encryption protocol support, AES-128-GCM, AES-192-GCM, AES-256-GCM, Chacha20-IETF, Chacha20 - ietf - poly1305, xchacha20 ietf -- poly1305\n\n- Stealth and stable, no need to log in and register, easy to use\n\n- Does not save any user log information\n\n- Wi-Fi Security when using Public Hotspots\n\n- Protect your network IP and privacy security\n\n- Unmatched network speed and performance\n\n\n\n\nTerms of Services: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\n\nPrivacy Policy: https://hexasoftware.dev/v2box-terms/",
-      "averageUserRating": 3.96629,
-      "contentAdvisoryRating": "4+",
-      "trackCensoredName": "V2Box Pro - V2ray Client",
-      "trackViewUrl": "https://apps.apple.com/us/app/v2box-pro-v2ray-client/id6756966178?uo=4",
+      "description": "V2box Pro - VPN Internet network proxy , Supports multiple proxy protocols, such as Shadowsocks, V2ray, Vmess, Trojan , SSH , Socks, hysteria2, Ping Tunnel, Wireguard, DNSTT, MasterDNS\n\n\n\nFeatures:\n\n- Support for adding custom servers proxy (Shadowsocks, v2ray, trojan, vless, vmess, SSH, hysteria2, Ping Tunnel, Wireguard)\n- Support Reality (xray)\n- Support vless vision\n- Support utls\n- Support SSH with UDP Gateway (udpgw)\n\n- Network Combiner, Improve speed and stability (Merge WiFi & Cellular)\n- Stop on Sleep (Improve Battery usage)\n- Share on Local SOCKS5 / HTTP (accessible over network)\n- Custom DNS setup (DOU,DOH,DOT)\n- Custom Flexible Routing\n\n\n\n- Multiple encryption protocol support, AES-128-GCM, AES-192-GCM, AES-256-GCM, Chacha20-IETF, Chacha20 - ietf - poly1305, xchacha20 ietf -- poly1305\n\n- Stealth and stable, no need to log in and register, easy to use\n\n- Does not save any user log information\n\n- Wi-Fi Security when using Public Hotspots\n\n- Protect your network IP and privacy security\n\n- Unmatched network speed and performance\n\n\n\n\nTerms of Services: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\n\nPrivacy Policy: https://hexasoftware.dev/v2box-terms/",
       "bundleId": "dev.hexasoftware.V2Box",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
       "userRatingCount": 89,
       "country": "USA"
     }

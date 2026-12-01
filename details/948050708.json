@@ -202,6 +202,7 @@
       "userRatingCount": 191
     },
     {
+      "isGameCenterEnabled": false,
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/87/45/cc8745a1-93f2-5304-86a6-cca5cb89a97c/2c7d858b-76eb-4e8f-9c8a-10859a78cdea_iPad_Pro_12.9__-_1.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/34/94/27349432-543a-1765-f207-8a0a6b49627d/259364d3-646f-4d95-9718-a833c13cce50_iPad_Pro_12.9__-_2.png/576x768bb.png",
@@ -216,7 +217,6 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/7a/c2/db7ac217-d98d-93f5-fb3f-763a9b2db381/DE-05.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/1f/29/af1f2992-f4c1-fd22-05d3-6a3b6f30271a/DE-06.png/320x480bb.jpg"
       ],
-      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
@@ -356,10 +356,10 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/de/developer/tise-as/id941161893?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/62/e1/4762e1ce-422a-ebe8-ce33-a8eb5e53ea75/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/62/e1/4762e1ce-422a-ebe8-ce33-a8eb5e53ea75/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "releaseNotes": "Leistungsverbesserungen und Fehlerbehebungen",
+      "artistViewUrl": "https://apps.apple.com/de/developer/tise-as/id941161893?uo=4",
+      "sellerUrl": "https://tise.com",
       "languageCodesISO2A": [
         "DA",
         "EN",
@@ -369,40 +369,40 @@
       ],
       "fileSizeBytes": "125919232",
       "formattedPrice": "Gratis",
-      "userRatingCountForCurrentVersion": 291,
+      "userRatingCountForCurrentVersion": 294,
       "trackContentRating": "17+",
-      "sellerUrl": "https://tise.com",
-      "averageUserRatingForCurrentVersion": 3.87973,
-      "artistId": 941161893,
-      "artistName": "Tise AS",
-      "genres": [
-        "Shopping",
-        "Soziale Netze"
-      ],
-      "price": 0,
       "bundleId": "no.tise.Tise",
-      "releaseDate": "2014-12-14T14:37:20Z",
-      "trackId": 948050708,
-      "trackName": "Tise | Secondhand Fashion",
-      "minimumOsVersion": "18.0",
+      "price": 0,
+      "artistId": 941161893,
+      "averageUserRatingForCurrentVersion": 3.89116,
       "primaryGenreName": "Shopping",
       "primaryGenreId": 6024,
+      "genreIds": [
+        "6024",
+        "6005"
+      ],
       "sellerName": "Tise AS",
+      "minimumOsVersion": "18.0",
+      "trackName": "Tise | Secondhand Fashion",
+      "trackId": 948050708,
+      "releaseNotes": "Leistungsverbesserungen und Fehlerbehebungen",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-26T23:12:01Z",
       "version": "6.57.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Tise ist der Marktplatz für Secondhand-Fashion, auf dem Lieblingsstücke ein neues Zuhause finden. Entdecke einzigartige Styles, verkaufe deine Schätze aus dem Kleiderschrank ganz einfach und sicher und sammle dabei Tise Points.\n\nVerkaufe ohne Verkaufsgebühren.\nErneuere deinen Style und verkaufe, was du nicht mehr trägst – ganz ohne Verkaufsgebühren. Verdiene Geld beim Ausmisten und fühl dich gut dabei.\n\nWerde Teil unserer Preloved-Community.\nUnsere Community aus leidenschaftlichen Fashion-Lovern macht Secondhand-Fashion einfach, inspirierend und aufregend.\n\nLike, folge und vernetze dich zum shoppen.\nVernetze dich mit Leuten, die dich inspirieren, und shoppe deren Kleiderschrank.\n\nKaufe die neuesten Trends für kleines Geld.\nShoppe günstig die neuesten Trends. Gib deinem Style ein Upgrade, ohne dein Konto zu plündern.\n \nMit Tise Points wird Kaufen und Verkaufen noch lohnenswerter.\nSammle Tise Points beim Verkaufen, Kaufen oder Inserieren und hol dir Versandrabatte.",
+      "averageUserRating": 3.89116,
+      "contentAdvisoryRating": "17+",
       "trackCensoredName": "Tise | Secondhand Fashion",
       "trackViewUrl": "https://apps.apple.com/de/app/tise-secondhand-fashion/id948050708?uo=4",
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 3.87973,
-      "genreIds": [
-        "6024",
-        "6005"
+      "releaseDate": "2014-12-14T14:37:20Z",
+      "artistName": "Tise AS",
+      "genres": [
+        "Shopping",
+        "Soziale Netze"
       ],
-      "userRatingCount": 291,
+      "userRatingCount": 294,
       "country": "DEU"
     }
   ]

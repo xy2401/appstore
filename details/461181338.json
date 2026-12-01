@@ -205,9 +205,6 @@
       "userRatingCount": 555
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/2c/93/dc/2c93dc13-b9fc-8a3e-b9dd-e8f5d7972cf3/dae7e4be-b49d-44ee-b901-727ce4ef7c07_1_ja.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/9a/b6/11/9ab61114-d238-1658-9974-bcdc74c24f9b/ec3bb738-211b-470a-93bb-2c0607319847_2_ja.png/392x696bb.png",
@@ -225,11 +222,18 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/70/f7/dd/70f7dd95-1efc-184a-5663-3ce49b187a8a/29d7531b-036f-481c-bf98-058a1ce88f2b_6_ja.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/54/58/f35458fe-9e35-1f84-402b-e9876b2cc10b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/54/58/f35458fe-9e35-1f84-402b-e9876b2cc10b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/54/58/f35458fe-9e35-1f84-402b-e9876b2cc10b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/54/58/f35458fe-9e35-1f84-402b-e9876b2cc10b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/fenrir-inc/id318578225?uo=4",
+      "isGameCenterEnabled": false,
+      "advisories": [
+        "無制限のWebアクセス"
+      ],
+      "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -364,14 +368,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "無制限のWebアクセス"
-      ],
-      "kind": "software",
-      "bundleId": "jp.co.fenrir.sleipnirmobile-be",
-      "averageUserRatingForCurrentVersion": 2.82112,
-      "sellerUrl": "http://www.fenrir-inc.com",
       "averageUserRating": 2.82112,
+      "trackCensoredName": "Sleipnir Mobile Black Edition",
       "languageCodesISO2A": [
         "EN",
         "JA",
@@ -380,11 +378,14 @@
       ],
       "fileSizeBytes": "33388544",
       "formattedPrice": "¥600",
-      "userRatingCountForCurrentVersion": 587,
-      "trackContentRating": "17+",
-      "trackViewUrl": "https://apps.apple.com/jp/app/sleipnir-mobile-black-edition/id461181338?uo=4",
       "contentAdvisoryRating": "17+",
-      "trackCensoredName": "Sleipnir Mobile Black Edition",
+      "userRatingCountForCurrentVersion": 587,
+      "trackViewUrl": "https://apps.apple.com/jp/app/sleipnir-mobile-black-edition/id461181338?uo=4",
+      "trackContentRating": "17+",
+      "sellerUrl": "http://www.fenrir-inc.com",
+      "averageUserRatingForCurrentVersion": 2.82112,
+      "currentVersionReleaseDate": "2026-11-10T14:21:42Z",
+      "releaseNotes": "- Googleで検索できない問題を修正",
       "artistId": 318578225,
       "artistName": "Fenrir Inc.",
       "genres": [
@@ -392,24 +393,23 @@
         "仕事効率化"
       ],
       "price": 600,
-      "trackId": 461181338,
-      "trackName": "Sleipnir Mobile Black Edition",
-      "minimumOsVersion": "16.0",
+      "releaseDate": "2011-09-08T01:54:32Z",
       "genreIds": [
         "6002",
         "6007"
       ],
+      "minimumOsVersion": "16.0",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "sellerName": "Fenrir Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-10T14:21:42Z",
-      "releaseNotes": "- Googleで検索できない問題を修正",
       "version": "4.16.1",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "タブ切り替えさえも1フリックにした、最速タブのモバイルブラウザ Sleipnir Mobile\n\n今すぐ切り替えられる最速タブ\n\nSleipnir Mobile は、即座に切り替えたり閉じたりできる、ユニークなサムネイルタブを備えています。いつでもさわれる画面下部にタブが並んでいるので、ブラウズを中断することなく、たくさんのページを行き来できます。\n\n触れた途端、虜になるジェスチャ\n\nSleipnir Mobile のジェスチャを使えば、ただページをなぞるだけでタブを閉じたり戻ったりできます。手触りさえも精巧に調整された多彩なジェスチャで、小さなボタンを押すまでもなく圧倒的にすばやく正確に操作できます。\n\nタッチに最適化されたデザイン\n\nSleipnir Mobile はすべての機能をタッチして操作できるように、丁寧にデザインされています。ほんの1フリックでタブを切り替えたり、長押ししてたくさんのリンクを次々に開くなど、iPhone のために磨き上げられたデザインが満載です。\n\n主な機能：\n\n• 画面下部のサムネイルタブで、開いたページを最速操作\n• FlickWipe：タブを下にフリックしてすぐに閉じる\n• Hold And Go：リンクを長押しして次々に開く\n• 多彩なジェスチャでタブを閉じる、更新、復元など\n• ページを左右にフリックしてタブを切り替え\n• Site Updates：新しいタブを開くだけで、見たいページが次々に見つかる\n• フルスクリーン\n• 広告ブロック\n• タブを分類しておけるタブグループ\n• タブをダブルタップして、閉じないように保護\n• 画面右端を押したままページを高速スクロール\n• スマートサーチ：テキストを選択するだけで検索\n• 無料のFenrir Passにログインして、ブックマークを同期\n• 色々なサイトからすぐに検索\n\n===========\n\n※ 以前にご購入された方は検索エンジン変更とパスコードロックを利用できます\n※ 今後、バージョン4系のアップデートの予定はありません。iOSの仕様変更などの要因により、予告なく提供を停止することがあります。\n※ もし不具合を見つけられた場合は、この画面内の「アプリサポート」よりご連絡をお願いします",
-      "releaseDate": "2011-09-08T01:54:32Z",
+      "bundleId": "jp.co.fenrir.sleipnirmobile-be",
+      "trackId": 461181338,
+      "trackName": "Sleipnir Mobile Black Edition",
       "userRatingCount": 587,
       "country": "JPN"
     }

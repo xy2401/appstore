@@ -2,13 +2,14 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/pascal-hartmann/id1859422081?uo=4",
       "features": [
         "iosUniversal"
       ],
-      "artistViewUrl": "https://apps.apple.com/fr/developer/pascal-hartmann/id1859422081?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -144,7 +145,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/2c/41/412c416d-b63e-35f0-3ed7-61c472679389/01-operations.jpg/320x480bb.jpg",
@@ -158,32 +158,33 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/60/da/d460da5e-6b16-5e8f-1de1-73defe9d4b6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "contentAdvisoryRating": "4+",
+      "releaseNotes": "• Choix de la source des données lors de la configuration de la synchronisation iCloud.\n• Copie des données locales vers iCloud mieux sécurisée, avec sauvegardes automatiques.\n• Messages d’état de la synchronisation iCloud plus clairs.\n• Test réussi de BankGest dans le simulateur iPhone Duo.",
       "averageUserRating": 0,
       "trackCensoredName": "BankGest",
       "trackViewUrl": "https://apps.apple.com/fr/app/bankgest/id6803965858?uo=4",
+      "contentAdvisoryRating": "4+",
       "artistId": 1859422081,
       "artistName": "Pascal Hartmann",
       "genres": [
         "Finance"
       ],
       "price": 14.99,
+      "primaryGenreName": "Finance",
+      "primaryGenreId": 6015,
+      "sellerName": "Pascal Hartmann",
       "bundleId": "com.pashartsoftware.bankgest",
       "genreIds": [
         "6015"
       ],
-      "minimumOsVersion": "18.0",
+      "trackId": 6803965858,
+      "trackName": "BankGest",
       "releaseDate": "2026-09-02T07:00:00Z",
-      "primaryGenreName": "Finance",
-      "primaryGenreId": 6015,
-      "sellerName": "Pascal Hartmann",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "• Choix de la source des données lors de la configuration de la synchronisation iCloud.\n• Copie des données locales vers iCloud mieux sécurisée, avec sauvegardes automatiques.\n• Messages d’état de la synchronisation iCloud plus clairs.\n• Test réussi de BankGest dans le simulateur iPhone Duo.",
+      "currentVersionReleaseDate": "2026-11-20T00:15:02Z",
+      "minimumOsVersion": "18.0",
       "version": "1.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "BankGest simplifie la gestion des finances personnelles sur iPhone, iPad et Mac.\n\nComptes courants, comptes d’épargne et autres comptes sont réunis au même endroit. Les mouvements peuvent être saisis, organisés et catégorisés, avec ventilation des montants entre plusieurs catégories et suivi des soldes.\n\nLes rapports permettent d’analyser les recettes et les dépenses, d’explorer les catégories et sous-catégories jusqu’au détail des mouvements, et de suivre l’évolution des soldes.\n\nPrincipales fonctionnalités :\n\n• Import de mouvements depuis des fichiers OFX et QIF\n• Export des données financières\n• Création et restauration d’archives locales\n• Recherche, filtrage et tri des mouvements\n• Annulation et rétablissement des modifications\n• Synchronisation optionnelle entre iPhone, iPad et Mac via une base iCloud privée\n\nLes données sont stockées localement. La synchronisation iCloud optionnelle utilise la base privée associée au compte Apple.\n\nAucun compte supplémentaire à créer. Aucun abonnement.\n\nUne même licence pour iPhone, iPad et Mac.",
-      "averageUserRatingForCurrentVersion": 0,
       "sellerUrl": "http://pashartsoftware.com/bankgest/",
       "languageCodesISO2A": [
         "EN",
@@ -194,9 +195,8 @@
       "formattedPrice": "14,99 €",
       "userRatingCountForCurrentVersion": 0,
       "trackContentRating": "4+",
-      "trackId": 6803965858,
-      "trackName": "BankGest",
-      "currentVersionReleaseDate": "2026-11-20T00:15:02Z",
+      "averageUserRatingForCurrentVersion": 0,
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 0,
       "country": "FRA"
     }

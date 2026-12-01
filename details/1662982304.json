@@ -4,11 +4,6 @@
     {
       "isGameCenterEnabled": false,
       "features": [],
-      "advisories": [
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Profanity or Crude Humor",
-        "Infrequent/Mild Mature/Suggestive Themes"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -143,10 +138,17 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Profanity or Crude Humor",
+        "Infrequent/Mild Mature/Suggestive Themes"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/partiful/id1662983537?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/54/fc/4d54fc0f-97cf-3fc7-0222-fe98a4c98b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/54/fc/4d54fc0f-97cf-3fc7-0222-fe98a4c98b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/54/fc/4d54fc0f-97cf-3fc7-0222-fe98a4c98b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/af/2b/f7af2b2f-5e23-90b4-12d8-5ac328b47979/1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/6a/b0/606ab02c-36e4-7d89-d3d1-15ab4ed7579b/2.png/392x696bb.png",
@@ -158,15 +160,19 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/12/7e/fa/127efabb-a00f-e36f-5c36-0831fc2ed98b/8.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/a0/8a/3ca08a57-498f-ea74-f310-096093443199/9.png/392x696bb.png"
       ],
-      "appletvScreenshotUrls": [],
       "ipadScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/54/fc/4d54fc0f-97cf-3fc7-0222-fe98a4c98b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "releaseNotes": "Fixed bugs and made improvements to the stability of the app.",
       "artistId": 1662983537,
       "artistName": "Partiful",
+      "genres": [
+        "Lifestyle",
+        "Social Networking"
+      ],
       "price": 0,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "com.partiful.partiful",
+      "trackId": 1662982304,
+      "trackName": "Partiful: Party Invite Maker",
       "releaseDate": "2023-08-21T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-29T02:34:17Z",
       "minimumOsVersion": "16.4",
       "genreIds": [
         "6012",
@@ -174,7 +180,9 @@
       ],
       "primaryGenreName": "Lifestyle",
       "primaryGenreId": 6012,
-      "currentVersionReleaseDate": "2026-11-29T02:34:17Z",
+      "sellerName": "Partiful Co.",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "Fixed bugs and made improvements to the stability of the app.",
       "version": "3.11.25",
       "wrapperType": "software",
       "currency": "USD",
@@ -182,25 +190,17 @@
       "trackCensoredName": "Partiful: Party Invite Maker",
       "trackViewUrl": "https://apps.apple.com/us/app/partiful-party-invite-maker/id1662982304?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.95119,
-      "fileSizeBytes": "194364416",
-      "formattedPrice": "Free",
-      "averageUserRatingForCurrentVersion": 4.95119,
+      "averageUserRating": 4.95115,
+      "averageUserRatingForCurrentVersion": 4.95115,
       "sellerUrl": "https://partiful.com",
-      "userRatingCountForCurrentVersion": 298784,
-      "trackContentRating": "17+",
       "languageCodesISO2A": [
         "EN"
       ],
-      "trackId": 1662982304,
-      "trackName": "Partiful: Party Invite Maker",
-      "bundleId": "com.partiful.partiful",
-      "sellerName": "Partiful Co.",
-      "genres": [
-        "Lifestyle",
-        "Social Networking"
-      ],
-      "userRatingCount": 298784,
+      "fileSizeBytes": "194364416",
+      "formattedPrice": "Free",
+      "userRatingCountForCurrentVersion": 299726,
+      "trackContentRating": "17+",
+      "userRatingCount": 299726,
       "country": "USA"
     }
   ]

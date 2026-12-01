@@ -203,6 +203,9 @@
       "userRatingCount": 1196
     },
     {
+      "features": [
+        "iosUniversal"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a6/0f/b3a60fb1-130b-680d-24ea-a155b9faeb3d/a1cec389-5249-428c-acad-b0e68d501571_Frame_1.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dc/eb/6fdceb2f-77bf-9baf-f089-190192b4d7e7/3dd3adc3-0c0b-4e1a-a701-4c5c998cc55c_Frame_2.png/576x768bb.png",
@@ -210,7 +213,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/d0/7e/2ed07e1d-77b8-a8dc-9ba1-fd12d4498822/e47e454e-00e1-47d5-8f3f-9162e7d0a590_Frame_4.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/stash-networks-limited/id1596063351?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
@@ -218,9 +224,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
       ],
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -355,12 +359,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/stash-networks-limited/id1596063351?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "bundleId": "ws.stash.app",
+      "averageUserRating": 4.40845,
       "averageUserRatingForCurrentVersion": 4.40845,
+      "trackCensoredName": "Stash - Rule Based Proxy",
       "languageCodesISO2A": [
         "EN",
         "JA",
@@ -374,49 +377,62 @@
       ],
       "fileSizeBytes": "153805824",
       "formattedPrice": "¥1,000",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 71,
+      "trackViewUrl": "https://apps.apple.com/jp/app/stash-rule-based-proxy/id1596063349?uo=4",
       "trackContentRating": "4+",
-      "releaseNotes": "New Features\n• Customize the Home screen layout for more flexible information display: choose between Classic and Modern layouts, then adjust the cards;\n• Added support for MTProto proxies\n• Added XHTTP transport and more connection options: configure XHTTP padding and layout, and enable XMUX connection multiplexing;\n• View and manage Tailscale status: check health alerts, device details, and connection scope, and manage exit nodes or sign out.\n• Run scripts automatically in response to network events: trigger scripts when the network changes, a connection starts, a configuration reloads, or a notification arrives. Scripts can also manage policy groups, run speed tests, or switch outbound modes.\n• Added pre-match interception for rules\n• Added more transport options for VLESS and Trojan, including gun; VLESS also supports splithttp.\n• Added SOCKS4 and SOCKS4a support for mixed proxies\n• Added decompression, compression, and GeoIP lookups to scripts: scripts can decompress gzip and zlib data, compress gzip data, and look up an IP address’s country, autonomous system number, and organization name.\n• Proxy support for Personal Hotspot devices\n• Introduced the Graphite theme and improved theme rendering: Graphite is available to all users. Colors for pages, icons, text, and switches now better match the selected theme and are easier to distinguish in light and dark modes.\n• Added traceroute diagnostics: inspect route selection and hop-by-hop details for destination traffic, view the path on a map, choose a direct route, or cancel a trace at any time.\n• Added a map background to the Home screen’s exit node card\n• Automatically hide the keyboard when scrolling in the editor\n• Resolve domains for Tailscale connections according to network settings: domain resolution follows the tailnet’s DNS settings and prioritizes DNS proxies provided by exit nodes;\n\nImprovements\n• Smoother text editing and faster loading for large configurations: edit or select text as soon as it opens, and view large configurations and extensive search results more quickly;\n• Reduced memory usage for large sets of HTTP rewrite rules\n• Improved tunnel speed and stability\n• Reduced memory usage for large sets of HTTP rewrite rules\n• DoH now works with servers that support only HTTP/1.1\n• Reduced wakeups and battery drain when idle\n• Reduced memory usage and improved stability for body rewriting\n• Faster and more reliable domain resolution in tunnels\n• Faster loading for large rule sets\n• Added support for more proxy QR codes and share links: import more proxy share links and native configuration QR codes, with settings such as TLS and REALITY preserved correctly.\n\nFixes\n• GLOBAL now uses a proxy by default when no valid node is selected\n• Improved connection reliability when iCloud configuration sync is disabled\n• Fixed crashes while loading content and a stuck iCloud list: resolved crashes that could occur while loading page content, updating the proxy list, or refreshing overrides, as well as an issue that could leave the iCloud configuration list stuck loading.",
-      "artistId": 1596063351,
-      "artistName": "STASH NETWORKS LIMITED",
+      "price": 1000,
       "genres": [
         "ユーティリティ",
         "開発ツール"
       ],
-      "price": 1000,
-      "bundleId": "ws.stash.app",
+      "artistId": 1596063351,
+      "artistName": "STASH NETWORKS LIMITED",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2021-12-10T08:00:00Z",
-      "minimumOsVersion": "16.0",
       "genreIds": [
         "6002",
         "6026"
       ],
-      "trackId": 1596063349,
-      "trackName": "Stash - Rule Based Proxy",
+      "sellerName": "Stash Networks Limited",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "sellerName": "Stash Networks Limited",
+      "releaseDate": "2021-12-10T08:00:00Z",
+      "trackId": 1596063349,
+      "trackName": "Stash - Rule Based Proxy",
       "currentVersionReleaseDate": "2026-11-14T17:09:45Z",
+      "releaseNotes": "New Features\n• Customize the Home screen layout for more flexible information display: choose between Classic and Modern layouts, then adjust the cards;\n• Added support for MTProto proxies\n• Added XHTTP transport and more connection options: configure XHTTP padding and layout, and enable XMUX connection multiplexing;\n• View and manage Tailscale status: check health alerts, device details, and connection scope, and manage exit nodes or sign out.\n• Run scripts automatically in response to network events: trigger scripts when the network changes, a connection starts, a configuration reloads, or a notification arrives. Scripts can also manage policy groups, run speed tests, or switch outbound modes.\n• Added pre-match interception for rules\n• Added more transport options for VLESS and Trojan, including gun; VLESS also supports splithttp.\n• Added SOCKS4 and SOCKS4a support for mixed proxies\n• Added decompression, compression, and GeoIP lookups to scripts: scripts can decompress gzip and zlib data, compress gzip data, and look up an IP address’s country, autonomous system number, and organization name.\n• Proxy support for Personal Hotspot devices\n• Introduced the Graphite theme and improved theme rendering: Graphite is available to all users. Colors for pages, icons, text, and switches now better match the selected theme and are easier to distinguish in light and dark modes.\n• Added traceroute diagnostics: inspect route selection and hop-by-hop details for destination traffic, view the path on a map, choose a direct route, or cancel a trace at any time.\n• Added a map background to the Home screen’s exit node card\n• Automatically hide the keyboard when scrolling in the editor\n• Resolve domains for Tailscale connections according to network settings: domain resolution follows the tailnet’s DNS settings and prioritizes DNS proxies provided by exit nodes;\n\nImprovements\n• Smoother text editing and faster loading for large configurations: edit or select text as soon as it opens, and view large configurations and extensive search results more quickly;\n• Reduced memory usage for large sets of HTTP rewrite rules\n• Improved tunnel speed and stability\n• Reduced memory usage for large sets of HTTP rewrite rules\n• DoH now works with servers that support only HTTP/1.1\n• Reduced wakeups and battery drain when idle\n• Reduced memory usage and improved stability for body rewriting\n• Faster and more reliable domain resolution in tunnels\n• Faster loading for large rule sets\n• Added support for more proxy QR codes and share links: import more proxy share links and native configuration QR codes, with settings such as TLS and REALITY preserved correctly.\n\nFixes\n• GLOBAL now uses a proxy by default when no valid node is selected\n• Improved connection reliability when iCloud configuration sync is disabled\n• Fixed crashes while loading content and a stuck iCloud list: resolved crashes that could occur while loading page content, updating the proxy list, or refreshing overrides, as well as an issue that could leave the iCloud configuration list stuck loading.",
       "version": "5.0.0",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "Stash is the best choice for Clash rules on iOS! Full adaptation of Clash Premium configuration. \nStash is a rule-based proxy client with multiple proxy protocol support. Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections and other new features.\n\n- Handle TCP / UDP / ICMP traffic and forward to any proxy server\n- Route traffic to different endpoint by rule of domain, IP-CIDR, or User-Agent\n- Support DNS over TCP / DNS over TLS / DNS over HTTPS\n- Native UI dashboard to display HTTP / HTTPS / TCP request\n- Support for Rewriting HTTP(S) requests using JavaScript\n- Decrypt HTTPS traffic with Man-in-the-Middle\n- Support for URL Rewrite\n- Fully IPv6 supports\n- Builtin DNS server with hostname mapping\n- Support for overriding some of the settings of the current configuration file using Override",
-      "trackCensoredName": "Stash - Rule Based Proxy",
-      "trackViewUrl": "https://apps.apple.com/jp/app/stash-rule-based-proxy/id1596063349?uo=4",
-      "averageUserRating": 4.40845,
-      "contentAdvisoryRating": "4+",
+      "minimumOsVersion": "16.0",
       "userRatingCount": 71,
       "country": "JPN"
     },
     {
+      "isGameCenterEnabled": false,
+      "advisories": [],
+      "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/d6/9c/80d69c56-c715-7d27-1461-939cc34a1d33/6ab2fa35-c154-4821-a36b-e404557c442a_Frame_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a6/0f/b3a60fb1-130b-680d-24ea-a155b9faeb3d/a1cec389-5249-428c-acad-b0e68d501571_Frame_1.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dc/eb/6fdceb2f-77bf-9baf-f089-190192b4d7e7/3dd3adc3-0c0b-4e1a-a701-4c5c998cc55c_Frame_2.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/1b/fc/9b1bfc85-dc7e-8184-3c8b-3c85842d68b9/f2b9c01c-f114-40b2-919b-86cd15f1f431_Frame_3.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/d0/7e/2ed07e1d-77b8-a8dc-9ba1-fd12d4498822/e47e454e-00e1-47d5-8f3f-9162e7d0a590_Frame_4.png/576x768bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/stash-networks-limited/id1596063351?uo=4",
       "features": [
         "iosUniversal"
       ],
-      "artistViewUrl": "https://apps.apple.com/us/developer/stash-networks-limited/id1596063351?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -551,51 +567,31 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/d6/9c/80d69c56-c715-7d27-1461-939cc34a1d33/6ab2fa35-c154-4821-a36b-e404557c442a_Frame_3.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
+      "genres": [
+        "Utilities",
+        "Developer Tools"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a6/0f/b3a60fb1-130b-680d-24ea-a155b9faeb3d/a1cec389-5249-428c-acad-b0e68d501571_Frame_1.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dc/eb/6fdceb2f-77bf-9baf-f089-190192b4d7e7/3dd3adc3-0c0b-4e1a-a701-4c5c998cc55c_Frame_2.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/1b/fc/9b1bfc85-dc7e-8184-3c8b-3c85842d68b9/f2b9c01c-f114-40b2-919b-86cd15f1f431_Frame_3.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/d0/7e/2ed07e1d-77b8-a8dc-9ba1-fd12d4498822/e47e454e-00e1-47d5-8f3f-9162e7d0a590_Frame_4.png/576x768bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-      "contentAdvisoryRating": "4+",
-      "bundleId": "ws.stash.app",
-      "trackCensoredName": "Stash - Rule Based Proxy",
-      "trackViewUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4",
-      "averageUserRating": 4.36498,
-      "currentVersionReleaseDate": "2026-11-14T17:09:45Z",
-      "releaseNotes": "New Features\n• Customize the Home screen layout for more flexible information display: choose between Classic and Modern layouts, then adjust the cards;\n• Added support for MTProto proxies\n• Added XHTTP transport and more connection options: configure XHTTP padding and layout, and enable XMUX connection multiplexing;\n• View and manage Tailscale status: check health alerts, device details, and connection scope, and manage exit nodes or sign out.\n• Run scripts automatically in response to network events: trigger scripts when the network changes, a connection starts, a configuration reloads, or a notification arrives. Scripts can also manage policy groups, run speed tests, or switch outbound modes.\n• Added pre-match interception for rules\n• Added more transport options for VLESS and Trojan, including gun; VLESS also supports splithttp.\n• Added SOCKS4 and SOCKS4a support for mixed proxies\n• Added decompression, compression, and GeoIP lookups to scripts: scripts can decompress gzip and zlib data, compress gzip data, and look up an IP address’s country, autonomous system number, and organization name.\n• Proxy support for Personal Hotspot devices\n• Introduced the Graphite theme and improved theme rendering: Graphite is available to all users. Colors for pages, icons, text, and switches now better match the selected theme and are easier to distinguish in light and dark modes.\n• Added traceroute diagnostics: inspect route selection and hop-by-hop details for destination traffic, view the path on a map, choose a direct route, or cancel a trace at any time.\n• Added a map background to the Home screen’s exit node card\n• Automatically hide the keyboard when scrolling in the editor\n• Resolve domains for Tailscale connections according to network settings: domain resolution follows the tailnet’s DNS settings and prioritizes DNS proxies provided by exit nodes;\n\nImprovements\n• Smoother text editing and faster loading for large configurations: edit or select text as soon as it opens, and view large configurations and extensive search results more quickly;\n• Reduced memory usage for large sets of HTTP rewrite rules\n• Improved tunnel speed and stability\n• Reduced memory usage for large sets of HTTP rewrite rules\n• DoH now works with servers that support only HTTP/1.1\n• Reduced wakeups and battery drain when idle\n• Reduced memory usage and improved stability for body rewriting\n• Faster and more reliable domain resolution in tunnels\n• Faster loading for large rule sets\n• Added support for more proxy QR codes and share links: import more proxy share links and native configuration QR codes, with settings such as TLS and REALITY preserved correctly.\n\nFixes\n• GLOBAL now uses a proxy by default when no valid node is selected\n• Improved connection reliability when iCloud configuration sync is disabled\n• Fixed crashes while loading content and a stuck iCloud list: resolved crashes that could occur while loading page content, updating the proxy list, or refreshing overrides, as well as an issue that could leave the iCloud configuration list stuck loading.",
-      "price": 5.99,
-      "artistId": 1596063351,
-      "artistName": "STASH NETWORKS LIMITED",
       "trackId": 1596063349,
       "trackName": "Stash - Rule Based Proxy",
+      "artistId": 1596063351,
+      "artistName": "STASH NETWORKS LIMITED",
+      "price": 5.99,
       "minimumOsVersion": "16.0",
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
       "genreIds": [
         "6002",
         "6026"
       ],
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
       "sellerName": "Stash Networks Limited",
       "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-14T17:09:45Z",
+      "releaseNotes": "New Features\n• Customize the Home screen layout for more flexible information display: choose between Classic and Modern layouts, then adjust the cards;\n• Added support for MTProto proxies\n• Added XHTTP transport and more connection options: configure XHTTP padding and layout, and enable XMUX connection multiplexing;\n• View and manage Tailscale status: check health alerts, device details, and connection scope, and manage exit nodes or sign out.\n• Run scripts automatically in response to network events: trigger scripts when the network changes, a connection starts, a configuration reloads, or a notification arrives. Scripts can also manage policy groups, run speed tests, or switch outbound modes.\n• Added pre-match interception for rules\n• Added more transport options for VLESS and Trojan, including gun; VLESS also supports splithttp.\n• Added SOCKS4 and SOCKS4a support for mixed proxies\n• Added decompression, compression, and GeoIP lookups to scripts: scripts can decompress gzip and zlib data, compress gzip data, and look up an IP address’s country, autonomous system number, and organization name.\n• Proxy support for Personal Hotspot devices\n• Introduced the Graphite theme and improved theme rendering: Graphite is available to all users. Colors for pages, icons, text, and switches now better match the selected theme and are easier to distinguish in light and dark modes.\n• Added traceroute diagnostics: inspect route selection and hop-by-hop details for destination traffic, view the path on a map, choose a direct route, or cancel a trace at any time.\n• Added a map background to the Home screen’s exit node card\n• Automatically hide the keyboard when scrolling in the editor\n• Resolve domains for Tailscale connections according to network settings: domain resolution follows the tailnet’s DNS settings and prioritizes DNS proxies provided by exit nodes;\n\nImprovements\n• Smoother text editing and faster loading for large configurations: edit or select text as soon as it opens, and view large configurations and extensive search results more quickly;\n• Reduced memory usage for large sets of HTTP rewrite rules\n• Improved tunnel speed and stability\n• Reduced memory usage for large sets of HTTP rewrite rules\n• DoH now works with servers that support only HTTP/1.1\n• Reduced wakeups and battery drain when idle\n• Reduced memory usage and improved stability for body rewriting\n• Faster and more reliable domain resolution in tunnels\n• Faster loading for large rule sets\n• Added support for more proxy QR codes and share links: import more proxy share links and native configuration QR codes, with settings such as TLS and REALITY preserved correctly.\n\nFixes\n• GLOBAL now uses a proxy by default when no valid node is selected\n• Improved connection reliability when iCloud configuration sync is disabled\n• Fixed crashes while loading content and a stuck iCloud list: resolved crashes that could occur while loading page content, updating the proxy list, or refreshing overrides, as well as an issue that could leave the iCloud configuration list stuck loading.",
       "version": "5.0.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Stash is the best choice for Clash rules on iOS! Full adaptation of Clash Premium configuration. \nStash is a rule-based proxy client with multiple proxy protocol support. Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections and other new features.\n\n- Handle TCP / UDP / ICMP traffic and forward to any proxy server\n- Route traffic to different endpoint by rule of domain, IP-CIDR, or User-Agent\n- Support DNS over TCP / DNS over TLS / DNS over HTTPS\n- Native UI dashboard to display HTTP / HTTPS / TCP request\n- Support for Rewriting HTTP(S) requests using JavaScript\n- Decrypt HTTPS traffic with Man-in-the-Middle\n- Support for URL Rewrite\n- Fully IPv6 supports\n- Builtin DNS server with hostname mapping\n- Support for overriding some of the settings of the current configuration file using Override",
-      "averageUserRatingForCurrentVersion": 4.36498,
-      "formattedPrice": "$5.99",
-      "userRatingCountForCurrentVersion": 1274,
-      "trackContentRating": "4+",
+      "trackCensoredName": "Stash - Rule Based Proxy",
       "languageCodesISO2A": [
         "EN",
         "JA",
@@ -608,12 +604,16 @@
         "VI"
       ],
       "fileSizeBytes": "153805824",
+      "formattedPrice": "$5.99",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 1276,
+      "trackViewUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349?uo=4",
+      "trackContentRating": "4+",
+      "averageUserRating": 4.3652,
+      "averageUserRatingForCurrentVersion": 4.3652,
       "releaseDate": "2021-12-10T08:00:00Z",
-      "genres": [
-        "Utilities",
-        "Developer Tools"
-      ],
-      "userRatingCount": 1274,
+      "bundleId": "ws.stash.app",
+      "userRatingCount": 1276,
       "country": "USA"
     },
     {
@@ -822,21 +822,13 @@
       "country": "FRA"
     },
     {
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/d6/9c/80d69c56-c715-7d27-1461-939cc34a1d33/6ab2fa35-c154-4821-a36b-e404557c442a_Frame_3.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
-      ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a6/0f/b3a60fb1-130b-680d-24ea-a155b9faeb3d/a1cec389-5249-428c-acad-b0e68d501571_Frame_1.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dc/eb/6fdceb2f-77bf-9baf-f089-190192b4d7e7/3dd3adc3-0c0b-4e1a-a701-4c5c998cc55c_Frame_2.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/1b/fc/9b1bfc85-dc7e-8184-3c8b-3c85842d68b9/f2b9c01c-f114-40b2-919b-86cd15f1f431_Frame_3.png/576x768bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/d0/7e/2ed07e1d-77b8-a8dc-9ba1-fd12d4498822/e47e454e-00e1-47d5-8f3f-9162e7d0a590_Frame_4.png/576x768bb.png"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/gb/developer/stash-networks-limited/id1596063351?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -973,16 +965,49 @@
       ],
       "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/9b/58/eb9b5837-cb2f-99aa-ab16-8c1b0b9a661d/eb427951-d78c-4945-b001-c342344e7e95_Frame_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/9e/c3/4f9ec308-e0b3-70f5-95f8-bc17f468d427/a133f7d0-b631-422e-89b9-49b3d7d6ecfa_Frame_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/d6/9c/80d69c56-c715-7d27-1461-939cc34a1d33/6ab2fa35-c154-4821-a36b-e404557c442a_Frame_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/25/0f/06250fca-e0a3-cc23-3c9a-a3e8e08c5b7d/e44cc8b5-bd19-4f39-aadc-35f841cd735c_Frame_4.png/392x696bb.png"
       ],
-      "artistViewUrl": "https://apps.apple.com/gb/developer/stash-networks-limited/id1596063351?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
-      "fileSizeBytes": "153805824",
-      "formattedPrice": "£5.99",
-      "userRatingCountForCurrentVersion": 22,
-      "trackContentRating": "4+",
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a6/0f/b3a60fb1-130b-680d-24ea-a155b9faeb3d/a1cec389-5249-428c-acad-b0e68d501571_Frame_1.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dc/eb/6fdceb2f-77bf-9baf-f089-190192b4d7e7/3dd3adc3-0c0b-4e1a-a701-4c5c998cc55c_Frame_2.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/1b/fc/9b1bfc85-dc7e-8184-3c8b-3c85842d68b9/f2b9c01c-f114-40b2-919b-86cd15f1f431_Frame_3.png/576x768bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/d0/7e/2ed07e1d-77b8-a8dc-9ba1-fd12d4498822/e47e454e-00e1-47d5-8f3f-9162e7d0a590_Frame_4.png/576x768bb.png"
+      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/88/80/62888078-b65d-0a25-930e-f5f08080b162/StashIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+      "averageUserRating": 4.95455,
+      "trackCensoredName": "Stash - Rule Based Proxy",
+      "trackViewUrl": "https://apps.apple.com/gb/app/stash-rule-based-proxy/id1596063349?uo=4",
+      "contentAdvisoryRating": "4+",
+      "artistId": 1596063351,
+      "artistName": "STASH NETWORKS LIMITED",
+      "genres": [
+        "Utilities",
+        "Developer Tools"
+      ],
+      "currentVersionReleaseDate": "2026-11-14T17:09:45Z",
+      "minimumOsVersion": "16.0",
+      "trackId": 1596063349,
+      "trackName": "Stash - Rule Based Proxy",
+      "releaseDate": "2021-12-10T08:00:00Z",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "genreIds": [
+        "6002",
+        "6026"
+      ],
+      "sellerName": "Stash Networks Limited",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "New Features\n• Customize the Home screen layout for more flexible information display: choose between Classic and Modern layouts, then adjust the cards;\n• Added support for MTProto proxies\n• Added XHTTP transport and more connection options: configure XHTTP padding and layout, and enable XMUX connection multiplexing;\n• View and manage Tailscale status: check health alerts, device details, and connection scope, and manage exit nodes or sign out.\n• Run scripts automatically in response to network events: trigger scripts when the network changes, a connection starts, a configuration reloads, or a notification arrives. Scripts can also manage policy groups, run speed tests, or switch outbound modes.\n• Added pre-match interception for rules\n• Added more transport options for VLESS and Trojan, including gun; VLESS also supports splithttp.\n• Added SOCKS4 and SOCKS4a support for mixed proxies\n• Added decompression, compression, and GeoIP lookups to scripts: scripts can decompress gzip and zlib data, compress gzip data, and look up an IP address’s country, autonomous system number, and organization name.\n• Proxy support for Personal Hotspot devices\n• Introduced the Graphite theme and improved theme rendering: Graphite is available to all users. Colors for pages, icons, text, and switches now better match the selected theme and are easier to distinguish in light and dark modes.\n• Added traceroute diagnostics: inspect route selection and hop-by-hop details for destination traffic, view the path on a map, choose a direct route, or cancel a trace at any time.\n• Added a map background to the Home screen’s exit node card\n• Automatically hide the keyboard when scrolling in the editor\n• Resolve domains for Tailscale connections according to network settings: domain resolution follows the tailnet’s DNS settings and prioritizes DNS proxies provided by exit nodes;\n\nImprovements\n• Smoother text editing and faster loading for large configurations: edit or select text as soon as it opens, and view large configurations and extensive search results more quickly;\n• Reduced memory usage for large sets of HTTP rewrite rules\n• Improved tunnel speed and stability\n• Reduced memory usage for large sets of HTTP rewrite rules\n• DoH now works with servers that support only HTTP/1.1\n• Reduced wakeups and battery drain when idle\n• Reduced memory usage and improved stability for body rewriting\n• Faster and more reliable domain resolution in tunnels\n• Faster loading for large rule sets\n• Added support for more proxy QR codes and share links: import more proxy share links and native configuration QR codes, with settings such as TLS and REALITY preserved correctly.\n\nFixes\n• GLOBAL now uses a proxy by default when no valid node is selected\n• Improved connection reliability when iCloud configuration sync is disabled\n• Fixed crashes while loading content and a stuck iCloud list: resolved crashes that could occur while loading page content, updating the proxy list, or refreshing overrides, as well as an issue that could leave the iCloud configuration list stuck loading.",
+      "version": "5.0.0",
+      "wrapperType": "software",
+      "currency": "GBP",
+      "description": "Stash is the best choice for Clash rules on iOS! Full adaptation of Clash Premium configuration. \nStash is a rule-based proxy client with multiple proxy protocol support. Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections and other new features.\n\n- Handle TCP / UDP / ICMP traffic and forward to any proxy server\n- Route traffic to different endpoint by rule of domain, IP-CIDR, or User-Agent\n- Support DNS over TCP / DNS over TLS / DNS over HTTPS\n- Native UI dashboard to display HTTP / HTTPS / TCP request\n- Support for Rewriting HTTP(S) requests using JavaScript\n- Decrypt HTTPS traffic with Man-in-the-Middle\n- Support for URL Rewrite\n- Fully IPv6 supports\n- Builtin DNS server with hostname mapping\n- Support for overriding some of the settings of the current configuration file using Override",
+      "bundleId": "ws.stash.app",
       "averageUserRatingForCurrentVersion": 4.95455,
       "languageCodesISO2A": [
         "EN",
@@ -995,36 +1020,11 @@
         "ZH",
         "VI"
       ],
-      "artistId": 1596063351,
-      "artistName": "STASH NETWORKS LIMITED",
-      "genres": [
-        "Utilities",
-        "Developer Tools"
-      ],
+      "fileSizeBytes": "153805824",
+      "formattedPrice": "£5.99",
+      "userRatingCountForCurrentVersion": 22,
+      "trackContentRating": "4+",
       "price": 5.99,
-      "minimumOsVersion": "16.0",
-      "releaseDate": "2021-12-10T08:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "trackId": 1596063349,
-      "trackName": "Stash - Rule Based Proxy",
-      "sellerName": "Stash Networks Limited",
-      "genreIds": [
-        "6002",
-        "6026"
-      ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "currentVersionReleaseDate": "2026-11-14T17:09:45Z",
-      "releaseNotes": "New Features\n• Customize the Home screen layout for more flexible information display: choose between Classic and Modern layouts, then adjust the cards;\n• Added support for MTProto proxies\n• Added XHTTP transport and more connection options: configure XHTTP padding and layout, and enable XMUX connection multiplexing;\n• View and manage Tailscale status: check health alerts, device details, and connection scope, and manage exit nodes or sign out.\n• Run scripts automatically in response to network events: trigger scripts when the network changes, a connection starts, a configuration reloads, or a notification arrives. Scripts can also manage policy groups, run speed tests, or switch outbound modes.\n• Added pre-match interception for rules\n• Added more transport options for VLESS and Trojan, including gun; VLESS also supports splithttp.\n• Added SOCKS4 and SOCKS4a support for mixed proxies\n• Added decompression, compression, and GeoIP lookups to scripts: scripts can decompress gzip and zlib data, compress gzip data, and look up an IP address’s country, autonomous system number, and organization name.\n• Proxy support for Personal Hotspot devices\n• Introduced the Graphite theme and improved theme rendering: Graphite is available to all users. Colors for pages, icons, text, and switches now better match the selected theme and are easier to distinguish in light and dark modes.\n• Added traceroute diagnostics: inspect route selection and hop-by-hop details for destination traffic, view the path on a map, choose a direct route, or cancel a trace at any time.\n• Added a map background to the Home screen’s exit node card\n• Automatically hide the keyboard when scrolling in the editor\n• Resolve domains for Tailscale connections according to network settings: domain resolution follows the tailnet’s DNS settings and prioritizes DNS proxies provided by exit nodes;\n\nImprovements\n• Smoother text editing and faster loading for large configurations: edit or select text as soon as it opens, and view large configurations and extensive search results more quickly;\n• Reduced memory usage for large sets of HTTP rewrite rules\n• Improved tunnel speed and stability\n• Reduced memory usage for large sets of HTTP rewrite rules\n• DoH now works with servers that support only HTTP/1.1\n• Reduced wakeups and battery drain when idle\n• Reduced memory usage and improved stability for body rewriting\n• Faster and more reliable domain resolution in tunnels\n• Faster loading for large rule sets\n• Added support for more proxy QR codes and share links: import more proxy share links and native configuration QR codes, with settings such as TLS and REALITY preserved correctly.\n\nFixes\n• GLOBAL now uses a proxy by default when no valid node is selected\n• Improved connection reliability when iCloud configuration sync is disabled\n• Fixed crashes while loading content and a stuck iCloud list: resolved crashes that could occur while loading page content, updating the proxy list, or refreshing overrides, as well as an issue that could leave the iCloud configuration list stuck loading.",
-      "version": "5.0.0",
-      "wrapperType": "software",
-      "currency": "GBP",
-      "description": "Stash is the best choice for Clash rules on iOS! Full adaptation of Clash Premium configuration. \nStash is a rule-based proxy client with multiple proxy protocol support. Support for Rule Set, JavaScript, HTTP Rewriting, MitM, SSID Policy Groups, On-Demand Connections and other new features.\n\n- Handle TCP / UDP / ICMP traffic and forward to any proxy server\n- Route traffic to different endpoint by rule of domain, IP-CIDR, or User-Agent\n- Support DNS over TCP / DNS over TLS / DNS over HTTPS\n- Native UI dashboard to display HTTP / HTTPS / TCP request\n- Support for Rewriting HTTP(S) requests using JavaScript\n- Decrypt HTTPS traffic with Man-in-the-Middle\n- Support for URL Rewrite\n- Fully IPv6 supports\n- Builtin DNS server with hostname mapping\n- Support for overriding some of the settings of the current configuration file using Override",
-      "bundleId": "ws.stash.app",
-      "trackCensoredName": "Stash - Rule Based Proxy",
-      "trackViewUrl": "https://apps.apple.com/gb/app/stash-rule-based-proxy/id1596063349?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.95455,
       "userRatingCount": 22,
       "country": "GBR"
     }

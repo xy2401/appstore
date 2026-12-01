@@ -186,11 +186,8 @@
       "userRatingCount": 210602
     },
     {
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/jp/developer/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/id1451676514?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bc/c3/95bcc319-6df3-b947-02d7-cdc9a662b024/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bc/c3/95bcc319-6df3-b947-02d7-cdc9a662b024/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "features": [],
+      "isGameCenterEnabled": false,
       "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -327,6 +324,9 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bc/c3/95bcc319-6df3-b947-02d7-cdc9a662b024/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/ce/cf/76cecf6f-7c29-e4da-d533-bef2d97d5b91/AppleSotre_image_1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/00/f8/1a00f81e-e222-dbe8-1a25-79f8aa91bd56/AppleSotre_image_2.png/320x480bb.jpg",
@@ -334,32 +334,26 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/5a/af/755aafc9-8dfc-ed2c-98d5-e3f99b09ce45/AppleSotre_image_4.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/fa/a7/5dfaa791-a63a-4de1-29cc-6225b6cb4629/AppleSotre_image_5.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bc/c3/95bcc319-6df3-b947-02d7-cdc9a662b024/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/id1451676514?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bc/c3/95bcc319-6df3-b947-02d7-cdc9a662b024/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bc/c3/95bcc319-6df3-b947-02d7-cdc9a662b024/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "bundleId": "com.aeonmall.shopping-app",
-      "trackCensoredName": "イオンモールアプリ",
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%97%E3%83%AA/id1451676515?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.37446,
+      "price": 0,
       "artistId": 1451676514,
       "artistName": "イオンモール株式会社",
       "genres": [
         "ライフスタイル"
       ],
-      "price": 0,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "17.4",
-      "releaseDate": "2019-03-07T08:33:43Z",
+      "primaryGenreName": "Lifestyle",
+      "primaryGenreId": 6012,
       "genreIds": [
         "6012"
       ],
-      "sellerName": "AEON MALL Co., Ltd.",
-      "trackName": "イオンモールアプリ",
-      "trackId": 1451676515,
-      "primaryGenreName": "Lifestyle",
-      "primaryGenreId": 6012,
+      "releaseDate": "2019-03-07T08:33:43Z",
       "currentVersionReleaseDate": "2026-10-29T16:29:32Z",
+      "minimumOsVersion": "17.4",
+      "trackId": 1451676515,
+      "trackName": "イオンモールアプリ",
       "releaseNotes": "いくつかの機能改修を行いました",
       "version": "6.1.0",
       "wrapperType": "software",
@@ -371,10 +365,16 @@
       ],
       "fileSizeBytes": "124933120",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 215587,
+      "userRatingCountForCurrentVersion": 215589,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.37446,
-      "userRatingCount": 215587,
+      "averageUserRatingForCurrentVersion": 4.37442,
+      "averageUserRating": 4.37442,
+      "trackCensoredName": "イオンモールアプリ",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%A2%E3%83%BC%E3%83%AB%E3%82%A2%E3%83%97%E3%83%AA/id1451676515?uo=4",
+      "contentAdvisoryRating": "4+",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "AEON MALL Co., Ltd.",
+      "userRatingCount": 215589,
       "country": "JPN"
     }
   ]

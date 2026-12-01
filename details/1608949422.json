@@ -2,15 +2,7 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/eveline-van-den-boom/id1603980774?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/50/13/b95013be-e3ac-f4d9-9959-06a04c201885/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/50/13/b95013be-e3ac-f4d9-9959-06a04c201885/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/a2/6e/05a26e60-a412-ae35-ce5e-027414a20de7/fabe1e38-0517-43e6-bae0-2a1fa1702f24_1-metar.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/5e/56/c25e561d-e386-727b-0661-9155ecfabb8a/64d50f44-8866-45a1-86e5-1fc1964b3874_2-map2.png/392x696bb.png",
@@ -34,7 +26,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/91/e7/d891e77c-1e1c-c417-83e3-829f9aa6608d/1234c7da-a368-4f9a-b835-66bee1805cda_08-units.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/50/13/b95013be-e3ac-f4d9-9959-06a04c201885/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/4a/9a/cb4a9a4f-c3d5-9f26-00db-9afa52b476e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -162,48 +158,57 @@
         "iPadAir11M4-iPadAir11M4",
         "iPadAir11M4Cellular-iPadAir11M4Cellular",
         "iPadAir13M4-iPadAir13M4",
-        "iPadAir13M4Cellular-iPadAir13M4Cellular"
+        "iPadAir13M4Cellular-iPadAir13M4Cellular",
+        "iPhone18Pro-iPhone18Pro",
+        "iPhone18ProMax-iPhone18ProMax",
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRating": 4.78846,
-      "trackCensoredName": "Metar-Taf",
-      "trackViewUrl": "https://apps.apple.com/fr/app/metar-taf/id1608949422?uo=4",
-      "contentAdvisoryRating": "4+",
-      "bundleId": "com.eveline.metartaf",
-      "releaseNotes": "SafeAreaContext fix\nIATA codes",
-      "genres": [
-        "Météo",
-        "Voyages"
-      ],
-      "artistId": 1603980774,
-      "artistName": "Eveline van den Boom",
-      "price": 6.99,
-      "releaseDate": "2022-02-08T08:00:00Z",
-      "sellerName": "Van den Boom Makelaardij SL",
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/eveline-van-den-boom/id1603980774?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/4a/9a/cb4a9a4f-c3d5-9f26-00db-9afa52b476e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/4a/9a/cb4a9a4f-c3d5-9f26-00db-9afa52b476e9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "currentVersionReleaseDate": "2026-09-27T23:17:19Z",
       "genreIds": [
         "6001",
         "6003"
       ],
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2025-10-28T16:16:45Z",
-      "version": "2.8.0",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Informations météorologiques METAR et TAF visualisées pour tous les aéroports du monde. Résumé concis de tout ce que tu dois savoir sur la météo aéronautique d'aujourd'hui. \n\nCaractéristiques de METAR : \n- Visualisé dans des métriques faciles à comprendre et colorées\n- Symboles météo pour le temps significatif et les nuages, comme dans un bulletin météo non aéronautique\n- Calculs des vents de travers, en combinant les informations METAR et les informations sur les pistes d'atterrissage\n- Catégorie de règles de vol : VFR, MVFR, IFR, LIFR\n- Lecture par synthèse vocale disponible, écoute un METAR décodé tout en faisant autre chose\n\nCaractéristiques des TAF :\n- TAF décomposé et affiché par heure dans un tableau\n- Affiche le lever/coucher du soleil, la température minimale et maximale\n\nGarde la trace :\n- Ajoute tes stations préférées à la liste, vois leur météo en un coup d'œil\n- Obtiens des observations près de ton emplacement\n- Trouve les stations sur la carte interactive avec les codes météo\n- Recherche les aéroports par code OACI ou par nom\n\nHistorique :\n- Graphiques avec les tendances météo d'aujourd'hui et d'hier : température, visibilité, vitesse du vent, QNH\n- Historique des METAR pour les dernières heures et lien vers d'autres sur le site Web\n\nInformations sur les aéroports :\n- Regarde les informations sur les aéroports, comme les directions des pistes, l'élévation, l'emplacement. \n- Si l'aéroport ne signale pas de METAR, la station la plus proche utilisée pour les calculs\n\nCalculs :\n- Toutes les unités sont personnalisables : vitesse (nœuds, km/h, m/s, mph), altitude (mètres/pieds), visibilité (kilomètres/miles), température (Celcius/Fahrenheit) et pression atmosphérique (Hectopascal, pouce Hg)\n- Les heures sont converties en heure locale pour chaque aéroport\n- Le lever et le coucher du soleil sont calculés en fonction de la latitude/longitude des aéroports\n\nGénéral :\n- Les données METAR, TAF et aéroport sont automatiquement sauvegardées pour une utilisation hors ligne\n- Disponible en 6 langues : Anglais, néerlandais, espagnol, portugais, allemand et français",
-      "minimumOsVersion": "15.1",
-      "averageUserRatingForCurrentVersion": 4.78846,
       "sellerUrl": "https://metar-taf.com/fr",
+      "averageUserRatingForCurrentVersion": 4.80464,
       "languageCodesISO2A": [
         "EN"
       ],
-      "fileSizeBytes": "38853632",
+      "fileSizeBytes": "42571776",
       "formattedPrice": "6,99 €",
-      "userRatingCountForCurrentVersion": 208,
+      "userRatingCountForCurrentVersion": 215,
       "trackContentRating": "4+",
-      "primaryGenreName": "Weather",
-      "primaryGenreId": 6001,
+      "artistId": 1603980774,
+      "artistName": "Eveline van den Boom",
+      "price": 6.99,
+      "bundleId": "com.eveline.metartaf",
+      "releaseDate": "2022-02-08T08:00:00Z",
+      "minimumOsVersion": "15.1",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Van den Boom Makelaardij SL",
       "trackId": 1608949422,
       "trackName": "Metar-Taf",
-      "userRatingCount": 208,
+      "primaryGenreName": "Weather",
+      "primaryGenreId": 6001,
+      "releaseNotes": "Update SDK/bugfix",
+      "version": "2.8.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Informations météorologiques METAR et TAF visualisées pour tous les aéroports du monde. Résumé concis de tout ce que tu dois savoir sur la météo aéronautique d'aujourd'hui. \n\nCaractéristiques de METAR : \n- Visualisé dans des métriques faciles à comprendre et colorées\n- Symboles météo pour le temps significatif et les nuages, comme dans un bulletin météo non aéronautique\n- Calculs des vents de travers, en combinant les informations METAR et les informations sur les pistes d'atterrissage\n- Catégorie de règles de vol : VFR, MVFR, IFR, LIFR\n- Lecture par synthèse vocale disponible, écoute un METAR décodé tout en faisant autre chose\n\nCaractéristiques des TAF :\n- TAF décomposé et affiché par heure dans un tableau\n- Affiche le lever/coucher du soleil, la température minimale et maximale\n\nGarde la trace :\n- Ajoute tes stations préférées à la liste, vois leur météo en un coup d'œil\n- Obtiens des observations près de ton emplacement\n- Trouve les stations sur la carte interactive avec les codes météo\n- Recherche les aéroports par code OACI ou par nom\n\nHistorique :\n- Graphiques avec les tendances météo d'aujourd'hui et d'hier : température, visibilité, vitesse du vent, QNH\n- Historique des METAR pour les dernières heures et lien vers d'autres sur le site Web\n\nInformations sur les aéroports :\n- Regarde les informations sur les aéroports, comme les directions des pistes, l'élévation, l'emplacement. \n- Si l'aéroport ne signale pas de METAR, la station la plus proche utilisée pour les calculs\n\nCalculs :\n- Toutes les unités sont personnalisables : vitesse (nœuds, km/h, m/s, mph), altitude (mètres/pieds), visibilité (kilomètres/miles), température (Celcius/Fahrenheit) et pression atmosphérique (Hectopascal, pouce Hg)\n- Les heures sont converties en heure locale pour chaque aéroport\n- Le lever et le coucher du soleil sont calculés en fonction de la latitude/longitude des aéroports\n\nGénéral :\n- Les données METAR, TAF et aéroport sont automatiquement sauvegardées pour une utilisation hors ligne\n- Disponible en 6 langues : Anglais, néerlandais, espagnol, portugais, allemand et français",
+      "trackCensoredName": "Metar-Taf",
+      "trackViewUrl": "https://apps.apple.com/fr/app/metar-taf/id1608949422?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.80464,
+      "genres": [
+        "Météo",
+        "Voyages"
+      ],
+      "userRatingCount": 215,
       "country": "FRA"
     }
   ]

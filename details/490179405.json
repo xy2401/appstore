@@ -2,7 +2,13 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/us/developer/okta-inc/id490179408?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/6a/7b/f76a7b43-04f6-7ee9-54a7-660542093a26/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/6a/7b/f76a7b43-04f6-7ee9-54a7-660542093a26/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -134,8 +140,11 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/d8/62/11d86255-2f09-adb0-7a72-14a68276143a/14d9e3da-cc8e-4f1b-88b5-257b121af42e_iPhone-ss-55-1242x2208-01.jpg/392x696bb.jpg",
@@ -152,43 +161,32 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/39/93/ed3993c3-0133-f922-1892-185a405cdf0a/48ca64ea-6760-43bb-adc0-f2aebb59325f_iPad-ss-129-2048x2732-05.jpg/576x768bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/2c/0a/cf2c0a98-978f-46a5-cef5-976b5d0ad408/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/2c/0a/cf2c0a98-978f-46a5-cef5-976b5d0ad408/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/2c/0a/cf2c0a98-978f-46a5-cef5-976b5d0ad408/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/okta-inc/id490179408?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "minimumOsVersion": "17.0",
-      "releaseNotes": "This release includes usability improvements and internal fixes.",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/6a/7b/f76a7b43-04f6-7ee9-54a7-660542093a26/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+      "bundleId": "com.okta.mobile",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.74699,
       "genres": [
         "Business",
         "Productivity"
       ],
-      "price": 0,
       "artistId": 490179408,
       "artistName": "Okta, Inc.",
       "releaseDate": "2012-01-06T19:59:32Z",
-      "primaryGenreName": "Business",
-      "primaryGenreId": 6000,
-      "bundleId": "com.okta.mobile",
+      "minimumOsVersion": "17.0",
       "genreIds": [
         "6000",
         "6007"
       ],
+      "primaryGenreName": "Business",
+      "primaryGenreId": 6000,
+      "sellerName": "Okta, Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "trackId": 490179405,
-      "trackName": "Okta Verify",
-      "currentVersionReleaseDate": "2026-09-14T22:08:32Z",
-      "version": "9.71.1",
+      "currentVersionReleaseDate": "2026-11-19T21:09:53Z",
+      "releaseNotes": "User Principal Name support\nOkta Verify for iOS can now read a User Principal Name (UPN) that an admin configures through an MDM managed app configuration. Okta Verify uses this value to prefill the username on the sign-in page. This is the same managed app configuration that is supported by Okta Verify for macOS.\nThis release also includes usability improvements and internal fixes.",
+      "version": "9.75.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Okta Verify is a lightweight app that is used for 2-step verification so you can confirm your identity when you sign in to your Okta account. This gives you an extra layer of security so that you - and only you - can access your applications.\n\nWhen you sign in to Okta, you can use Okta Verify to obtain a temporary 6-digit code or to approve a request notification sent to your device (your organization must enable notifications to use this feature).\n\nOkta values your privacy. Okta Verify does not store personal information - we request permission only for your device camera, which is used to scan a QR code to register your device with Okta.\n\n\nApp Features\n\n* Enroll in Okta Verify as a new user by registering your mobile device with your Okta account.\n* Add one or more Okta accounts that require Okta Verify for authentication.\n* Manage 2-factor authentication for non-Okta applications and web services that require the use of passcodes.\n* Approve or deny sign-in requests on your device from a push notification (if enabled).\n\n\nFor more information, check out our docs at:\nhttps://help.okta.com/en/prod/okta_help_CSH.htm#ext_okta_verify",
-      "sellerUrl": "http://www.okta.com/what-we-do/multifactor-authentication.html",
-      "averageUserRating": 4.75232,
-      "averageUserRatingForCurrentVersion": 4.75232,
-      "trackCensoredName": "Okta Verify",
       "languageCodesISO2A": [
         "EU",
         "CS",
@@ -220,14 +218,18 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "97061888",
+      "fileSizeBytes": "74392576",
       "formattedPrice": "Free",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 37254,
-      "trackViewUrl": "https://apps.apple.com/us/app/okta-verify/id490179405?uo=4",
+      "userRatingCountForCurrentVersion": 37319,
       "trackContentRating": "4+",
-      "sellerName": "Okta, Inc.",
-      "userRatingCount": 37254,
+      "averageUserRatingForCurrentVersion": 4.74699,
+      "sellerUrl": "http://www.okta.com/what-we-do/multifactor-authentication.html",
+      "trackCensoredName": "Okta Verify",
+      "trackViewUrl": "https://apps.apple.com/us/app/okta-verify/id490179405?uo=4",
+      "price": 0,
+      "trackName": "Okta Verify",
+      "trackId": 490179405,
+      "userRatingCount": 37319,
       "country": "USA"
     }
   ]

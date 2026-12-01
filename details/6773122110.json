@@ -182,6 +182,13 @@
       "userRatingCount": 30
     },
     {
+      "features": [],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/26/e1/8f26e184-b69b-f98e-bb18-27107c09051c/InstaPic-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/26/e1/8f26e184-b69b-f98e-bb18-27107c09051c/InstaPic-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/26/e1/8f26e184-b69b-f98e-bb18-27107c09051c/InstaPic-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E7%8E%BA%E5%9D%A4-%E6%9D%8E/id1628794829?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/e8/68/d3e868ce-0701-40fa-8550-0c8ca638dc84/01__U5b9e_U51b5_U53d6_U666f_U7a97.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/92/40/90924020-453c-9c52-b4ba-13fba1f29da9/02__U98ce_U683c_U6ee4_U955c.png/320x480bb.jpg",
@@ -191,14 +198,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/80/72/138072ec-bba7-953b-0edc-c77d9cdcab90/06__U624b_U5199_U5fc3_U60c5.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/a4/6d/f8a46dcf-6883-e66a-ff1d-e675efcf974e/07__U7167_U7247_U753b_U5eca.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/26/e1/8f26e184-b69b-f98e-bb18-27107c09051c/InstaPic-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/26/e1/8f26e184-b69b-f98e-bb18-27107c09051c/InstaPic-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/26/e1/8f26e184-b69b-f98e-bb18-27107c09051c/InstaPic-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E7%8E%BA%E5%9D%A4-%E6%9D%8E/id1628794829?uo=4",
       "isGameCenterEnabled": false,
-      "features": [],
       "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -335,7 +335,9 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "kind": "software",
+      "bundleId": "Photo.InstaPrint",
       "averageUserRating": 3.78378,
+      "averageUserRatingForCurrentVersion": 3.78378,
       "trackCensoredName": "InstaPic",
       "languageCodesISO2A": [
         "AR",
@@ -378,31 +380,29 @@
       "userRatingCountForCurrentVersion": 37,
       "trackViewUrl": "https://apps.apple.com/cn/app/instapic/id6773122110?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.78378,
-      "artistId": 1628794829,
-      "artistName": "玺坤 李",
+      "price": 6,
       "genres": [
         "摄影与录像"
       ],
-      "price": 6,
-      "bundleId": "Photo.InstaPrint",
+      "artistId": 1628794829,
+      "artistName": "玺坤 李",
       "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6008"
+      ],
       "sellerName": "玺坤 李",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
       "releaseDate": "2026-05-28T07:00:00Z",
       "trackId": 6773122110,
       "trackName": "InstaPic",
       "currentVersionReleaseDate": "2026-11-23T20:44:02Z",
-      "minimumOsVersion": "18.0",
-      "genreIds": [
-        "6008"
-      ],
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
       "releaseNotes": "修复了首次允许使用相机后拍第一张照片时，偶尔出现快门响两声、取景器不收起、照片未保存的问题；同时优化了启动时检查并加载照片的速度，修复部分设备一直显示正在加载的问题。",
       "version": "2.0.8",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "将经典的“拍立得”体验，以前所未有的方式融入你的 iPhone。InstaPic 巧妙利用灵动岛，为你带来极具仪式感、丝滑流畅的拍照与“冲洗”体验。在这个快节奏的数字时代，让我们找回按下快门后那份等待与收获的纯粹快乐。\n\n核心亮点：\n\n-灵动岛深度融合\n下滑页面，灵动相框即刻丝滑展开，UI 深度适配不同 iPhone 的屏幕物理圆角，带来极致舒适、浑然天成的视觉享受。\n\n-拟真 3D 吐纸特效\n按下快门，看着照片从灵动岛下方的“出纸口”伴随逼真的 3D 透视与物理弹跳效果缓缓吐出。每一次拍照，都是一次充满惊喜的实体冲洗仪式。\n\n-经典相纸\n自动为你的照片生成经典的拍立得相纸边框。即使在没有实景的情况下，内置的精美几何艺术场景（山脉、窗景、条纹）也能为你的回忆增添独特的复古与文艺气息。\n\n-精致的时光画廊\n所有“冲洗”出的照片都会安全保存在你的专属画廊中。支持流畅的下拉网格预览、多选批量管理、沉浸式细节查看，并可一键无损保存至系统相册。\n\n-全场景拍摄支持\n支持前后摄像头无缝切换与闪光灯控制，无论是记录生活碎片还是与好友自拍，都能轻松驾驭。\n\nInstaPic 不仅仅是一个相机，它是你口袋里的时光机。\n\n立即下载 InstaPic，让每一次记录都充满仪式感！",
+      "minimumOsVersion": "18.0",
       "userRatingCount": 37,
       "country": "CHN"
     }

@@ -232,9 +232,6 @@
       "userRatingCount": 123242
     },
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/e0/24/b7e0242b-79ae-d92d-cb72-eb07067ec053/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/e0/24/b7e0242b-79ae-d92d-cb72-eb07067ec053/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "advisories": [
         "Unrestricted Web Access"
@@ -255,7 +252,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/74/1c/2e741c90-2104-69c2-ed34-19fa24875665/EN-US_iOS_iPAD_2048-2732_03.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/e0/24/b7e0242b-79ae-d92d-cb72-eb07067ec053/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/70/71/127071e5-c7a5-ba84-2fd6-db780954d8e3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/512x512bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/microsoft-corporation/id298856275?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/70/71/127071e5-c7a5-ba84-2fd6-db780954d8e3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/70/71/127071e5-c7a5-ba84-2fd6-db780954d8e3/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.jpeg/100x100bb.jpg",
       "features": [
         "iosUniversal"
       ],
@@ -393,34 +393,28 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRating": 4.60555,
-      "trackCensoredName": "MSN",
-      "trackViewUrl": "https://apps.apple.com/us/app/msn/id945416273?uo=4",
-      "contentAdvisoryRating": "17+",
-      "artistId": 298856275,
-      "artistName": "Microsoft Corporation",
       "genres": [
         "News"
       ],
       "price": 0,
+      "artistId": 298856275,
+      "artistName": "Microsoft Corporation",
+      "releaseDate": "2014-12-11T09:41:00Z",
+      "trackName": "MSN",
+      "trackId": 945416273,
+      "minimumOsVersion": "18.0",
       "genreIds": [
         "6009"
       ],
-      "bundleId": "com.microsoft.axp-ios.BingNews",
-      "minimumOsVersion": "18.0",
-      "releaseDate": "2014-12-11T09:41:00Z",
-      "sellerName": "Microsoft Corporation",
       "primaryGenreName": "News",
       "primaryGenreId": 6009,
+      "sellerName": "Microsoft Corporation",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-25T16:43:51Z",
       "releaseNotes": "Microsoft Start is now MSN, same great experience and personalized content feed.",
-      "version": "34.5.441125001",
+      "version": "34.6.441130001",
       "wrapperType": "software",
       "currency": "USD",
       "description": "The MSN app keeps you informed, productive, and entertained with tailored content, real-time weather, stock tracking, short videos and more.​\n\n​Key features​\n\nYour tailored feed, with you on the go.\nQuality content from thousands of trusted publishers.​\n\nWeather report​\nGet hourly and 10-day forecasts, air quality, UV index and more.​ \n\n​Financial news​ hub​\nSee the latest on the market, trends and your favorite stocks. ​\n\nYour personalized video feed​​\nScroll short clips of the latest news, trending stories and viral moments. ​",
-      "averageUserRatingForCurrentVersion": 4.60555,
-      "sellerUrl": "https://microsoft.com/msn/mobile",
       "languageCodesISO2A": [
         "AR",
         "BN",
@@ -464,13 +458,19 @@
         "UK",
         "VI"
       ],
-      "fileSizeBytes": "282728448",
+      "sellerUrl": "https://microsoft.com/msn/mobile",
+      "fileSizeBytes": "283219968",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 124687,
+      "userRatingCountForCurrentVersion": 124711,
       "trackContentRating": "17+",
-      "trackId": 945416273,
-      "trackName": "MSN",
-      "userRatingCount": 124687,
+      "averageUserRatingForCurrentVersion": 4.60562,
+      "trackCensoredName": "MSN",
+      "trackViewUrl": "https://apps.apple.com/us/app/msn/id945416273?uo=4",
+      "bundleId": "com.microsoft.axp-ios.BingNews",
+      "contentAdvisoryRating": "17+",
+      "averageUserRating": 4.60562,
+      "currentVersionReleaseDate": "2026-12-01T12:42:33Z",
+      "userRatingCount": 124711,
       "country": "USA"
     }
   ]

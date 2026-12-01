@@ -2,15 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/fr/developer/the-weird-byte-sl/id1888933250?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/06/52/eb06527a-554c-2154-991c-19578f93d062/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/06/52/eb06527a-554c-2154-991c-19578f93d062/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/83/b5/9583b512-a41e-c32d-ca52-10bb333578a7/IMG_7192.PNG/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/8c/f7/1e8cf7e9-05a0-a43a-acaa-da04ef73cafa/IMG_7194.PNG/320x480bb.jpg",
@@ -24,7 +15,14 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/a5/00/74a50006-0c08-296d-966c-083169e4da85/IMG_5539.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/06/52/eb06527a-554c-2154-991c-19578f93d062/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/06/52/eb06527a-554c-2154-991c-19578f93d062/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/06/52/eb06527a-554c-2154-991c-19578f93d062/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/the-weird-byte-sl/id1888933250?uo=4",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone6s-iPhone6s",
         "iPhone6sPlus-iPhone6sPlus",
@@ -145,45 +143,47 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "bundleId": "com.theweirdbyte.virtucamera2",
-      "trackCensoredName": "VirtuCamera 2",
-      "trackViewUrl": "https://apps.apple.com/fr/app/virtucamera-2/id6761327593?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 0,
-      "genres": [
-        "Graphisme et design",
-        "Photo et vidéo"
-      ],
-      "artistId": 1888933250,
-      "artistName": "The Weird Byte SL",
-      "price": 17.99,
-      "primaryGenreName": "Graphics & Design",
-      "primaryGenreId": 6027,
-      "releaseDate": "2026-09-08T07:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "The Weird Byte SL",
-      "currentVersionReleaseDate": "2026-10-21T12:53:04Z",
-      "genreIds": [
-        "6027",
-        "6008"
-      ],
-      "releaseNotes": "- Fix camera switch buttons, now they work while motion tracking too.\n- Other minor bug fixes.",
-      "version": "2.1.3",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "An essential tool for Previs and Layout Artists, Animators and any 3D Artist that needs to animate a camera. Move your device in any direction, VirtuCamera will capture the motion and instantly send it over Wi-Fi to the camera in your favorite DCC.\n\n- Live Viewport Streaming\nSee your scene through the App in real time. VirtuCamera streams the viewport over Wi-Fi so you don’t miss any detail.\n\n- Control the scene from the App\nControl the playback, choose from your scene cameras, animate the focal length or scale camera movements to travel long distances.\n\n- Up to 60 FPS\nDevice motion and viewport streaming are captured and sent at up to 60 frames per second. You can configure this parameter at your needs.\n\n- Camera Smoothing\nRemove unwanted hand noise and create smooth camera animations.\n\n- Encrypted Connection\nEnsures modern, industry-standard encryption for maximum protection. Keeps your video streams fully private between the server (DCC plugin), and app. Specially created for Movies, Series, Games and any other IP protected project. Because your privacy is important to us.\n\n- New Pro features! - on Screen joysticks, support for bluetooth gamepads, slider presets, custom scripts, custom sliders, dolly zoom mode, extra camera controls and rule of thirds grid overlay.\n\nThis app requires an external 3D content creation software to work, please take a look at the following minimum system requirements:\n- A computer powerful enough to play your 3D scenes.\n- A recent version of Windows®, MacOS® or Linux® operating system.\n- A stable network connection.\n- The latest version of the plug-in provided in our webpage.\n- One of the following DCC softwares:\nBlender®: 4.5 LTS, 5.0, 5.1, 5.2 LTS\nAutodesk® Maya®: 2026, 2027\nSideFX® Houdini®: 20.5(QT6), 21.0, 22.0\nMaxon® Cinema4D®: 2026\nAutodesk® 3dsMax®: 2026, 2027\nFoundry® Nuke®: 16, 17\n\nHere you can find the installation guide for the plugin:\nhttps://virtucamera.com/how-tos/\n\nTerms And Conditions:\nhttps://virtucamera.com/terms-and-conditions",
-      "averageUserRatingForCurrentVersion": 0,
+      "advisories": [],
+      "kind": "software",
       "sellerUrl": "https://virtucamera.com",
+      "averageUserRating": 0,
+      "trackCensoredName": "VirtuCamera 2",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "26540032",
       "formattedPrice": "17,99 €",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 0,
+      "trackViewUrl": "https://apps.apple.com/fr/app/virtucamera-2/id6761327593?uo=4",
       "trackContentRating": "4+",
-      "minimumOsVersion": "16.0",
+      "averageUserRatingForCurrentVersion": 0,
+      "artistId": 1888933250,
+      "artistName": "The Weird Byte SL",
+      "genres": [
+        "Graphisme et design",
+        "Photo et vidéo"
+      ],
+      "price": 17.99,
       "trackId": 6761327593,
       "trackName": "VirtuCamera 2",
+      "releaseNotes": "- Fix camera switch buttons, now they work while motion tracking too.\n- Other minor bug fixes.",
+      "releaseDate": "2026-09-08T07:00:00Z",
+      "minimumOsVersion": "16.0",
+      "genreIds": [
+        "6027",
+        "6008"
+      ],
+      "sellerName": "The Weird Byte SL",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "primaryGenreName": "Graphics & Design",
+      "primaryGenreId": 6027,
+      "currentVersionReleaseDate": "2026-10-21T12:53:04Z",
+      "version": "2.1.3",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "An essential tool for Previs and Layout Artists, Animators and any 3D Artist that needs to animate a camera. Move your device in any direction, VirtuCamera will capture the motion and instantly send it over Wi-Fi to the camera in your favorite DCC.\n\n- Live Viewport Streaming\nSee your scene through the App in real time. VirtuCamera streams the viewport over Wi-Fi so you don’t miss any detail.\n\n- Control the scene from the App\nControl the playback, choose from your scene cameras, animate the focal length or scale camera movements to travel long distances.\n\n- Up to 60 FPS\nDevice motion and viewport streaming are captured and sent at up to 60 frames per second. You can configure this parameter at your needs.\n\n- Camera Smoothing\nRemove unwanted hand noise and create smooth camera animations.\n\n- Encrypted Connection\nEnsures modern, industry-standard encryption for maximum protection. Keeps your video streams fully private between the server (DCC plugin), and app. Specially created for Movies, Series, Games and any other IP protected project. Because your privacy is important to us.\n\n- New Pro features! - on Screen joysticks, support for bluetooth gamepads, slider presets, custom scripts, custom sliders, dolly zoom mode, extra camera controls and rule of thirds grid overlay.\n\nThis app requires an external 3D content creation software to work, please take a look at the following minimum system requirements:\n- A computer powerful enough to play your 3D scenes.\n- A recent version of Windows®, MacOS® or Linux® operating system.\n- A stable network connection.\n- The latest version of the plug-in provided in our webpage.\n- One of the following DCC softwares:\nBlender®: 4.5 LTS, 5.0, 5.1, 5.2 LTS\nAutodesk® Maya®: 2026, 2027\nSideFX® Houdini®: 20.5(QT6), 21.0, 22.0\nMaxon® Cinema4D®: 2026\nAutodesk® 3dsMax®: 2026, 2027\nFoundry® Nuke®: 16, 17\n\nHere you can find the installation guide for the plugin:\nhttps://virtucamera.com/how-tos/\n\nTerms And Conditions:\nhttps://virtucamera.com/terms-and-conditions",
+      "bundleId": "com.theweirdbyte.virtucamera2",
       "userRatingCount": 0,
       "country": "FRA"
     }

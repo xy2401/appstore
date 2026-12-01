@@ -32,6 +32,10 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/29/b6/e329b6a4-22b7-a3b3-0a38-072fdf064110/AppIconnew-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/nicolas-lehovetzki/id412827944?uo=4",
       "isGameCenterEnabled": true,
+      "features": [
+        "gameCenter",
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -166,13 +170,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "features": [
-        "gameCenter",
-        "iosUniversal"
-      ],
-      "averageUserRatingForCurrentVersion": 4.43851,
+      "advisories": [],
       "sellerUrl": "http://www.ab-math-games.com/fr.html",
       "averageUserRating": 4.43851,
       "trackCensoredName": "AB Maths, jeux enfants",
@@ -193,34 +192,35 @@
       "userRatingCountForCurrentVersion": 618,
       "trackViewUrl": "https://apps.apple.com/fr/app/ab-maths-jeux-enfants/id412827941?uo=4",
       "trackContentRating": "4+",
-      "artistId": 412827944,
-      "artistName": "Nicolas Lehovetzki",
+      "averageUserRatingForCurrentVersion": 4.43851,
+      "releaseNotes": "Nouvel écran de progrès : suivez l'évolution de vos scores pour chaque jeu et chaque niveau !",
       "genres": [
         "Éducation",
         "Famille",
         "Jeux"
       ],
+      "artistId": 412827944,
+      "artistName": "Nicolas Lehovetzki",
+      "releaseDate": "2011-01-06T07:09:49Z",
       "price": 2.99,
-      "currentVersionReleaseDate": "2026-11-08T22:29:29Z",
-      "bundleId": "fr.lehovetzki.abmath",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6017",
         "7009",
         "6014"
       ],
-      "releaseDate": "2011-01-06T07:09:49Z",
-      "trackId": 412827941,
-      "trackName": "AB Maths, jeux enfants",
       "primaryGenreName": "Education",
       "primaryGenreId": 6017,
       "sellerName": "Nicolas Lehovetzki",
       "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "15.0",
-      "releaseNotes": "Nouvel écran de progrès : suivez l'évolution de vos scores pour chaque jeu et chaque niveau !",
+      "currentVersionReleaseDate": "2026-11-08T22:29:29Z",
       "version": "9.6",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "** AB Math dans le top 10 des applications éducatives en France, Angleterre, Allemagne et Espagne **\n\nJeu de calcul mental pour les enfants de 5 a 10 ans, en français.\n- Nombreuses options de jeu faciles à choisir par les enfants eux mêmes\n- Modes de jeu variés et amusants\n- Plusieurs niveaux de difficulté dosés pour tous\n- Niveau Expert pour les grands\n- Suivi des résultats de plusieurs joueurs\n- Mode multijoueur\n- Nouveau ! Le jeu de la pastèque !\n\nDisponible en version universelle pour iPad et iPhone/iPod Touch\n\nLe jeu des bulles améliore également l'attention, la perception dans l'espace et la construction mentale.\n\nLes enfants l'adorent et progressent en math avec plaisir.\nLes parents s'amusent avec le jeu des bulles qui est difficile en niveau expert.\n\nSi vous aimez, merci de mettre une note sur l'Appstore.\nLes commentaires sont également les bienvenus.",
+      "trackId": 412827941,
+      "trackName": "AB Maths, jeux enfants",
+      "bundleId": "fr.lehovetzki.abmath",
       "userRatingCount": 618,
       "country": "FRA"
     }

@@ -2,15 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [
-        "iosUniversal"
-      ],
-      "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/de/developer/louis-seiger/id1864387019?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/73/c0/e573c0b1-6a8e-c416-33c1-0828d3c97681/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/73/c0/e573c0b1-6a8e-c416-33c1-0828d3c97681/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/98/0c/67980c64-b75f-270c-cfbc-0b4047be554f/08_autoscoring.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/4d/98/2e4d98e2-f22a-ede2-dd38-e3d718d345c8/01_pfad.jpg/320x480bb.jpg",
@@ -32,6 +23,14 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/73/c0/e573c0b1-6a8e-c416-33c1-0828d3c97681/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/de/developer/louis-seiger/id1864387019?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/73/c0/e573c0b1-6a8e-c416-33c1-0828d3c97681/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/73/c0/e573c0b1-6a8e-c416-33c1-0828d3c97681/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -166,32 +165,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "bundleId": "sgr.Dartsreak",
-      "releaseNotes": "Neu in DartStreak 2.1:\n• Freezes: Jede Challenge bringt Eiskristalle, 10 ergeben einen Freeze. Verpasst du einen Tag, rettet er deine Serie.\n• Dunkelmodus, automatisch oder von Hand\n• Einstellungen: Sprache, Erinnerung an/aus mit eigener Uhrzeit, Einführung erneut ansehen\n• Jetzt auch auf Französisch, Niederländisch und Polnisch\n• 44 Missionen mit neuer Platin-Stufe\n• Mehr X01-Statistik: First 9, Checkout-Quote, bestes Leg\n• Nach jedem Pfad-Level direkt weiter zum nächsten",
-      "genres": [
-        "Sport"
-      ],
-      "artistId": 1864387019,
-      "artistName": "Louis Seiger",
-      "price": 4.99,
-      "releaseDate": "2026-01-07T08:00:00Z",
-      "currentVersionReleaseDate": "2026-11-12T20:17:52Z",
-      "minimumOsVersion": "15.0",
-      "genreIds": [
-        "6004"
-      ],
-      "primaryGenreName": "Sports",
-      "primaryGenreId": 6004,
-      "sellerName": "Louis Seiger",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "2.1.0",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "DartStreak hilft dir, dein Dartspiel mit kurzen, fokussierten täglichen Challenges zu verbessern.\n \nJeden Tag wartet eine neue Mission auf dich, die gezielt deine Genauigkeit, dein Scoring und dein Finish schärft. Trage jeden geworfenen Dart ein und sieh deinen Fortschritt sofort.\n \nFunktionen:\n• Tägliche Dart-Challenges\n• Zusätzliche Trainingsmissionen\n• Streak-System, das dich motiviert dranzubleiben\n• Detaillierte Statistiken zu Singles, Doubles, Triples und Checkouts\n• Einfaches, ablenkungsfreies Design\n \nDartStreak ist für Gelegenheitsspieler und ambitionierte Hobbyspieler gemacht, die Tag für Tag besser werden wollen.",
-      "averageUserRating": 4.7,
-      "trackCensoredName": "DartStreak",
-      "trackViewUrl": "https://apps.apple.com/de/app/dartstreak/id6757082762?uo=4",
-      "contentAdvisoryRating": "4+",
+      "advisories": [],
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -204,6 +178,32 @@
       "userRatingCountForCurrentVersion": 30,
       "trackContentRating": "4+",
       "averageUserRatingForCurrentVersion": 4.7,
+      "price": 4.99,
+      "genres": [
+        "Sport"
+      ],
+      "bundleId": "sgr.Dartsreak",
+      "artistId": 1864387019,
+      "artistName": "Louis Seiger",
+      "genreIds": [
+        "6004"
+      ],
+      "minimumOsVersion": "15.0",
+      "releaseDate": "2026-01-07T08:00:00Z",
+      "primaryGenreName": "Sports",
+      "primaryGenreId": 6004,
+      "sellerName": "Louis Seiger",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-12T20:17:52Z",
+      "releaseNotes": "Neu in DartStreak 2.1:\n• Freezes: Jede Challenge bringt Eiskristalle, 10 ergeben einen Freeze. Verpasst du einen Tag, rettet er deine Serie.\n• Dunkelmodus, automatisch oder von Hand\n• Einstellungen: Sprache, Erinnerung an/aus mit eigener Uhrzeit, Einführung erneut ansehen\n• Jetzt auch auf Französisch, Niederländisch und Polnisch\n• 44 Missionen mit neuer Platin-Stufe\n• Mehr X01-Statistik: First 9, Checkout-Quote, bestes Leg\n• Nach jedem Pfad-Level direkt weiter zum nächsten",
+      "version": "2.1.0",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "DartStreak hilft dir, dein Dartspiel mit kurzen, fokussierten täglichen Challenges zu verbessern.\n \nJeden Tag wartet eine neue Mission auf dich, die gezielt deine Genauigkeit, dein Scoring und dein Finish schärft. Trage jeden geworfenen Dart ein und sieh deinen Fortschritt sofort.\n \nFunktionen:\n• Tägliche Dart-Challenges\n• Zusätzliche Trainingsmissionen\n• Streak-System, das dich motiviert dranzubleiben\n• Detaillierte Statistiken zu Singles, Doubles, Triples und Checkouts\n• Einfaches, ablenkungsfreies Design\n \nDartStreak ist für Gelegenheitsspieler und ambitionierte Hobbyspieler gemacht, die Tag für Tag besser werden wollen.",
+      "trackCensoredName": "DartStreak",
+      "trackViewUrl": "https://apps.apple.com/de/app/dartstreak/id6757082762?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.7,
       "trackId": 6757082762,
       "trackName": "DartStreak",
       "userRatingCount": 30,

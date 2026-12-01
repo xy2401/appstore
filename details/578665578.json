@@ -203,10 +203,6 @@
       "userRatingCount": 8027
     },
     {
-      "artistViewUrl": "https://apps.apple.com/jp/developer/threema-gmbh/id535112011?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/b1/f3/9eb1f33a-2a38-f299-669b-4ceb2af5b842/ios-6.9-7.1-ja_jp-01-promo.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/b0/9e/cfb09ece-3df2-a7f7-7bf6-60fc859c470c/ios-6.9-7.1-ja_jp-02-promo.png/320x480bb.jpg",
@@ -226,7 +222,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/9e/f4/cf9ef436-ef1d-d55d-5bca-8e14449365b4/ios-i_pad_3-7.1-ja_jp-06-promo.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/threema-gmbh/id535112011?uo=4",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -361,15 +365,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "trackCensoredName": "Threema。安全なメッセンジャー",
-      "trackViewUrl": "https://apps.apple.com/jp/app/threema-%E5%AE%89%E5%85%A8%E3%81%AA%E3%83%A1%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC/id578665578?uo=4",
-      "contentAdvisoryRating": "4+",
+      "averageUserRatingForCurrentVersion": 3.89474,
+      "sellerUrl": "https://threema.ch",
       "averageUserRating": 3.89474,
+      "trackCensoredName": "Threema。安全なメッセンジャー",
       "languageCodesISO2A": [
         "BG",
         "CS",
@@ -393,41 +393,47 @@
       ],
       "fileSizeBytes": "126006272",
       "formattedPrice": "¥1,100",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 57,
+      "trackViewUrl": "https://apps.apple.com/jp/app/threema-%E5%AE%89%E5%85%A8%E3%81%AA%E3%83%A1%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC/id578665578?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.89474,
-      "sellerUrl": "https://threema.ch",
-      "price": 1100,
       "artistId": 535112011,
       "artistName": "Threema GmbH",
       "genres": [
         "ソーシャルネットワーキング",
         "ユーティリティ"
       ],
-      "trackId": 578665578,
-      "trackName": "Threema。安全なメッセンジャー",
-      "releaseDate": "2012-12-28T11:53:33Z",
-      "minimumOsVersion": "18.0",
+      "price": 1100,
       "primaryGenreName": "Social Networking",
       "primaryGenreId": 6005,
-      "sellerName": "Threema GmbH",
+      "minimumOsVersion": "18.0",
       "genreIds": [
         "6005",
         "6002"
       ],
+      "releaseDate": "2012-12-28T11:53:33Z",
+      "sellerName": "Threema GmbH",
       "isVppDeviceBasedLicensingEnabled": true,
+      "trackId": 578665578,
+      "trackName": "Threema。安全なメッセンジャー",
       "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
+      "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
       "version": "7.6.1",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "スイスで開発され、プライバシーおよびデータ保護を重視した設計のThreemaは、世界で最も売れているセキュアなメッセンジャーで、175か国以上で1200万人以上が使用しています。 チャット、通話、ファイルのいずれの場合でも、すべてエンドツーエンドの暗号化がおこなわれ、データの痕跡は一切残りません。 電話番号やメールアドレスの代わりに、ランダムに生成されたThreema IDが一意の識別子として機能するので、匿名が保たれ安全です。 Threemaは本当に大切なもの、すなわちあなたのプライバシーを守ります。\n\nThreemaの長所：\n• 絵文字リアクションを含むテキストおよび音声メッセージ\n• エンドツーエンド暗号化による音声通話、ビデオ通話、グループ通話\n• 位置情報の共有\n• すべての形式（PDF、GIF、MP3、ZIPなど）でファイルを送信\n• チャットパートナーへの送信済みメッセージを編集および削除する機能\n• PCで便利にチャットできるデスクトップアプリおよびウェブクライアント\n• グループ作成および投票\n• ライトモード、ダークモード\n• 広告、トラッカー、データ収集の排除\n• QRコードをスキャンして連絡先の身元を確認\n\n信頼できるセキュリティ：\n• オープンソースおよび定期的な監査\n• スイス国内のサーバー\n• 匿名での利用が可能：電話番号やメールアドレスは不要\n• メッセージは配信後すぐにサーバーから削除\n\nご質問やお困りごとはございますか？ よくある質問については、こちらをご覧ください：https://threema.com/support\n\nThreemaのご利用をお楽しみください！",
       "bundleId": "ch.threema.iapp",
-      "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
       "userRatingCount": 57,
       "country": "JPN"
     },
     {
       "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/threema-gmbh/id535112011?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -562,13 +568,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/threema-gmbh/id535112011?uo=4",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/38/63/bd38637f-d43b-4c18-1da8-931fe0626c71/ios-6.9-7.1-en_us-01-promo.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/1e/b6/671eb6e3-7442-3bde-689d-ebb77484bce9/ios-6.9-7.1-en_us-02-promo.png/320x480bb.jpg",
@@ -587,43 +587,36 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/fb/a6/47fba6b2-350b-9696-ba97-64413e79346a/ios-i_pad_3-7.1-en_us-05-promo.png/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/6c/33/246c33ab-3db1-7af7-1125-33b4d7e4116c/ios-i_pad_3-7.1-en_us-06-promo.png/360x480bb.jpg"
       ],
-      "features": [
-        "iosUniversal"
-      ],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "advisories": [],
       "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "Threema. The Secure Messenger",
+      "trackViewUrl": "https://apps.apple.com/us/app/threema-the-secure-messenger/id578665578?uo=4",
+      "averageUserRating": 4.24624,
       "artistId": 535112011,
       "artistName": "Threema GmbH",
-      "genres": [
-        "Social Networking",
-        "Utilities"
-      ],
-      "price": 6.99,
-      "releaseDate": "2012-12-28T11:53:33Z",
-      "trackId": 578665578,
+      "bundleId": "ch.threema.iapp",
+      "minimumOsVersion": "18.0",
       "trackName": "Threema. The Secure Messenger",
+      "trackId": 578665578,
       "genreIds": [
         "6005",
         "6002"
       ],
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
-      "minimumOsVersion": "18.0",
       "sellerName": "Threema GmbH",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
       "version": "7.6.1",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Threema is the world’s best-selling secure messenger, used by more than 12 million people in over 175 countries, developed in Switzerland, and designed with privacy and data protection in mind. Whether chats, calls, or files, everything is end-to-end encrypted, and no data trail is left behind. Instead of a phone number or email address, a randomly generated Threema ID serves as a unique identifier – anonymous and secure. Threema protects what really matters: your privacy.\n\nAdvantages of Threema:\n• Text and voice messages, including emoji reactions\n• End-to-end encrypted voice, video, and group calls\n• Location sharing\n• Sending files in all formats (PDF, GIF, MP3, ZIP, and more)\n• Ability to edit sent messages and delete them for chat partners\n• Desktop app and web client for convenient chatting on your PC\n• Group creation and polls\n• Light or dark mode\n• No ads, no trackers, no data collection\n• Identity verification of contacts by scanning their QR code\n\nReliable security:\n• Open source and regular audits\n• Servers in Switzerland\n• Anonymous use possible: no phone number or email address required\n• Messages are deleted from the server immediately after delivery\n\nDo you have any questions or problems? Our FAQ can help: https://threema.com/support\n\nEnjoy using Threema!",
-      "trackCensoredName": "Threema. The Secure Messenger",
-      "fileSizeBytes": "126006272",
-      "formattedPrice": "$6.99",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 730,
-      "trackViewUrl": "https://apps.apple.com/us/app/threema-the-secure-messenger/id578665578?uo=4",
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.24521,
-      "averageUserRating": 4.24521,
+      "userRatingCountForCurrentVersion": 731,
+      "averageUserRatingForCurrentVersion": 4.24624,
+      "sellerUrl": "https://threema.com",
       "languageCodesISO2A": [
         "BG",
         "CS",
@@ -645,21 +638,19 @@
         "TR",
         "UK"
       ],
-      "sellerUrl": "https://threema.com",
-      "bundleId": "ch.threema.iapp",
-      "userRatingCount": 730,
+      "fileSizeBytes": "126006272",
+      "formattedPrice": "$6.99",
+      "trackContentRating": "4+",
+      "releaseDate": "2012-12-28T11:53:33Z",
+      "price": 6.99,
+      "genres": [
+        "Social Networking",
+        "Utilities"
+      ],
+      "userRatingCount": 731,
       "country": "USA"
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
-      "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/de/developer/threema-gmbh/id535112011?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/ae/fa/0eaefad2-f4c3-eeac-32aa-91a328903a5c/1-ios-6.9-7.1-de_de-01-promo.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/1f/ed/2c1fed4e-4678-7e59-82f4-14da429e3a4e/2-ios-6.9-7.1-de_de-02-promo.png/320x480bb.jpg",
@@ -680,6 +671,14 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "artistViewUrl": "https://apps.apple.com/de/developer/threema-gmbh/id535112011?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -814,34 +813,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "bundleId": "ch.threema.iapp",
-      "releaseNotes": "• Verschiedene Fehlerbehebungen und Verbesserungen\n\nThreema 7.6.1\n• Neu: Sie erhalten eine Benachrichtigung, wenn jemand auf Ihre Nachricht reagiert\n• Neu: Die App ist für das iPhone Duo optimiert\n• Neu: Die iPad-App lässt sich in der Grösse anpassen\n• Behebung eines Fehlers, wodurch sich Threema-Anrufe nicht aus der Anrufe-App von iOS starten liessen\n• Behebung eines Fehlers im Zusammenhang mit Abstimmungen\n• Verbesserungen im Zusammenhang mit Benachrichtigungen\n• Verbesserungen im Zusammenhang mit Medien und Multi-Device",
-      "genres": [
-        "Soziale Netze",
-        "Dienst­programme"
-      ],
-      "artistId": 535112011,
-      "artistName": "Threema GmbH",
-      "price": 7.99,
-      "releaseDate": "2012-12-13T05:32:09Z",
-      "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
-      "minimumOsVersion": "18.0",
-      "genreIds": [
-        "6005",
-        "6002"
-      ],
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
-      "sellerName": "Threema GmbH",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "7.6.1",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Threema ist der weltweit meistverkaufte sichere Messenger, der von mehr als 12 Millionen Menschen in über 175 Ländern verwendet wird – entwickelt in der Schweiz und konsequent auf Datenschutz und Privatsphäre ausgelegt. Ob Chats, Anrufe oder Dateien: Alles ist Ende-zu-Ende-verschlüsselt, und keine Datenspur bleibt zurück. Anstelle einer Telefonnummer oder E-Mail-Adresse dient eine zufällig erzeugte Threema-ID als eindeutige Kennung – anonym und sicher. Threema schützt, was wirklich zählt: Ihre Privatsphäre.\n\nVorteile mit Threema:\n• Text- und Sprachnachrichten inkl. Emoji-Reaktionen\n• Durchgängig verschlüsselte Sprach-, Video- und Gruppenanrufe\n• Teilen des Standorts\n• Versand von Dateien aller Formate (PDF, GIF, MP3, ZIP und mehr)\n• Möglichkeit, bereits gesendete Nachrichten zu bearbeiten und für Chatpartner zu löschen\n• Desktop-App und Web-Client, um bequem am PC zu chatten\n• Erstellen von Gruppen und Umfragen\n• Helles oder dunkles Design\n• Keine Werbung, keine Tracker, keine Datensammelei\n• Verifikation der Identität von Kontakten durch Scannen des QR-Codes\n\nZuverlässige Sicherheit:\n• Open Source und regelmässige Audits\n• Server in der Schweiz\n• Anonyme Nutzung möglich: keine Telefonnummer oder E-Mail-Adresse erforderlich\n• Löschung von Nachrichten vom Server sofort nach Zustellung\n\nHaben Sie Fragen oder Probleme? Unsere FAQ helfen weiter: https://threema.com/support\n\nViel Freude mit Threema!",
-      "averageUserRating": 4.22152,
-      "trackCensoredName": "Threema. Der sichere Messenger",
-      "trackViewUrl": "https://apps.apple.com/de/app/threema-der-sichere-messenger/id578665578?uo=4",
-      "contentAdvisoryRating": "4+",
+      "advisories": [],
       "sellerUrl": "https://threema.ch",
       "languageCodesISO2A": [
         "BG",
@@ -866,16 +838,43 @@
       ],
       "fileSizeBytes": "126006272",
       "formattedPrice": "7,99 €",
-      "userRatingCountForCurrentVersion": 8306,
+      "userRatingCountForCurrentVersion": 8304,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.22152,
+      "averageUserRatingForCurrentVersion": 4.22146,
+      "price": 7.99,
+      "genres": [
+        "Soziale Netze",
+        "Dienst­programme"
+      ],
+      "bundleId": "ch.threema.iapp",
+      "artistId": 535112011,
+      "artistName": "Threema GmbH",
+      "genreIds": [
+        "6005",
+        "6002"
+      ],
+      "minimumOsVersion": "18.0",
+      "releaseDate": "2012-12-13T05:32:09Z",
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
+      "sellerName": "Threema GmbH",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
+      "releaseNotes": "• Verschiedene Fehlerbehebungen und Verbesserungen\n\nThreema 7.6.1\n• Neu: Sie erhalten eine Benachrichtigung, wenn jemand auf Ihre Nachricht reagiert\n• Neu: Die App ist für das iPhone Duo optimiert\n• Neu: Die iPad-App lässt sich in der Grösse anpassen\n• Behebung eines Fehlers, wodurch sich Threema-Anrufe nicht aus der Anrufe-App von iOS starten liessen\n• Behebung eines Fehlers im Zusammenhang mit Abstimmungen\n• Verbesserungen im Zusammenhang mit Benachrichtigungen\n• Verbesserungen im Zusammenhang mit Medien und Multi-Device",
+      "version": "7.6.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Threema ist der weltweit meistverkaufte sichere Messenger, der von mehr als 12 Millionen Menschen in über 175 Ländern verwendet wird – entwickelt in der Schweiz und konsequent auf Datenschutz und Privatsphäre ausgelegt. Ob Chats, Anrufe oder Dateien: Alles ist Ende-zu-Ende-verschlüsselt, und keine Datenspur bleibt zurück. Anstelle einer Telefonnummer oder E-Mail-Adresse dient eine zufällig erzeugte Threema-ID als eindeutige Kennung – anonym und sicher. Threema schützt, was wirklich zählt: Ihre Privatsphäre.\n\nVorteile mit Threema:\n• Text- und Sprachnachrichten inkl. Emoji-Reaktionen\n• Durchgängig verschlüsselte Sprach-, Video- und Gruppenanrufe\n• Teilen des Standorts\n• Versand von Dateien aller Formate (PDF, GIF, MP3, ZIP und mehr)\n• Möglichkeit, bereits gesendete Nachrichten zu bearbeiten und für Chatpartner zu löschen\n• Desktop-App und Web-Client, um bequem am PC zu chatten\n• Erstellen von Gruppen und Umfragen\n• Helles oder dunkles Design\n• Keine Werbung, keine Tracker, keine Datensammelei\n• Verifikation der Identität von Kontakten durch Scannen des QR-Codes\n\nZuverlässige Sicherheit:\n• Open Source und regelmässige Audits\n• Server in der Schweiz\n• Anonyme Nutzung möglich: keine Telefonnummer oder E-Mail-Adresse erforderlich\n• Löschung von Nachrichten vom Server sofort nach Zustellung\n\nHaben Sie Fragen oder Probleme? Unsere FAQ helfen weiter: https://threema.com/support\n\nViel Freude mit Threema!",
+      "trackCensoredName": "Threema. Der sichere Messenger",
+      "trackViewUrl": "https://apps.apple.com/de/app/threema-der-sichere-messenger/id578665578?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.22146,
       "trackId": 578665578,
       "trackName": "Threema. Der sichere Messenger",
-      "userRatingCount": 8306,
+      "userRatingCount": 8304,
       "country": "DEU"
     },
     {
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/62/6c/76626ce6-01ec-8787-abbe-c292df1f0de4/ios-6.9-7.1-fr_fr-01-promo.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/b8/de/68b8ded4-f398-e78f-6d66-5a0439aa8242/ios-6.9-7.1-fr_fr-02-promo.png/320x480bb.jpg",
@@ -896,6 +895,15 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/fr/developer/threema-gmbh/id535112011?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1029,14 +1037,6 @@
         "iPhoneDuo-iPhoneDuo",
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
-      ],
-      "advisories": [],
-      "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/threema-gmbh/id535112011?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
-      "features": [
-        "iosUniversal"
       ],
       "averageUserRatingForCurrentVersion": 4.30137,
       "sellerUrl": "https://threema.ch",
@@ -1065,6 +1065,15 @@
       "formattedPrice": "7,99 €",
       "userRatingCountForCurrentVersion": 146,
       "trackContentRating": "4+",
+      "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
+      "trackCensoredName": "Threema. Messagerie sécurisée",
+      "trackViewUrl": "https://apps.apple.com/fr/app/threema-messagerie-s%C3%A9curis%C3%A9e/id578665578?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.30137,
+      "genreIds": [
+        "6005",
+        "6002"
+      ],
       "artistId": 535112011,
       "artistName": "Threema GmbH",
       "genres": [
@@ -1072,36 +1081,27 @@
         "Utilitaires"
       ],
       "price": 7.99,
-      "releaseDate": "2013-04-29T15:26:24Z",
-      "trackId": 578665578,
-      "trackName": "Threema. Messagerie sécurisée",
       "minimumOsVersion": "18.0",
-      "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
-      "genreIds": [
-        "6005",
-        "6002"
-      ],
+      "bundleId": "ch.threema.iapp",
+      "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "primaryGenreName": "Social Networking",
       "primaryGenreId": 6005,
       "sellerName": "Threema GmbH",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
+      "releaseDate": "2013-04-29T15:26:24Z",
       "version": "7.6.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Threema est la messagerie sécurisée la plus vendue au monde, utilisée par plus de 12 millions de personnes dans plus de 175 pays, développée en Suisse et conçue dans un souci de confidentialité et de protection des données. Qu’il s’agisse de chats, d’appels ou de fichiers, tout est chiffré de bout en bout et aucune trace de données n’est laissée derrière. Au lieu d’un numéro de téléphone ou d’une adresse e-mail, un identifiant Threema généré aléatoirement sert d’identifiant unique – anonyme et sécurisé. Threema protège ce qui compte vraiment : votre vie privée.\n\nAvantages de Threema :\n• Messages texte et vocaux, y compris les réactions emoji\n• Appels vocaux, vidéo et de groupe chiffrés de bout en bout\n• Partage de localisation\n• Envoi de fichiers dans tous les formats (PDF, GIF, MP3, ZIP, etc.)\n• Possibilité de modifier les messages envoyés et de les supprimer pour les interlocuteurs\n• Application de bureau et client Web pour discuter facilement sur votre PC\n• Création de groupes et sondages\n• Mode clair ou sombre\n• Pas de publicité, pas de trackers, pas de collecte de données\n• Vérification d’identité des contacts en scannant leur code QR\n\nSécurité fiable :\n• Open source et audits réguliers\n• Serveurs en Suisse\n• Utilisation anonyme possible : aucun numéro de téléphone ni adresse e-mail requis\n• Les messages sont supprimés du serveur immédiatement après la livraison\n\nAvez-vous des questions ou des problèmes ? Notre FAQ peut vous aider : https://threema.com/support\n\nProfitez bien de Threema !",
-      "averageUserRating": 4.30137,
-      "trackCensoredName": "Threema. Messagerie sécurisée",
-      "trackViewUrl": "https://apps.apple.com/fr/app/threema-messagerie-s%C3%A9curis%C3%A9e/id578665578?uo=4",
-      "contentAdvisoryRating": "4+",
-      "bundleId": "ch.threema.iapp",
+      "trackId": 578665578,
+      "trackName": "Threema. Messagerie sécurisée",
       "userRatingCount": 146,
       "country": "FRA"
     },
     {
-      "artistViewUrl": "https://apps.apple.com/gb/developer/threema-gmbh/id535112011?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/38/63/bd38637f-d43b-4c18-1da8-931fe0626c71/ios-6.9-7.1-en_us-01-promo.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/1e/b6/671eb6e3-7442-3bde-689d-ebb77484bce9/ios-6.9-7.1-en_us-02-promo.png/320x480bb.jpg",
@@ -1123,6 +1123,7 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -1257,16 +1258,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "kind": "software",
-      "trackCensoredName": "Threema. The Secure Messenger",
-      "trackViewUrl": "https://apps.apple.com/gb/app/threema-the-secure-messenger/id578665578?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.05128,
-      "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/threema-gmbh/id535112011?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/99/68/3b996820-534a-cb94-3e91-7365a83f618d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.05128,
       "sellerUrl": "https://threema.com",
       "languageCodesISO2A": [
         "BG",
@@ -1293,32 +1289,36 @@
       "formattedPrice": "£6.99",
       "userRatingCountForCurrentVersion": 156,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.05128,
-      "artistName": "Threema GmbH",
       "artistId": 535112011,
-      "genres": [
-        "Social Networking",
-        "Utilities"
-      ],
+      "artistName": "Threema GmbH",
       "price": 6.99,
-      "bundleId": "ch.threema.iapp",
-      "trackId": 578665578,
-      "trackName": "Threema. The Secure Messenger",
-      "releaseDate": "2012-12-28T11:53:33Z",
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
       "genreIds": [
         "6005",
         "6002"
       ],
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
-      "minimumOsVersion": "18.0",
       "sellerName": "Threema GmbH",
+      "bundleId": "ch.threema.iapp",
+      "releaseDate": "2012-12-28T11:53:33Z",
+      "trackId": 578665578,
+      "trackName": "Threema. The Secure Messenger",
+      "minimumOsVersion": "18.0",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-30T09:27:50Z",
+      "releaseNotes": "• Various bug fixes and improvements\n\nThreema 7.6.1\n• New: Receive a notification when someone reacts to your message\n• New: The app is optimized for the iPhone Duo\n• New: The iPad app can be resized\n• Fixed a bug that prevented Threema calls from being started from the iOS call app\n• Fixed a bug in relation to polls\n• Improvements in relation to notifications\n• Improvements in relation to media and multi-device",
       "version": "7.6.1",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Threema is the world’s best-selling secure messenger, used by more than 12 million people in over 175 countries, developed in Switzerland, and designed with privacy and data protection in mind. Whether chats, calls, or files, everything is end-to-end encrypted, and no data trail is left behind. Instead of a phone number or email address, a randomly generated Threema ID serves as a unique identifier – anonymous and secure. Threema protects what really matters: your privacy.\n\nAdvantages of Threema:\n• Text and voice messages, including emoji reactions\n• End-to-end encrypted voice, video, and group calls\n• Location sharing\n• Sending files in all formats (PDF, GIF, MP3, ZIP, and more)\n• Ability to edit sent messages and delete them for chat partners\n• Desktop app and web client for convenient chatting on your PC\n• Group creation and polls\n• Light or dark mode\n• No ads, no trackers, no data collection\n• Identity verification of contacts by scanning their QR code\n\nReliable security:\n• Open source and regular audits\n• Servers in Switzerland\n• Anonymous use possible: no phone number or email address required\n• Messages are deleted from the server immediately after delivery\n\nDo you have any questions or problems? Our FAQ can help: https://threema.com/support\n\nEnjoy using Threema!",
+      "trackCensoredName": "Threema. The Secure Messenger",
+      "trackViewUrl": "https://apps.apple.com/gb/app/threema-the-secure-messenger/id578665578?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.05128,
+      "genres": [
+        "Social Networking",
+        "Utilities"
+      ],
       "userRatingCount": 156,
       "country": "GBR"
     }

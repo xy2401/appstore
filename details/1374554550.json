@@ -194,14 +194,10 @@
       "userRatingCount": 1297
     },
     {
-      "artistViewUrl": "https://apps.apple.com/de/developer/florian-chrometz/id1004595008?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ff/34/d3/ff34d3b7-427a-e662-1b4e-41d0ef46aa58/AppIcon-0-0-1x_U007epad-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ff/34/d3/ff34d3b7-427a-e662-1b4e-41d0ef46aa58/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -336,6 +332,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/62/d1/00/62d100be-1890-9ab6-f939-33c59ef3091f/6f360a62-5942-4604-9ac0-72d36ea0de4b_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-20_at_21.43.28.png/392x696bb.png",
@@ -348,11 +345,11 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/59/3b/61/593b61ef-0a50-1687-394a-80a72231d3fa/74426907-cd66-4720-910f-657ea996b7a4_Simulator_Screen_Shot_-_iPad_Pro__U002812.9-inch_U0029__U00282nd_generation_U0029_-_2022-11-20_at_21.37.11.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ff/34/d3/ff34d3b7-427a-e662-1b4e-41d0ef46aa58/AppIcon-0-0-1x_U007epad-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ff/34/d3/ff34d3b7-427a-e662-1b4e-41d0ef46aa58/AppIcon-0-0-1x_U007epad-0-85-220.png/512x512bb.jpg",
-      "trackCensoredName": "Railmap for Open Railway Map",
-      "trackViewUrl": "https://apps.apple.com/de/app/railmap-for-open-railway-map/id1374554550?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.64459,
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/ff/34/d3/ff34d3b7-427a-e662-1b4e-41d0ef46aa58/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/de/developer/florian-chrometz/id1004595008?uo=4",
+      "currentVersionReleaseDate": "2023-10-18T10:11:41Z",
       "artistId": 1004595008,
       "artistName": "Florian Chrometz",
       "genres": [
@@ -360,33 +357,36 @@
         "Navigation"
       ],
       "price": 2.99,
+      "bundleId": "me.chrometz.railmap",
+      "releaseNotes": "- Improved local tile caching",
+      "releaseDate": "2018-08-23T13:11:45Z",
+      "trackId": 1374554550,
+      "trackName": "Railmap for Open Railway Map",
       "minimumOsVersion": "15.0",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Florian Chrometz",
-      "primaryGenreName": "Reference",
-      "primaryGenreId": 6006,
       "genreIds": [
         "6006",
         "6010"
       ],
-      "currentVersionReleaseDate": "2023-10-18T10:11:41Z",
-      "releaseDate": "2018-08-23T13:11:45Z",
-      "releaseNotes": "- Improved local tile caching",
-      "trackId": 1374554550,
-      "trackName": "Railmap for Open Railway Map",
+      "primaryGenreName": "Reference",
+      "primaryGenreId": 6006,
+      "sellerName": "Florian Chrometz",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "1.2.2",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Railmap allows you to explore the world with a whole new sight: the world of train tracks.\n\nExplore three different rail map layers:\nSTANDARD\nExplore the global network of train tracks.\n\nSPEED\nGet a feeling about how fast you can go on which train tracks.\n\nSIGNALS\nSee detailed information about signs and signals on train tracks.\n\nRailmaps also caches places you've seen on your device so they'll load even faster if you want to see the again.",
-      "averageUserRatingForCurrentVersion": 4.64459,
-      "bundleId": "me.chrometz.railmap",
       "sellerUrl": "https://florian-chrometz.de",
+      "averageUserRatingForCurrentVersion": 4.64321,
+      "averageUserRating": 4.64321,
+      "trackCensoredName": "Railmap for Open Railway Map",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "5485568",
       "formattedPrice": "2,99 €",
+      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 1435,
+      "trackViewUrl": "https://apps.apple.com/de/app/railmap-for-open-railway-map/id1374554550?uo=4",
       "trackContentRating": "4+",
       "userRatingCount": 1435,
       "country": "DEU"

@@ -2,7 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": true,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -139,12 +138,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "gameCenter",
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
+      "isGameCenterEnabled": true,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/25/fa/f225fa6b-573a-1a3f-c6c1-865bb41f0983/03-rich-profiles.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/ea/9a/7eea9a25-4d7a-0075-139c-ee46b804468a/01-see-who-is-fronting.png/320x480bb.jpg",
@@ -172,29 +166,15 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/82/cf/1382cf9b-b627-89d3-620e-2c35b50ecf1c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/82/cf/1382cf9b-b627-89d3-620e-2c35b50ecf1c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/isaac-aronson/id1883899775?uo=4",
-      "releaseNotes": "Completely removed 3rd party software aggravating long stalls in Ourcana when syncing or tabbing in and out and refreshing data in the background.\n\nLook for smoothness when tabbing back in to the app. Small stalls of half a second are normal when syncing at first after tabbing in. Extended slowdown is not.",
-      "artistId": 1883899775,
-      "artistName": "Isaac Aronson",
-      "genres": [
-        "Lifestyle",
-        "Health & Fitness"
+      "features": [
+        "gameCenter",
+        "iosUniversal"
       ],
-      "price": 0.99,
-      "sellerName": "Isaac Aronson",
-      "bundleId": "com.ourcana.ourcana",
-      "minimumOsVersion": "15.0",
-      "trackId": 6760326454,
+      "advisories": [],
+      "kind": "software",
       "trackName": "Ourcana",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "primaryGenreName": "Lifestyle",
-      "primaryGenreId": 6012,
-      "releaseDate": "2026-03-22T07:00:00Z",
-      "currentVersionReleaseDate": "2026-11-15T20:46:12Z",
-      "version": "2026.3.10",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Ourcana (\"Our Arcana\") is a Plural System tracker app for managing a collection of members (which can be alters, original characters, personalities, etc).\n\nTrack your system members, which of them are fronting (if any, or even all of them!), and use markdown to log journals, design rich profiles (with formatting, style elements, and inline media) and track relationships and interactions between all your system's members.\n\nImport from SimplyPlural, import and sync data (or active members) with PluralKit, or manage all your data entirely offline with exported copies of your whole \"deck\"!\n\nOurcana has been tested with up to 20 thousand members.\n\nOurcana's design and UX allude to classic card decks, fantasy fortune-telling, and medieval alchemy and magic with the \"Tarot\" and its \"Major Arcana\" cards as a for-fun, lighthearted theme to manage character, system, member, and group data. One can change all the terms inside the app however they'd like in settings such as \"deck, \"member\", \"system\", \"fronting\", etc.\n\nColor highlights, accents, light and dark mode, and more are all customizable in-app with a rich UI. PluralKit and SimplyPlural color settings transfer automatically!\n\nImport from SimplyPlural, import and sync data (or active members) with PluralKit, or manage all your data entirely offline with exported copies of your whole \"deck\"!\n\nPluralKit synchronization is a first-class feature, with sufficient functionality to completely replace the PK dashboard down the line. Deeper PluralKit-specific integration features will launch with our 1.0.0 online update, so stay tuned!\n\nThis application is made with accessibility and ergonomics in mind. I've developed it for my own online community first and many others adjacent to it all over the net known as the \"plural\" community. As a journal and personal tracking app, Ourcana keeps all your data private, personal, and offline-first by design. Journals are only stored on the device itself, and the sync settings allow one to choose which other data (if any) to share with PluralKit.\n\nOurcana is priced at $1 USD (or regional) to support the development team, but can be found for free, forever through our community resources.\nYou can try the web app at https://ourcana.space/ before getting the app! Transfer data between devices with the import/export feature.\n\nOur End-User License Agreement for Ourcana Online is the same as Apple's default and can be found at the link below.\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-      "averageUserRatingForCurrentVersion": 4.32609,
+      "trackId": 6760326454,
+      "sellerUrl": "https://ourcana.cards/",
       "averageUserRating": 4.32609,
       "trackCensoredName": "Ourcana",
       "languageCodesISO2A": [
@@ -206,7 +186,27 @@
       "userRatingCountForCurrentVersion": 46,
       "trackViewUrl": "https://apps.apple.com/us/app/ourcana/id6760326454?uo=4",
       "trackContentRating": "4+",
-      "sellerUrl": "https://ourcana.cards/",
+      "averageUserRatingForCurrentVersion": 4.32609,
+      "artistId": 1883899775,
+      "artistName": "Isaac Aronson",
+      "genres": [
+        "Lifestyle",
+        "Health & Fitness"
+      ],
+      "price": 0.99,
+      "bundleId": "com.ourcana.ourcana",
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Isaac Aronson",
+      "currentVersionReleaseDate": "2026-11-15T20:46:12Z",
+      "releaseNotes": "Completely removed 3rd party software aggravating long stalls in Ourcana when syncing or tabbing in and out and refreshing data in the background.\n\nLook for smoothness when tabbing back in to the app. Small stalls of half a second are normal when syncing at first after tabbing in. Extended slowdown is not.",
+      "releaseDate": "2026-03-22T07:00:00Z",
+      "primaryGenreName": "Lifestyle",
+      "primaryGenreId": 6012,
+      "version": "2026.3.10",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Ourcana (\"Our Arcana\") is a Plural System tracker app for managing a collection of members (which can be alters, original characters, personalities, etc).\n\nTrack your system members, which of them are fronting (if any, or even all of them!), and use markdown to log journals, design rich profiles (with formatting, style elements, and inline media) and track relationships and interactions between all your system's members.\n\nImport from SimplyPlural, import and sync data (or active members) with PluralKit, or manage all your data entirely offline with exported copies of your whole \"deck\"!\n\nOurcana has been tested with up to 20 thousand members.\n\nOurcana's design and UX allude to classic card decks, fantasy fortune-telling, and medieval alchemy and magic with the \"Tarot\" and its \"Major Arcana\" cards as a for-fun, lighthearted theme to manage character, system, member, and group data. One can change all the terms inside the app however they'd like in settings such as \"deck, \"member\", \"system\", \"fronting\", etc.\n\nColor highlights, accents, light and dark mode, and more are all customizable in-app with a rich UI. PluralKit and SimplyPlural color settings transfer automatically!\n\nImport from SimplyPlural, import and sync data (or active members) with PluralKit, or manage all your data entirely offline with exported copies of your whole \"deck\"!\n\nPluralKit synchronization is a first-class feature, with sufficient functionality to completely replace the PK dashboard down the line. Deeper PluralKit-specific integration features will launch with our 1.0.0 online update, so stay tuned!\n\nThis application is made with accessibility and ergonomics in mind. I've developed it for my own online community first and many others adjacent to it all over the net known as the \"plural\" community. As a journal and personal tracking app, Ourcana keeps all your data private, personal, and offline-first by design. Journals are only stored on the device itself, and the sync settings allow one to choose which other data (if any) to share with PluralKit.\n\nOurcana is priced at $1 USD (or regional) to support the development team, but can be found for free, forever through our community resources.\nYou can try the web app at https://ourcana.space/ before getting the app! Transfer data between devices with the import/export feature.\n\nOur End-User License Agreement for Ourcana Online is the same as Apple's default and can be found at the link below.\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
       "genreIds": [
         "6012",
         "6013"

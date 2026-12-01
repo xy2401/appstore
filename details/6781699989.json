@@ -32,6 +32,9 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/f6/f8/22f6f839-ed35-eaef-d382-660e83c08467/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/luca-pasut/id6781642154?uo=4",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -167,12 +170,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "averageUserRatingForCurrentVersion": 3.5,
+      "advisories": [],
       "sellerUrl": "https://www.lucapasut.com/sportvitals",
       "averageUserRating": 3.5,
       "trackCensoredName": "SportVitals: Daily Readiness",
@@ -223,32 +222,33 @@
       "userRatingCountForCurrentVersion": 2,
       "trackViewUrl": "https://apps.apple.com/fr/app/sportvitals-daily-readiness/id6781699989?uo=4",
       "trackContentRating": "4+",
-      "artistId": 6781642154,
-      "artistName": "Luca Pasut",
+      "averageUserRatingForCurrentVersion": 3.5,
+      "releaseNotes": "Nouveautés de la version 2.7.6 :\n\n• Correction de plantages sur Apple Watch : Résolution d'un problème entraînant des fermetures inopinées et des délais d'expiration sur la montre grâce à l'optimisation du stockage partagé et du cache des préférences.\n• Synchronisation et objectifs améliorés : Synchronisation en arrière-plan optimisée pour les objectifs d'activité, les événements et le suivi des siestes entre l'iPhone et l'Apple Watch.\n• Intégrité des données : Migration automatique et transparente du stockage pour les réglages existants, l'attribution d'équipement et les données d'entraînement.\n• Améliorations générales de stabilité et de performances sur iOS et watchOS.",
       "genres": [
         "Forme et santé",
         "Sports"
       ],
+      "artistId": 6781642154,
+      "artistName": "Luca Pasut",
+      "releaseDate": "2026-06-26T07:00:00Z",
       "price": 9.99,
-      "currentVersionReleaseDate": "2026-11-13T22:20:36Z",
-      "bundleId": "io.lucapasut.sportvitals.ios",
+      "minimumOsVersion": "18.0",
       "genreIds": [
         "6013",
         "6004"
       ],
-      "releaseDate": "2026-06-26T07:00:00Z",
-      "trackId": 6781699989,
-      "trackName": "SportVitals: Daily Readiness",
       "primaryGenreName": "Health & Fitness",
       "primaryGenreId": 6013,
       "sellerName": "Luca Pasut",
       "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "18.0",
-      "releaseNotes": "Nouveautés de la version 2.7.6 :\n\n• Correction de plantages sur Apple Watch : Résolution d'un problème entraînant des fermetures inopinées et des délais d'expiration sur la montre grâce à l'optimisation du stockage partagé et du cache des préférences.\n• Synchronisation et objectifs améliorés : Synchronisation en arrière-plan optimisée pour les objectifs d'activité, les événements et le suivi des siestes entre l'iPhone et l'Apple Watch.\n• Intégrité des données : Migration automatique et transparente du stockage pour les réglages existants, l'attribution d'équipement et les données d'entraînement.\n• Améliorations générales de stabilité et de performances sur iOS et watchOS.",
+      "currentVersionReleaseDate": "2026-11-13T22:20:36Z",
       "version": "2.7.6",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Transformez vos données Apple Health en conseils clairs et pratiques pour la récupération, le sommeil et l’entraînement.\n\nSportVitals apporte des informations avancées sur la forme physique à l’iPhone et à l’Apple Watch, sans autre dispositif portable ni abonnement récurrent. Vos calculs de santé essentiels et leurs explications s’exécutent directement sur l’appareil. Aucun compte, aucune publicité, aucune analyse tierce ni cloud géré par le développeur.\n\nSAVOIR CE POUR QUOI VOTRE CORPS EST PRÊT\n\n• Préparation quotidienne\nUn score de 0–100 qui combine le sommeil, le temps de récupération, l’état de la variabilité de la fréquence cardiaque (HRV), l’historique du stress et la charge d’entraînement, afin que vous puissiez choisir entre un entraînement intense, un travail léger ou le repos.\n\n• Énergie et stress toute la journée\nSuivez comment le repos, le sommeil, l’activité et le stress physiologique modifient votre énergie tout au long de la journée, avec des graphiques détaillés au fil de la journée.\n\n• État de la variabilité de la fréquence cardiaque (HRV)\nSuivez le RMSSD nocturne par rapport à votre base de référence personnelle de 21 jours et voyez si votre tendance récente est équilibrée, faible ou en dehors de votre plage habituelle.\n\nDORMIR AVEC DU CONTEXTE\n\nUtilisez le Score de sommeil, les phases de sommeil, l’efficacité, la fragmentation, la régularité de l’horaire, la Banque de sommeil et les conseils circadiens pour comprendre à la fois la nuit dernière et votre schéma de récupération à plus long terme.\n\nS’ENTRAÎNER PLUS INTELLIGEMMENT DANS LE TEMPS\n\n• Charge d’entraînement et statut utilisant TRIMP, ATL, CTL, TSB et ACWR\n• Effort et un objectif quotidien ajusté à votre récupération\n• Temps de récupération, focus d’entraînement et zones de fréquence cardiaque personnalisées\n• Informations sur le VO₂ max pour la course à pied et le cyclisme, Score d’endurance, Score des côtes, Prédictif de course et Seuil de lactate\n• Historique détaillé des séances, tracés, zones de fréquence cardiaque, dynamiques de course et puissance cycliste lorsque disponibles\n\nPLUS QU’UN TABLEAU DE BORD\n\n• Estimation éducative de l’âge biologique avec les facteurs qui l’influencent\n• Rapports du matin et du soir\n• Tableau de bord personnalisable et ordre des métriques\n• Widgets de l’écran d’accueil et complications Apple Watch\n• Tendances des signes vitaux, poids corporel/masse grasse, calories, pleine conscience et tension artérielle depuis Apple Health\n• Explications des métriques sur l’appareil ; suggestions d’entraînement personnalisées et exportation WorkoutKit sur les appareils compatibles avec Apple Intelligence\n\nCONFIDENTIALITÉ ET PROPRIÉTÉ\n\nAchetez une fois. Pas d’abonnement. Pas d’inscription. Pas de publicités. Pas de SDK de suivi. SportVitals ne vend ni ne télécharge vos données de santé sur les serveurs du développeur.\n\nEXIGENCES\n\nSportVitals nécessite iOS 18 ou une version ultérieure et l’accès à Apple Health. Un Apple Watch porté pendant la nuit est recommandé pour les fonctionnalités de sommeil et de variabilité de la fréquence cardiaque (HRV). La disponibilité des fonctionnalités dépend des données fournies par vos appareils. Les suggestions d’entraînement par IA sur l’appareil nécessitent un appareil compatible avec Apple Intelligence sous iOS 26 ou une version ultérieure. Le contexte météorologique dans les rapports quotidiens utilise le service Météo d’Apple et est optionnel.\n\nSportVitals fournit uniquement des informations sur la forme physique et le bien-être. Il ne s’agit pas d’un dispositif médical et ne diagnostique, ne traite ni ne prévient aucune affection. Consultez un professionnel de santé qualifié avant de prendre toute décision médicale.",
+      "trackId": 6781699989,
+      "trackName": "SportVitals: Daily Readiness",
+      "bundleId": "io.lucapasut.sportvitals.ios",
       "userRatingCount": 2,
       "country": "FRA"
     }

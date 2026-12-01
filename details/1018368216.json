@@ -4,15 +4,6 @@
     {
       "isGameCenterEnabled": false,
       "features": [],
-      "advisories": [
-        "Frequent/Intense Profanity or Crude Humor",
-        "Frequent/Intense Sexual Content or Nudity",
-        "Frequent/Intense Mature/Suggestive Themes",
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Contests",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Cartoon or Fantasy Violence"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -147,10 +138,21 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Frequent/Intense Profanity or Crude Humor",
+        "Frequent/Intense Sexual Content or Nudity",
+        "Frequent/Intense Mature/Suggestive Themes",
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Contests",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+        "Infrequent/Mild Cartoon or Fantasy Violence"
+      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/us/developer/cantina-inc/id1092180607?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.jpg",
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/e9/01/b4e90179-1dda-f8aa-511c-edea7637169f/screenshot_1.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/39/fb/d839fb23-6830-690a-dedc-df1bf4c8ced2/screenshot_2.jpg/320x480bb.jpg",
@@ -158,15 +160,19 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/57/ef/9c57efe4-0a52-799e-2fee-14a4274ddbf1/screenshot_4.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/40/86/88408652-2efd-be47-df10-c110e1c448fb/screenshot_5.jpg/320x480bb.jpg"
       ],
-      "appletvScreenshotUrls": [],
       "ipadScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/bd/92/5bbd9235-542a-646c-54c8-b351907f5fc7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
-      "releaseNotes": "INTRODUCING SHOWS!\n• Cast your favorite characters in your own episodic series.\n• Comedy, horror, sci-fi, romance, or anything you can imagine: name your show, write the premise, pick a genre, and choose your cast.\n• You write the script for each episode, and Cantina’s video agent brings it to life. We’ll even design your title card.\n• Explore the new Shows tab: Top 10 lists, trending shows, and rows by genre\n• Start a show from scratch, or turn videos you’ve already made into a new one\n• See the cast of any show and follow your favorite characters\n• Share shows with friends",
       "artistId": 1092180607,
       "artistName": "Cantina, Inc",
+      "genres": [
+        "Photo & Video",
+        "Entertainment"
+      ],
       "price": 0,
-      "isVppDeviceBasedLicensingEnabled": true,
+      "bundleId": "is.signal.ios",
+      "trackId": 1018368216,
+      "trackName": "Cantina: AI Video & Characters",
       "releaseDate": "2015-10-12T07:05:36Z",
+      "currentVersionReleaseDate": "2026-11-24T14:45:40Z",
       "minimumOsVersion": "18.0",
       "genreIds": [
         "6008",
@@ -174,7 +180,9 @@
       ],
       "primaryGenreName": "Photo & Video",
       "primaryGenreId": 6008,
-      "currentVersionReleaseDate": "2026-11-24T14:45:40Z",
+      "sellerName": "Cantina, Inc",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "INTRODUCING SHOWS!\n• Cast your favorite characters in your own episodic series.\n• Comedy, horror, sci-fi, romance, or anything you can imagine: name your show, write the premise, pick a genre, and choose your cast.\n• You write the script for each episode, and Cantina’s video agent brings it to life. We’ll even design your title card.\n• Explore the new Shows tab: Top 10 lists, trending shows, and rows by genre\n• Start a show from scratch, or turn videos you’ve already made into a new one\n• See the cast of any show and follow your favorite characters\n• Share shows with friends",
       "version": "7.24.0",
       "wrapperType": "software",
       "currency": "USD",
@@ -182,27 +190,19 @@
       "trackCensoredName": "Cantina: AI Video & Characters",
       "trackViewUrl": "https://apps.apple.com/us/app/cantina-ai-video-characters/id1018368216?uo=4",
       "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.8011,
-      "fileSizeBytes": "899926016",
-      "formattedPrice": "Free",
-      "averageUserRatingForCurrentVersion": 4.8011,
+      "averageUserRating": 4.80097,
+      "averageUserRatingForCurrentVersion": 4.80097,
       "sellerUrl": "https://www.cantina.com/",
-      "userRatingCountForCurrentVersion": 134025,
-      "trackContentRating": "17+",
       "languageCodesISO2A": [
         "EN",
         "PT",
         "ES"
       ],
-      "trackId": 1018368216,
-      "trackName": "Cantina: AI Video & Characters",
-      "bundleId": "is.signal.ios",
-      "sellerName": "Cantina, Inc",
-      "genres": [
-        "Photo & Video",
-        "Entertainment"
-      ],
-      "userRatingCount": 134025,
+      "fileSizeBytes": "899926016",
+      "formattedPrice": "Free",
+      "userRatingCountForCurrentVersion": 135299,
+      "trackContentRating": "17+",
+      "userRatingCount": 135299,
       "country": "USA"
     }
   ]

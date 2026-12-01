@@ -206,6 +206,9 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/d2/a4/6ad2a460-502e-b2c9-01f6-1c876f0c9b7e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/tiste/id519715776?uo=4",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -340,12 +343,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "averageUserRatingForCurrentVersion": 4.82857,
+      "advisories": [],
       "sellerUrl": "https://rally-call.com/fr",
       "averageUserRating": 4.82857,
       "trackCensoredName": "Rally Call",
@@ -358,32 +357,33 @@
       "userRatingCountForCurrentVersion": 35,
       "trackViewUrl": "https://apps.apple.com/fr/app/rally-call/id6748931500?uo=4",
       "trackContentRating": "4+",
-      "artistId": 519715776,
-      "artistName": "Tiste",
+      "averageUserRatingForCurrentVersion": 4.82857,
+      "releaseNotes": "Mise à jour de sécurité et de stabilité : composants techniques mis à jour, démarrage plus rapide et consommation mémoire réduite. Correction de l'import de session sur la version web. Vos sessions et réglages sont conservés.",
       "genres": [
         "Sports",
         "Navigation"
       ],
+      "artistId": 519715776,
+      "artistName": "Tiste",
+      "releaseDate": "2025-08-01T07:00:00Z",
       "price": 24.99,
-      "currentVersionReleaseDate": "2026-09-20T08:43:51Z",
-      "bundleId": "io.tiste.RallyCall",
+      "minimumOsVersion": "16.4",
       "genreIds": [
         "6004",
         "6010"
       ],
-      "releaseDate": "2025-08-01T07:00:00Z",
-      "trackId": 6748931500,
-      "trackName": "Rally Call",
       "primaryGenreName": "Sports",
       "primaryGenreId": 6004,
       "sellerName": "Baptiste Lecocq",
       "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "16.4",
-      "releaseNotes": "Mise à jour de sécurité et de stabilité : composants techniques mis à jour, démarrage plus rapide et consommation mémoire réduite. Correction de l'import de session sur la version web. Vos sessions et réglages sont conservés.",
+      "currentVersionReleaseDate": "2026-09-20T08:43:51Z",
       "version": "1.9.5",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Préparez vos notes comme un pro.\n- Ajoutez des notes vocales géolocalisées sur chaque portion de route\n- Visualisez en temps réel l’angle de rotation du volant avec un cadran cockpit animé\n- Utilisez un outil de précision pour vos prises de distance\n- Gardez une trace du dernier virage significatif automatiquement\n- Accédez à la météo du jour sur la spéciale, avec localisation intégrée\n- Accédez à vos résultats en live via le lien FFSA\n- Partagez et sauvegardez vos reconnaissances avec les fichiers Rally Call\n\nPensée par des copilotes, pour les copilotes.",
+      "trackId": 6748931500,
+      "trackName": "Rally Call",
+      "bundleId": "io.tiste.RallyCall",
       "userRatingCount": 35,
       "country": "FRA"
     }

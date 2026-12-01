@@ -2,7 +2,12 @@
   "resultCount": 1,
   "results": [
     {
-      "formattedPrice": "9,99 €",
+      "artistIds": [
+        1260495263,
+        507096401
+      ],
+      "trackId": 6811286031,
+      "trackName": "Repas de famille",
       "genres": [
         "BD et mangas",
         "Livres"
@@ -10,25 +15,20 @@
       "artistId": 1260495263,
       "artistName": "Mikko & Marc Lazar",
       "price": 9.99,
-      "artistIds": [
-        1260495263,
-        507096401
-      ],
-      "trackId": 6811286031,
-      "trackName": "Repas de famille",
-      "genreIds": [
-        "9026",
-        "38"
-      ],
       "releaseDate": "2026-11-06T08:00:00Z",
       "kind": "ebook",
       "currency": "EUR",
       "description": "« Et toi, tu vas voter pour qui ? » Quand une famille se retrouve pour Noël, 5 mois avant la Présidentielle, ça donne un huis clos hilarant et éminemment sociologique !",
       "trackCensoredName": "Repas de famille",
-      "artistViewUrl": "https://books.apple.com/fr/artist/mikko-marc-lazar/1260495263?uo=4",
       "trackViewUrl": "https://books.apple.com/fr/book/repas-de-famille/id6811286031?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4b/a2/40/4ba24064-3cb3-f5f7-fc0c-44d1f7b622d7/9782205217797.jpg/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Publication211/v4/4b/a2/40/4ba24064-3cb3-f5f7-fc0c-44d1f7b622d7/9782205217797.jpg/100x100bb.jpg",
+      "formattedPrice": "9,99 €",
+      "artistViewUrl": "https://books.apple.com/fr/artist/mikko-marc-lazar/1260495263?uo=4",
+      "genreIds": [
+        "9026",
+        "38"
+      ],
       "country": "FRA"
     }
   ]

@@ -20,11 +20,6 @@
       "artistViewUrl": "https://apps.apple.com/de/developer/tim-giesen/id6772215292?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/8f/47/e98f47ae-6756-df41-5ac1-ae97911b845b/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e9/8f/47/e98f47ae-6756-df41-5ac1-ae97911b845b/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/100x100bb.jpg",
-      "features": [],
-      "advisories": [
-        "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor"
-      ],
-      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -159,7 +154,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "averageUserRatingForCurrentVersion": 5,
+      "advisories": [
+        "Selten/schwach ausgeprägt: obszöner oder vulgärer Humor"
+      ],
+      "kind": "software",
+      "features": [],
       "languageCodesISO2A": [
         "EN"
       ],
@@ -167,21 +166,23 @@
       "formattedPrice": "1,99 €",
       "userRatingCountForCurrentVersion": 4,
       "trackContentRating": "9+",
+      "averageUserRatingForCurrentVersion": 5,
+      "currentVersionReleaseDate": "2026-09-25T19:51:18Z",
+      "releaseNotes": "Fixed wallpaper export",
       "trackCensoredName": "Daisies",
-      "trackViewUrl": "https://apps.apple.com/de/app/daisies/id6772215290?uo=4",
-      "contentAdvisoryRating": "9+",
       "averageUserRating": 5,
-      "artistId": 6772215292,
-      "artistName": "Tim Giesen",
+      "contentAdvisoryRating": "9+",
       "genres": [
         "Lifestyle",
         "Soziale Netze"
       ],
+      "artistId": 6772215292,
+      "artistName": "Tim Giesen",
       "price": 1.99,
-      "releaseNotes": "Fixed wallpaper export",
+      "trackViewUrl": "https://apps.apple.com/de/app/daisies/id6772215290?uo=4",
       "releaseDate": "2026-06-30T07:00:00Z",
-      "trackName": "Daisies",
       "trackId": 6772215290,
+      "trackName": "Daisies",
       "genreIds": [
         "6012",
         "6005"
@@ -191,7 +192,6 @@
       "primaryGenreId": 6012,
       "sellerName": "Tim Giesen",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-09-25T19:51:18Z",
       "version": "1.1.2",
       "wrapperType": "software",
       "currency": "EUR",

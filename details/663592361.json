@@ -2,7 +2,9 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/duckduckgo-inc/id479988139?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/d2/be/56d2be22-83f6-82c9-0573-67d28aee6924/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/d2/be/56d2be22-83f6-82c9-0573-67d28aee6924/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/4f/23/ba4f233b-c490-94c7-4ab7-40c01c0c1661/iPhone_EN_1.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/51/87/c55187ee-bfb5-4d15-5ae1-43014edb2c4d/iPhone_EN_2.jpg/320x480bb.jpg",
@@ -26,7 +28,8 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/39/cb/a039cb3a-958c-67c6-e3ed-c84ba0c88288/iPad_EN_Screen_9.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/88/2b/3f882b78-6544-9069-429a-e8d2102fc1b9/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/d2/be/56d2be22-83f6-82c9-0573-67d28aee6924/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -162,17 +165,17 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
       "advisories": [
         "Unrestricted Web Access"
       ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/duckduckgo-inc/id479988139?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/88/2b/3f882b78-6544-9069-429a-e8d2102fc1b9/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/88/2b/3f882b78-6544-9069-429a-e8d2102fc1b9/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.84391,
+      "features": [
+        "iosUniversal"
+      ],
+      "contentAdvisoryRating": "17+",
+      "trackCensoredName": "DuckDuckGo, optional Duck.ai",
+      "trackViewUrl": "https://apps.apple.com/us/app/duckduckgo-optional-duck-ai/id663592361?uo=4",
+      "averageUserRatingForCurrentVersion": 4.84389,
       "languageCodesISO2A": [
         "BG",
         "HR",
@@ -201,11 +204,12 @@
         "SV",
         "TR"
       ],
-      "fileSizeBytes": "271805440",
+      "fileSizeBytes": "283335680",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2429006,
+      "userRatingCountForCurrentVersion": 2429474,
       "trackContentRating": "17+",
       "sellerUrl": "https://duckduckgo.com/",
+      "averageUserRating": 4.84389,
       "artistId": 479988139,
       "artistName": "DuckDuckGo, Inc.",
       "genres": [
@@ -213,30 +217,26 @@
         "Productivity"
       ],
       "price": 0,
-      "trackId": 663592361,
       "trackName": "DuckDuckGo, optional Duck.ai",
-      "minimumOsVersion": "15.0",
-      "currentVersionReleaseDate": "2026-11-23T16:19:27Z",
-      "releaseDate": "2013-06-27T07:00:00Z",
+      "trackId": 663592361,
       "genreIds": [
         "6002",
         "6007"
       ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Duck Duck Go, Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "• This update includes various bug fixes and improvements, including a few usability improvements on iPad.",
-      "version": "7.247.0",
+      "minimumOsVersion": "15.0",
+      "sellerName": "Duck Duck Go, Inc.",
+      "releaseDate": "2013-06-27T07:00:00Z",
+      "currentVersionReleaseDate": "2026-11-30T20:08:25Z",
+      "releaseNotes": "• This update includes various improvements and bug fixes, including a fix for an issue that caused the share button to overlap with other icons in the address bar.",
+      "version": "7.248.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all. That's why millions of people choose DuckDuckGo over Chrome and other browsers to search and browse online. Our built-in search engine is like Google but never tracks your searches. Our browser blocks YouTube ads, invasive web ads, and cookie pop-ups, reducing distractions and helping to stop other companies from collecting your data. While our optional integrated AI features, Search Assist and Duck.ai, are private and never use your data to train AI. Oh, and our browser is free. We make money from privacy-respecting search ads, not by exploiting your data. Take back control of your personal information with the browser designed for data protection, not data collection.  \n\nFEATURE HIGHLIGHTS \nProtect Your Searches by Default: DuckDuckGo Search comes built-in, so you can easily search online without being tracked.  \n\nShield Your Browsing History: Our 3rd-Party Tracker Loading Protection blocks most trackers before they load, greatly exceeding what most popular browsers offer by default.  \n\nChat Privately With AI: Duck.ai lets you have private conversations with 3rd-party AI models, anonymized by us and never used to train AI. \n\nSecure Your Email (Optional): Use Email Protection to block most email trackers and hide your existing email address with @duck.com addresses.   \n\nBlock Ads: Our browser blocks YouTube Ads, and stops invasive trackers from loading on sites, effectively eliminating targeted ads.\n\nAutomatically Enforce Encryption: Shield your data from network and Wi-Fi snoopers by forcing many sites to use an HTTPS connection.  \n\nEscape Fingerprinting: Make it harder for companies to create a unique identifier for you by blocking attempts to combine info about your browser and device.  \n\nSync and Back Up Securely (Optional): Sync encrypted bookmarks and passwords across your devices. \n\nClear your tabs and browsing data in a flash with the Fire Button. \n\nBanish cookie pop-ups and automatically set your preferences to minimize cookies and maximize privacy. \n\nAnd many more protections not available on most browsers, even in private browsing mode, including protection from link tracking, Global Privacy Control (GPC), and more. \n\nDUCKDUCKGO SUBSCRIPTION\nSubscribers get\n\n• Our VPN: Secure your connection on up to 5 devices.     \n\n• Access to advanced AI Models in Duck.ai: Chat privately with AI models built for complex tasks. \n\n• Personal Information Removal: Find and remove personal info from sites that store and sell it.   \n\n• Identity Theft Restoration: If your identity is stolen, we’ll help restore it.   \n\nDuckDuckGo Subscription Pricing & Terms   \nPayment will be charged automatically to your Apple Account until you cancel, which you can do in app settings. You have the option to provide an email address to activate your subscription on other devices, and we will only use that email address to verify your subscription. For terms of service and privacy policy, visit https://duckduckgo.com/pro/privacy-terms \n\nRead more about our free Tracking Protections at https://help.duckduckgo.com/privacy/web-tracking-protections \n\nPrivacy Policy: https://duckduckgo.com/privacy/  \n\nTerms of Service: https://duckduckgo.com/terms \n\nNote about 3rd-Party Tracker Protection and Search Ads: while there are some limitations following search ad clicks, viewing ads on DuckDuckGo search is anonymous. Learn more here https://help.duckduckgo.com/privacy/web-tracking-protections \n\nPrivacy. Simplified. ™",
-      "averageUserRating": 4.84391,
-      "contentAdvisoryRating": "17+",
-      "trackCensoredName": "DuckDuckGo, optional Duck.ai",
-      "trackViewUrl": "https://apps.apple.com/us/app/duckduckgo-optional-duck-ai/id663592361?uo=4",
       "bundleId": "com.duckduckgo.mobile.ios",
-      "userRatingCount": 2429006,
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "userRatingCount": 2429474,
       "country": "USA"
     }
   ]

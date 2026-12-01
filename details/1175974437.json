@@ -3,6 +3,13 @@
   "results": [
     {
       "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/jp/developer/lawson-entertainment-inc/id406635514?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/08/93/1b0893b2-30f2-6328-9eb6-1ec81bddaa3d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/08/93/1b0893b2-30f2-6328-9eb6-1ec81bddaa3d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -133,19 +140,11 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/f6/de/7af6de38-4bf3-88a8-06dc-e0a0935387ce/App_iphone_resize-1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/ca/66/41ca6602-4b2e-503e-cba9-802ebfca140c/App_iphone_resize-2.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/ec/aa/99ecaa2a-34b5-b81b-740d-7e2a47edbdde/App_iphone_resize-3.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/b0/b1/68b0b1d1-448c-108d-35e7-f272ebe956ef/App_iphone_resize-4.png/392x696bb.png"
-      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/2a/21/c82a214d-8538-d68c-6e2e-67a8b8c9a1db/pr_source.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/d8/ba/a9d8ba86-21f3-db6d-b519-786bdc02a8d8/pr_source.png/576x768bb.png",
@@ -153,48 +152,51 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/f8/da/baf8da45-1efc-4ada-ab76-188a913d380c/pr_source.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/2a/18/e52a18a3-df61-dacd-7acd-1b2bd2a69164/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/lawson-entertainment-inc/id406635514?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/2a/18/e52a18a3-df61-dacd-7acd-1b2bd2a69164/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/2a/18/e52a18a3-df61-dacd-7acd-1b2bd2a69164/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
-      "minimumOsVersion": "16.0",
-      "currentVersionReleaseDate": "2026-09-09T02:01:32Z",
-      "genres": [
-        "エンターテインメント"
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/08/93/1b0893b2-30f2-6328-9eb6-1ec81bddaa3d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/f6/de/7af6de38-4bf3-88a8-06dc-e0a0935387ce/App_iphone_resize-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/ca/66/41ca6602-4b2e-503e-cba9-802ebfca140c/App_iphone_resize-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/ec/aa/99ecaa2a-34b5-b81b-740d-7e2a47edbdde/App_iphone_resize-3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/b0/b1/68b0b1d1-448c-108d-35e7-f272ebe956ef/App_iphone_resize-4.png/392x696bb.png"
       ],
+      "releaseNotes": "いつもローソンチケットをご利用いただきありがとうございます。\n以下のアップデートを行いました。\n\n・一部、アプリ内部処理の調整を行いました。",
+      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%AD%E3%83%BC%E3%83%81%E3%82%B1%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/id1175974437?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.52158,
+      "trackCensoredName": "ローチケ電子チケット",
       "artistId": 406635514,
       "artistName": "Lawson Entertainment, Inc.",
       "price": 0,
-      "releaseNotes": "いつもローソンチケットをご利用いただきありがとうございます。\n以下のアップデートを行いました。\n\n・一部、アプリ内部処理の調整を行いました。",
-      "trackId": 1175974437,
-      "trackName": "ローチケ電子チケット",
+      "bundleId": "jp.lhe.ebillet.TicketApp",
+      "sellerName": "Lawson Entertainment, Inc.",
+      "minimumOsVersion": "16.0",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
       "genreIds": [
         "6016"
       ],
-      "releaseDate": "2017-01-10T06:34:29Z",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "sellerName": "Lawson Entertainment, Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "version": "2.1.48",
+      "releaseDate": "2017-01-10T06:34:29Z",
+      "trackId": 1175974437,
+      "trackName": "ローチケ電子チケット",
+      "currentVersionReleaseDate": "2026-11-04T02:02:04Z",
+      "version": "2.1.49",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "ローチケ電子チケットアプリであなたのスマホがチケットになる\n\n紙のチケットの発券不要！\nいつも利用するスマホでチケット表示！\n公演当日にチケットを忘れることもなく安心!!\n\n◆同行者のスマホに電子チケットを簡単受け渡し\n　複数枚購入した場合は同行者に分配（受け渡し）も可能です。\n\n◆スマホを見せてらくらく入場\n　ご入場はアプリ内のチケットを係員に見せるだけ！\n\n\n【操作がわからない等でお困りのお客様へ】\nチケットの表示開始日時や、分配方法などに関しましては、チケットお申込みサイト、マイページ、または電子チケットガイドページをご確認ください。",
-      "averageUserRatingForCurrentVersion": 4.52224,
+      "sellerUrl": "https://l-tike.com/",
       "languageCodesISO2A": [
         "JA"
       ],
-      "fileSizeBytes": "68745216",
+      "fileSizeBytes": "68880384",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 89832,
+      "userRatingCountForCurrentVersion": 89856,
       "trackContentRating": "4+",
-      "sellerUrl": "https://l-tike.com/",
-      "trackCensoredName": "ローチケ電子チケット",
-      "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%AD%E3%83%BC%E3%83%81%E3%82%B1%E9%9B%BB%E5%AD%90%E3%83%81%E3%82%B1%E3%83%83%E3%83%88/id1175974437?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.52224,
-      "bundleId": "jp.lhe.ebillet.TicketApp",
-      "userRatingCount": 89832,
+      "averageUserRatingForCurrentVersion": 4.52158,
+      "genres": [
+        "エンターテインメント"
+      ],
+      "userRatingCount": 89856,
       "country": "JPN"
     }
   ]

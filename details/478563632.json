@@ -2,6 +2,15 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/de/developer/simon-kleine/id462817197?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f5/45/99f5452c-161b-9a8f-7392-3b0a8753318a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f5/45/99f5452c-161b-9a8f-7392-3b0a8753318a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/4f/57/7a4f572a-8292-eb90-a458-840a0db7151f/mzl.lgqhxlxb.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/85/d6/4185d650-20d2-d126-f7e1-2875cf817937/pr_source.png/392x696bb.png",
@@ -24,16 +33,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/89/ef/c289ef80-c45f-216f-ba53-b050b5355eb6/8.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/0f/c7/010fc79b-de7f-cc4d-74db-688d0ddedbe8/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/simon-kleine/id462817197?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/0f/c7/010fc79b-de7f-cc4d-74db-688d0ddedbe8/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/0f/c7/010fc79b-de7f-cc4d-74db-688d0ddedbe8/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/f5/45/99f5452c-161b-9a8f-7392-3b0a8753318a/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -162,22 +162,13 @@
         "iPadAir11M4-iPadAir11M4",
         "iPadAir11M4Cellular-iPadAir11M4Cellular",
         "iPadAir13M4-iPadAir13M4",
-        "iPadAir13M4Cellular-iPadAir13M4Cellular"
+        "iPadAir13M4Cellular-iPadAir13M4Cellular",
+        "iPhone18Pro-iPhone18Pro",
+        "iPhone18ProMax-iPhone18ProMax",
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "sellerUrl": "https://www.ernaehrung-pro.de",
-      "languageCodesISO2A": [
-        "DE"
-      ],
-      "fileSizeBytes": "36026368",
-      "formattedPrice": "1,99 €",
-      "userRatingCountForCurrentVersion": 548,
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.58758,
-      "trackCensoredName": "Ernährung Pro",
-      "trackViewUrl": "https://apps.apple.com/de/app/ern%C3%A4hrung-pro/id478563632?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.58758,
-      "minimumOsVersion": "13.0",
       "artistId": 462817197,
       "artistName": "Simon Kleine",
       "genres": [
@@ -185,25 +176,39 @@
         "Essen und Trinken"
       ],
       "price": 1.99,
-      "trackId": 478563632,
-      "trackName": "Ernährung Pro",
-      "bundleId": "de.sk.Foodwatch",
       "releaseDate": "2011-11-10T23:49:33Z",
-      "sellerName": "Simon Kleine",
-      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6013",
         "6023"
       ],
-      "releaseNotes": "Anpassungen für iCloud Synchronisation",
+      "minimumOsVersion": "15.0",
       "primaryGenreName": "Health & Fitness",
       "primaryGenreId": 6013,
-      "currentVersionReleaseDate": "2026-07-20T18:55:08Z",
-      "version": "1.21.9",
+      "sellerName": "Simon Kleine",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseNotes": "- Optimierungen bzgl. Datenbank, Geschwindigkeit und allgemeinen Programmfunktionen\n- Datenbankaktualisierung",
+      "version": "1.22.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "●  Kein Abo / keine versteckten Gebühren / keine InApp-Käufe\n●  Läuft ohne Benutzerkonto  (Sie können sofort starten - ohne Anmeldung)\n●  Maximaler Datenschutz: Persönliche Daten liegen nur auf Ihrem Gerät!\n●  Kostenfreie Datenbankupdates\n●  Von Ernährungsberatern empfohlen\n\n\nDie App beinhaltet folgende Funktionen:\n\nNährwert-Tabellen\n***********************\nIn den Nährwert-Tabellen stehen Ihnen zu aktuell über 2000 verschiedenen Lebensmitteln einzelne Informationen wie Energiedichte, Kilojoule, Eiweiss, Fett, Ballaststoffe, Kohlehydrate, Kalzium, Salz und Zucker zur Verfügung. \nFür Diabetiker sind die Angaben zu Broteinheiten, Kohlenhydrateinheiten, glykämischem Index, glykämischer Last und Fett-Protein-Einheiten (FPE) besonders wertvoll.\n\nIst Ihr Lebensmittel noch nicht in der Datenbank vorhanden?\nLegen Sie es mit minimalem Aufwand in der Datenbank an.\n\n\nApple Watch\n***************\nTragen Sie Ihre Mahlzeiten, Favoriten und Aktivitäten direkt vom Handgelenk aus im Ernährungstagebuch ein.\n\n\nErnährungstagebuch\n*****************************\nMit dem integrierten Ernährungstagebuch behalten Sie Ihre Zielwerte jederzeit im Blick.\nStellen Sie in den App-Parametern Ihren gewünschten Tageszielwert ein. Nun erfassen Sie über den Tag hinweg Ihre zu sich genommenen Lebensmittel. Sie können sich in den Nährwerttabellen einzelne Lebensmittel zu Mahlzeiten zusammenfassen. So müssen Sie bei dem Verzehr einer Mahlzeit nicht deren einzelne Bestandteile ins Ernährungstagebuch aufnehmen. Das erhöht den Komfort und spart Ihnen Zeit. Über den separaten Menüpunkt „Ernährungstagebuch“ finden Sie jetzt die einzelnen Tage und deren entsprechenden Werte vor. Sie erkennen sofort, ob Sie sich noch unter oder bereits über Ihrem eingestellten Zielwert befinden.\nMit der Diagrammfunktion  erkennen Sie Ihren persönlichen Werteverlauf über den kompletten Zeitraum.\nÜber die optionale HealthKit-Anbindung übermitteln Sie Ihre Daten automatisch an die Health-App (falls gewünscht).\n\n\nSymptomtagebuch\n************************************\nHaben Sie z.B. öfter Verdauungsprobleme, Kopfschmerzen oder Völlegefühl?\nErnährungsbedingte Symptome lassen sich hier sehr leicht aufspüren.\n\n\nAuswertungen & Datenexport\n************************************\nExportieren Sie die Werte des Ernährungstagebuchs als PDF- oder CSV-Datei.\nÜber einen AirPrint-fähigen Drucker können Sie Ihre Ernährungsprotokolle auch direkt ausdrucken.\n\n\nVerzeichnis der E-Zusatzstoffe\n************************************\nSuchen Sie nach einem Zusatzstoff der E-Reihe und Sie sehen sofort, welcher Stoff sich dahinter verbirgt bzw. ob dieser harmlos oder bedenklich ist. Auch eine Invers-Suche ist möglich, denn viele Hersteller benutzen mittlerweile den Zusatzstoffnamen im Klartext.\nSollten Sie weitere Infos wünschen, steht die integrierte Wikipedia-Anbindung direkt für Sie zur Verfügung.\n\n\nVitamin-Datenbank --- Kräuter-Auskunft --- Mineralien-Verzeichnis\n*******************************************************************************\nErfahren Sie alles Wissenswerte über die wichtigsten Vitamine. In welchen Lebensmitteln kommen sie vor? Wieviel benötige ich pro Tag? Was passiert bei einem Mangel oder einer Überdosierung? Außerdem erfahren Sie, welche Kräuter gut für Sie sind und wie sie im Organismus wirken.\n\n\nRechner\n*****************************\nDer BMI-Rechner ermittelt Ihren persönlichen BMI-Wert und teilt Ihnen auch gleichzeitig mit, ob Sie über-, unter- oder normalgewichtig sind.\nDer Kalorienbedarfsrechner ermittelt, unter Berücksichtigung Ihres Tätigkeitsprofils, Ihren persönlichen Kalorien-Gesamtbedarf pro Tag.\n\n\nAnbindung an Apple Health\n*****************************\nMit der zuschaltbaren Anbindung an Apple Health synchronisieren Sie u.a. Nährwerte, Aktivitätskalorien und Körpergewicht.",
-      "userRatingCount": 548,
+      "trackCensoredName": "Ernährung Pro",
+      "trackViewUrl": "https://apps.apple.com/de/app/ern%C3%A4hrung-pro/id478563632?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.58106,
+      "bundleId": "de.sk.Foodwatch",
+      "sellerUrl": "https://www.ernaehrung-pro.de",
+      "languageCodesISO2A": [
+        "DE"
+      ],
+      "fileSizeBytes": "36416512",
+      "formattedPrice": "1,99 €",
+      "userRatingCountForCurrentVersion": 549,
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.58106,
+      "currentVersionReleaseDate": "2026-11-30T10:51:45Z",
+      "trackId": 478563632,
+      "trackName": "Ernährung Pro",
+      "userRatingCount": 549,
       "country": "DEU"
     }
   ]

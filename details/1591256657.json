@@ -2,13 +2,16 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/sofia/id1683183397?uo=4",
       "features": [
         "iosUniversal"
       ],
-      "artistViewUrl": "https://apps.apple.com/fr/developer/sofia/id1683183397?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
+      "advisories": [
+        "Scènes fréquentes/intenses de contenu à caractère médical"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -143,9 +146,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "Scènes fréquentes/intenses de contenu à caractère médical"
-      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/95/31/3b/95313b35-77c3-0a23-191e-b9683f5ca06d/f59316f4-3188-4c2c-ac68-8e760a7958ea_1bis.png/392x696bb.png",
@@ -169,10 +169,11 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/8a/90/638a90bf-8ac9-58a9-9b6a-ecfa98b2a268/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
-      "contentAdvisoryRating": "17+",
+      "releaseNotes": "Pharmacie : ajout dexmédétomidine, eskétamine, rémimazolam ;\nPédiatrie : ajout fiche laryngospasme ;\nFonction cardiaque : ajout ECG syndrome de Wolff-Parkinson-White, STEMI (onde de Pardee) et NSTEMI ;\nUrgences : révision fiche hyperthermie maligne ;\nCorrection de l'ensemble des liens vers le nouveau site SOFIA.",
       "averageUserRating": 4.3,
       "trackCensoredName": "Le Guide IADE",
       "trackViewUrl": "https://apps.apple.com/fr/app/le-guide-iade/id1591256657?uo=4",
+      "contentAdvisoryRating": "17+",
       "artistId": 1683183397,
       "artistName": "SOFIA",
       "genres": [
@@ -180,23 +181,23 @@
         "Éducation"
       ],
       "price": 9.99,
+      "primaryGenreName": "Medical",
+      "primaryGenreId": 6020,
+      "sellerName": "Societe Francaise des infirmiers anesthesistes",
       "bundleId": "com.achprod.leguideiade",
       "genreIds": [
         "6020",
         "6017"
       ],
-      "minimumOsVersion": "15.6",
+      "trackId": 1591256657,
+      "trackName": "Le Guide IADE",
       "releaseDate": "2021-10-22T07:00:00Z",
-      "primaryGenreName": "Medical",
-      "primaryGenreId": 6020,
-      "sellerName": "Societe Francaise des infirmiers anesthesistes",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "Pharmacie : ajout dexmédétomidine, eskétamine, rémimazolam ;\nPédiatrie : ajout fiche laryngospasme ;\nFonction cardiaque : ajout ECG syndrome de Wolff-Parkinson-White, STEMI (onde de Pardee) et NSTEMI ;\nUrgences : révision fiche hyperthermie maligne ;\nCorrection de l'ensemble des liens vers le nouveau site SOFIA.",
+      "currentVersionReleaseDate": "2026-09-18T18:18:39Z",
+      "minimumOsVersion": "15.6",
       "version": "4.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Le Guide IADE rassemble, en une seule application, de nombreuses fiches issues du site officiel de la société française des infirmier(e)s anesthésistes (SOFIA).\n\nCe guide est un véritable atout dans la pratique de tous les jours de l'infirmier (IDE) et de l'infirmier anesthésiste (IADE).\n\nThèmes disponibles :\nphysiologie, pharmacologie, pédiatrie, obstétrique, terrains patient, chirurgies, types d'anesthésie, modes ventilatoires, scores, etc.\n\nAides cognitives (algorithmes d'urgences) :\narrêt cardio-respiratoire, états de choc, intoxication aux anesthésiques locaux, intubation difficile, etc.\n\nOutils de calcul :\nfonction rénale, interprétation des gaz du sang, calcul de posologies, IMC, pertes sanguines, etc.",
-      "averageUserRatingForCurrentVersion": 4.3,
       "languageCodesISO2A": [
         "EN"
       ],
@@ -204,9 +205,8 @@
       "formattedPrice": "9,99 €",
       "userRatingCountForCurrentVersion": 20,
       "trackContentRating": "17+",
-      "trackId": 1591256657,
-      "trackName": "Le Guide IADE",
-      "currentVersionReleaseDate": "2026-09-18T18:18:39Z",
+      "averageUserRatingForCurrentVersion": 4.3,
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 20,
       "country": "FRA"
     }

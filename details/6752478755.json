@@ -186,10 +186,15 @@
       "userRatingCount": 26
     },
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "artistViewUrl": "https://apps.apple.com/de/developer/holger-heidkamp/id1231369869?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/21/e9/0e21e9c9-b415-3bea-ed9f-f8f251e6487b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/21/e9/0e21e9c9-b415-3bea-ed9f-f8f251e6487b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/70/d8/1a70d822-184f-7c32-eba0-792e4cb25156/01-board-hell.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/b9/84/52b98413-b97e-9cd2-f646-140195ed7687/02-anstehend-hell.png/320x480bb.jpg",
@@ -214,9 +219,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/21/e9/0e21e9c9-b415-3bea-ed9f-f8f251e6487b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -351,21 +353,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "averageUserRating": 3.87879,
-      "trackCensoredName": "Next Deck",
-      "trackViewUrl": "https://apps.apple.com/de/app/next-deck/id6752478755?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.87879,
-      "sellerUrl": "https://heidkamp.dev",
-      "languageCodesISO2A": [
-        "EN"
-      ],
-      "fileSizeBytes": "27826176",
-      "formattedPrice": "4,99 €",
-      "userRatingCountForCurrentVersion": 33,
-      "trackContentRating": "4+",
       "artistId": 1231369869,
       "artistName": "Holger Heidkamp",
       "genres": [
@@ -374,24 +361,37 @@
       ],
       "price": 4.99,
       "bundleId": "com.example.nextdeck",
-      "trackId": 6752478755,
-      "trackName": "Next Deck",
-      "releaseNotes": "- Mit Nextcloud anmelden: Server eingeben, auf der gewohnten Nextcloud-Seite anmelden (auch mit Zwei-Faktor-Authentifizierung) — fertig. Das App-Passwort erstellt die App jetzt automatisch, kein Kopieren mehr.\n- Auf einen Blick: Die Einstellungen zeigen oben, mit welcher Nextcloud und welchem Benutzer du angemeldet bist — oder ob nicht.\n- Anhänge landen jetzt wie in der Deck-Weboberfläche in deinen Nextcloud-Dateien (Ordner „Deck\") — auch bearbeitete PDFs. So findest du sie jederzeit in der Dateien-App wieder.\n- Neues ⋯-Menü an jedem Anhang: Details ansehen, in eine andere Karte kopieren oder verschieben — auch auf ein anderes Board — und löschen mit Rückfrage.\n- Behoben: Manche Anhänge, etwa bearbeitete PDF-Kopien, ließen sich nicht löschen.\n- Behoben: Beim Öffnen eines Anhangs konnte in seltenen Fällen eine gleichnamige andere Datei geöffnet werden.",
+      "releaseDate": "2025-09-23T07:00:00Z",
+      "sellerName": "Holger Heidkamp",
       "minimumOsVersion": "26.2",
+      "currentVersionReleaseDate": "2026-11-18T20:19:43Z",
       "genreIds": [
         "6007",
         "6002"
       ],
+      "isVppDeviceBasedLicensingEnabled": true,
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "sellerName": "Holger Heidkamp",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-18T20:19:43Z",
+      "releaseNotes": "- Mit Nextcloud anmelden: Server eingeben, auf der gewohnten Nextcloud-Seite anmelden (auch mit Zwei-Faktor-Authentifizierung) — fertig. Das App-Passwort erstellt die App jetzt automatisch, kein Kopieren mehr.\n- Auf einen Blick: Die Einstellungen zeigen oben, mit welcher Nextcloud und welchem Benutzer du angemeldet bist — oder ob nicht.\n- Anhänge landen jetzt wie in der Deck-Weboberfläche in deinen Nextcloud-Dateien (Ordner „Deck\") — auch bearbeitete PDFs. So findest du sie jederzeit in der Dateien-App wieder.\n- Neues ⋯-Menü an jedem Anhang: Details ansehen, in eine andere Karte kopieren oder verschieben — auch auf ein anderes Board — und löschen mit Rückfrage.\n- Behoben: Manche Anhänge, etwa bearbeitete PDF-Kopien, ließen sich nicht löschen.\n- Behoben: Beim Öffnen eines Anhangs konnte in seltenen Fällen eine gleichnamige andere Datei geöffnet werden.",
       "version": "2.6",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Nextdeck ist der moderne, blitzschnelle Client für Nextcloud Deck – ideal für Kanban, Aufgaben und Projekte. Behalte Boards, Spalten und Karten jederzeit im Griff: per Drag & Drop verschieben, Details pflegen und den Überblick behalten – auf iPhone und iPad, im hellen wie im dunklen Design.\n\nHighlights\n\n- Drag & Drop: Karten innerhalb oder zwischen Spalten bewegen – präzise und intuitiv.\n- Reorder & Positionen: Karten gezielt vor einer anderen einfügen oder schnell nach oben/unten sortieren.\n- Labels & Farben: Farbcodes bringen sofortige Orientierung.\n- Fälligkeiten: Termine mit klarer, farblicher Dringlichkeitsanzeige.\n- Zuständigkeiten: Teammitglieder zuweisen und Verantwortung sichtbar machen.\n- Markdown‑Beschreibung: Inhalte schnell notieren, sauber lesbar im Vorschau‑Tile.\n- Kommentare & Anhänge: Relevantes kompakt als Zähler im Kartenvorschau‑Fuß.\n- Suche: Karten im Board sofort finden – ohne langes Scrollen.\n- iPhone & iPad optimiert: Kompakte Listen am Phone, breite Spalten am iPad.\n- Dark Mode & smarte Farben: Angenehme Kontraste, hohe Lesbarkeit.\n- Datenschutzfreundlich: Deine Daten bleiben auf deinem eigenen Nextcloud‑Server.\n\nWarum Nextdeck?\n\n- Fokus auf Geschwindigkeit: Flüssiges Scrollen, schnelle Reaktionen, minimale Wartezeiten.\n- Klar, aufgeräumt, nativ: Eine UI, die sich sofort richtig anfühlt.\n- Zuverlässige Synchronisierung: Änderungen werden sauber mit Nextcloud Deck abgeglichen.\n\nVoraussetzung: Eine laufende Nextcloud‑Instanz mit aktivierter Deck‑App. Melde dich mit Server‑URL, Benutzername und Passwort an – fertig. Alternativ kannst du auch lokal arbeiten – ganz ohne Nextcloud.",
-      "releaseDate": "2025-09-23T07:00:00Z",
+      "trackCensoredName": "Next Deck",
+      "trackViewUrl": "https://apps.apple.com/de/app/next-deck/id6752478755?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.87879,
+      "averageUserRatingForCurrentVersion": 3.87879,
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "fileSizeBytes": "27826176",
+      "formattedPrice": "4,99 €",
+      "userRatingCountForCurrentVersion": 33,
+      "trackContentRating": "4+",
+      "sellerUrl": "https://heidkamp.dev",
+      "trackId": 6752478755,
+      "trackName": "Next Deck",
       "userRatingCount": 33,
       "country": "DEU"
     }

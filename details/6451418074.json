@@ -3,9 +3,6 @@
   "results": [
     {
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -142,6 +139,9 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/aa/03/95aa0342-9005-ee46-9324-ca0929b6e335/72e114d2-30bc-4ab5-82d8-c7fd83e5c6c9_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/fa/74/e8fa743b-4c94-d292-96fc-9ac9cb5a748d/469aa18d-bcce-4c2b-948f-72b60e2ec003_2.png/392x696bb.png",
@@ -161,30 +161,32 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/e0/69/2ae069d6-d523-eb5b-9cb6-b29b4c789796/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/e0/69/2ae069d6-d523-eb5b-9cb6-b29b4c789796/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/ligue-de-football-professionnel/id452991489?uo=4",
-      "price": 0,
       "artistId": 452991489,
+      "artistName": "Ligue de Football Professionnel",
       "genres": [
         "Sports"
       ],
+      "currentVersionReleaseDate": "2026-11-11T10:10:00Z",
+      "releaseNotes": "Correction de bugs et amélioration des performances",
       "trackId": 6451418074,
       "trackName": "Ligue 1+",
-      "primaryGenreName": "Sports",
-      "primaryGenreId": 6004,
-      "sellerName": "Ligue de Football Professionnel",
+      "releaseDate": "2025-07-24T07:00:00Z",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6004"
       ],
-      "minimumOsVersion": "15.0",
-      "releaseDate": "2025-07-24T07:00:00Z",
+      "primaryGenreName": "Sports",
+      "primaryGenreId": 6004,
+      "sellerName": "Ligue de Football Professionnel",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "Correction de bugs et amélioration des performances",
       "version": "12.1.1",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Ligue 1+ offre l’intégralité et l’exclusivité de la Ligue 1 McDonald’s. Suivez chaque journée 9 matchs en direct et en exclusivité. Ne manquez aucune des grandes affiches de la saison, avec les 10 plus belles rencontres, et aussi le Trophée des Champions, le multiplex de fin de saison et les Barrages !\n\nSuivez aussi tout le championnat de Ligue 3 Betclic avec chaque semaine, la top affiche le jeudi soir et le multiplex des 8 autres matchs le samedi à 14h45.",
-      "averageUserRatingForCurrentVersion": 4.70406,
+      "bundleId": "com.ligueunpass.app",
+      "averageUserRatingForCurrentVersion": 4.70263,
+      "averageUserRating": 4.70263,
       "sellerUrl": "https://plus.ligue1.com",
-      "averageUserRating": 4.70406,
       "trackCensoredName": "Ligue 1+",
       "languageCodesISO2A": [
         "EN"
@@ -192,13 +194,11 @@
       "fileSizeBytes": "117811200",
       "formattedPrice": "Gratuit",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 9468,
+      "userRatingCountForCurrentVersion": 9537,
       "trackViewUrl": "https://apps.apple.com/fr/app/ligue-1/id6451418074?uo=4",
       "trackContentRating": "4+",
-      "bundleId": "com.ligueunpass.app",
-      "currentVersionReleaseDate": "2026-11-11T10:10:00Z",
-      "artistName": "Ligue de Football Professionnel",
-      "userRatingCount": 9468,
+      "price": 0,
+      "userRatingCount": 9537,
       "country": "FRA"
     }
   ]

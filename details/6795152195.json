@@ -402,6 +402,9 @@
       "country": "DEU"
     },
     {
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/e9/87/b3e987df-9f13-5ecd-3565-78248dca9033/01-kanban.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/ef/5a/c2ef5a15-5f7f-0c5b-ece3-b55e4b54a9bf/02-siri.png/320x480bb.jpg",
@@ -422,11 +425,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/20/d9/a220d99c-5d48-2753-67c0-a77a28d91ccd/03-task-details.jpeg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/0c/6b/2d0c6b37-217b-97ee-a872-aa60c6dbd67f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/0c/6b/2d0c6b37-217b-97ee-a872-aa60c6dbd67f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/0c/6b/2d0c6b37-217b-97ee-a872-aa60c6dbd67f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/stephen-robles/id826544306?uo=4",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -563,13 +564,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/stephen-robles/id826544306?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/0c/6b/2d0c6b37-217b-97ee-a872-aa60c6dbd67f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/0c/6b/2d0c6b37-217b-97ee-a872-aa60c6dbd67f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
+      "bundleId": "fm.beard.KanDo",
       "averageUserRatingForCurrentVersion": 4.625,
-      "averageUserRating": 4.625,
       "sellerUrl": "https://kandotasks.app",
       "languageCodesISO2A": [
         "EN"
@@ -578,19 +578,13 @@
       "formattedPrice": "£2.99",
       "userRatingCountForCurrentVersion": 8,
       "trackContentRating": "4+",
-      "trackCensoredName": "Kan Do: Project Management",
-      "trackViewUrl": "https://apps.apple.com/gb/app/kan-do-project-management/id6795152195?uo=4",
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "Productivity"
-      ],
       "artistId": 826544306,
       "artistName": "Stephen Robles",
+      "price": 2.99,
+      "releaseDate": "2026-08-05T07:00:00Z",
       "trackId": 6795152195,
       "trackName": "Kan Do: Project Management",
-      "price": 2.99,
       "minimumOsVersion": "26.0",
-      "releaseNotes": "• Long subtasks wrap. A subtask too long for its row now runs onto as many as four lines instead of being cut off.\n• A wider task pane on the Mac. Drag the pane's left edge and it opens to as much as 60% of the window.\n• More room in notes. Paragraph Spacing now starts at 8 points, so paragraphs no longer run together. If you set the slider yourself, your setting stays.",
       "genreIds": [
         "6007"
       ],
@@ -599,12 +593,18 @@
       "sellerName": "Stephen Robles",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-25T16:42:46Z",
+      "releaseNotes": "• Long subtasks wrap. A subtask too long for its row now runs onto as many as four lines instead of being cut off.\n• A wider task pane on the Mac. Drag the pane's left edge and it opens to as much as 60% of the window.\n• More room in notes. Paragraph Spacing now starts at 8 points, so paragraphs no longer run together. If you set the slider yourself, your setting stays.",
       "version": "1.7.8",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Organize your work into Spaces and Projects, then move tasks across the columns you define. Every card shows what matters at a glance: a cover image, subtitle, tags, priority, and due date. Open any task and you get a full markdown notes editor with headings, lists, checkboxes, images, and file attachments.\n\nORGANIZE YOUR WAY\n\n• Kanban boards with drag-and-drop cards, columns, and dividers\n• A list view for every project, with drag to reorder\n• Spaces group your projects; tags cut across them\n• Smart lists for Inbox, Today, Upcoming, and Flagged\n• Archive completed work, or keep it crossed out on the board\n\nCAPTURE THE DETAILS\n\n• Rich notes on every task: headings, bold, lists, to-do checkboxes, quotes, and code\n• Attach images and files right in the note\n• Cover images, subtitles, priorities, flags, links, and due dates with reminders\n\nEVERYWHERE YOU WORK\n\n• Native on Mac, iPhone, iPad, and Apple Vision Pro\n• iCloud sync keeps every device up to date\n• Spotlight search and Shortcuts actions!\n• Multi-select to move, complete, or delete tasks in bulk\n• Light and Dark appearance, color themes, adjustable typography\n\nNo accounts. No subscriptions to manage your own tasks. Your data lives in your iCloud.",
-      "releaseDate": "2026-08-05T07:00:00Z",
-      "bundleId": "fm.beard.KanDo",
+      "averageUserRating": 4.625,
+      "trackCensoredName": "Kan Do: Project Management",
+      "trackViewUrl": "https://apps.apple.com/gb/app/kan-do-project-management/id6795152195?uo=4",
+      "contentAdvisoryRating": "4+",
+      "genres": [
+        "Productivity"
+      ],
       "userRatingCount": 8,
       "country": "GBR"
     },

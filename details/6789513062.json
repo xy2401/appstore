@@ -2,9 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%85%B4%E5%9D%A4-%E6%9D%A8/id6789373517?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/f2/37/def2373d-3a4d-3bb2-1dfa-b85bf52e0999/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/f2/37/def2373d-3a4d-3bb2-1dfa-b85bf52e0999/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/de/ca/55deca83-d133-88aa-9951-9e9aa9367f0b/IMG_3271.PNG/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/c5/54/cdc5541c-a890-82a9-a8b8-7354e3cd596f/IMG_3268.PNG/320x480bb.jpg",
@@ -19,6 +16,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/f2/37/def2373d-3a4d-3bb2-1dfa-b85bf52e0999/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%85%B4%E5%9D%A4-%E6%9D%A8/id6789373517?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/f2/37/def2373d-3a4d-3bb2-1dfa-b85bf52e0999/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/f2/37/def2373d-3a4d-3bb2-1dfa-b85bf52e0999/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -156,16 +156,19 @@
       ],
       "advisories": [],
       "kind": "software",
-      "averageUserRatingForCurrentVersion": 4.26772,
       "languageCodesISO2A": [
         "EN"
       ],
-      "averageUserRating": 4.26772,
+      "fileSizeBytes": "129488896",
+      "formattedPrice": "免费",
+      "userRatingCountForCurrentVersion": 126,
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.2619,
+      "releaseNotes": "优化推送机制",
       "trackCensoredName": "大蓝树",
       "trackViewUrl": "https://apps.apple.com/cn/app/%E5%A4%A7%E8%93%9D%E6%A0%91/id6789513062?uo=4",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 127,
-      "trackContentRating": "4+",
+      "averageUserRating": 4.2619,
       "artistId": 6789373517,
       "artistName": "兴坤 杨",
       "genres": [
@@ -173,28 +176,25 @@
         "教育"
       ],
       "price": 0,
-      "sellerName": "兴坤 杨",
+      "bundleId": "com.dalan.tree",
+      "releaseDate": "2026-07-16T07:00:00Z",
       "trackId": 6789513062,
       "trackName": "大蓝树",
-      "releaseDate": "2026-07-16T07:00:00Z",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
       "minimumOsVersion": "16.4",
       "genreIds": [
         "6005",
         "6017"
       ],
-      "currentVersionReleaseDate": "2026-11-04T00:55:03Z",
-      "releaseNotes": "优化推送机制",
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
+      "sellerName": "兴坤 杨",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "1.3.3",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "大蓝树 - 分享经验与干货的知识社区",
-      "fileSizeBytes": "129488896",
-      "bundleId": "com.dalan.tree",
-      "formattedPrice": "免费",
-      "userRatingCount": 127,
+      "currentVersionReleaseDate": "2026-11-04T00:55:03Z",
+      "userRatingCount": 126,
       "country": "CHN"
     }
   ]

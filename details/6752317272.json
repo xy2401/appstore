@@ -2,13 +2,8 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/cn/developer/zhangsan-software-co-ltd-enshi-prefecture-hubei-province/id1838713545?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/83/c7/2283c7b8-631d-d4b1-15f2-e006e36b5776/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/83/c7/2283c7b8-631d-d4b1-15f2-e006e36b5776/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -143,8 +138,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/75/66/a0756656-5ec6-340c-1459-134946a6d8f2/01-_U9996_U9875-_U7535_U6c60_U5065_U5eb7.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/3d/33/d33d33f5-5fd5-054b-5c59-3f657de706bf/03-_U914d_U7f6e_U67e5_U8be2.png/320x480bb.jpg",
@@ -160,35 +157,33 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/8d/73/2b8d73fc-9b0e-dac0-4b9c-19273c69da58/04-_U5145_U7535_U529f_U7387.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/83/c7/2283c7b8-631d-d4b1-15f2-e006e36b5776/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/83/c7/2283c7b8-631d-d4b1-15f2-e006e36b5776/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "averageUserRating": 4.71619,
-      "trackCensoredName": "系统电池分析-手机配置查询·电池健康分析",
-      "trackViewUrl": "https://apps.apple.com/cn/app/%E7%B3%BB%E7%BB%9F%E7%94%B5%E6%B1%A0%E5%88%86%E6%9E%90-%E6%89%8B%E6%9C%BA%E9%85%8D%E7%BD%AE%E6%9F%A5%E8%AF%A2-%E7%94%B5%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%88%86%E6%9E%90/id6752317272?uo=4",
-      "contentAdvisoryRating": "4+",
-      "currentVersionReleaseDate": "2026-11-26T16:54:29Z",
-      "genres": [
-        "工具",
-        "生活"
-      ],
-      "bundleId": "com.zhang333.dd",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/83/c7/2283c7b8-631d-d4b1-15f2-e006e36b5776/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/zhangsan-software-co-ltd-enshi-prefecture-hubei-province/id1838713545?uo=4",
       "releaseDate": "2025-09-18T07:00:00Z",
-      "trackId": 6752317272,
-      "trackName": "系统电池分析-手机配置查询·电池健康分析",
+      "artistId": 1838713545,
+      "artistName": "Zhangsan Software Co., Ltd., Enshi Prefecture, Hubei Province",
+      "price": 0,
+      "minimumOsVersion": "16.1",
+      "releaseNotes": "更新\n• 电池查询新增批量导入功能。\n• 充电功率检测支持暂停和继续。\n\n修复\n• 批量导入时，部分失败的文件会自动重试一次。\n\n优化\n• 聆听报告按日期和设备筛选更方便。\n• 更新电池、续航和验机报告的分享图片。",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-26T16:54:29Z",
       "genreIds": [
         "6002",
         "6012"
       ],
-      "minimumOsVersion": "16.1",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "sellerName": "Zhangsan Software Co., Ltd., Enshi Prefecture, Hubei Province",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "trackName": "系统电池分析-手机配置查询·电池健康分析",
+      "trackId": 6752317272,
       "version": "2.6.1",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "系统电池分析是一款专业的 iOS 系统管理工具，集成了电池状态监测、手机配置查询、设备性能检测、续航深度分析、充电功率检测、应用卡顿排查等多功能于一体，全面守护设备电池与系统状态。\n\n电池健康：实时监测电池容量、循环次数、温度等核心指标，自动生成周报、月报，让电池状态清晰可见。\n配置查询：精准查询手机配置记录，并基于大数据提供更多维度系统分析。\n性能分析：智能解析应用卡顿数据，精准定位性能隐患，帮助提升设备运行流畅度。\n趋势追踪：留存历史检测数据，直观呈现变化曲线，持续掌握电池健康走势。\n续航分析：多维度拆解续航表现，深入分析耗电细节；支持手表专属续航数据分析，适配更多使用场景。\n电池溯源：智能判断电池原装或更换来源，帮助了解设备电池真实情况。\n充电功率：实时校准充电功率，自动生成可视化数据图表，充电速度一目了然。",
-      "averageUserRatingForCurrentVersion": 4.71619,
-      "sellerUrl": "http://zhangthree.cn",
+      "averageUserRatingForCurrentVersion": 4.71617,
+      "averageUserRating": 4.71617,
+      "trackCensoredName": "系统电池分析-手机配置查询·电池健康分析",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -199,13 +194,18 @@
       ],
       "fileSizeBytes": "234250240",
       "formattedPrice": "免费",
-      "userRatingCountForCurrentVersion": 17589,
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 17669,
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E7%B3%BB%E7%BB%9F%E7%94%B5%E6%B1%A0%E5%88%86%E6%9E%90-%E6%89%8B%E6%9C%BA%E9%85%8D%E7%BD%AE%E6%9F%A5%E8%AF%A2-%E7%94%B5%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%88%86%E6%9E%90/id6752317272?uo=4",
       "trackContentRating": "4+",
-      "releaseNotes": "更新\n• 电池查询新增批量导入功能。\n• 充电功率检测支持暂停和继续。\n\n修复\n• 批量导入时，部分失败的文件会自动重试一次。\n\n优化\n• 聆听报告按日期和设备筛选更方便。\n• 更新电池、续航和验机报告的分享图片。",
-      "artistId": 1838713545,
-      "artistName": "Zhangsan Software Co., Ltd., Enshi Prefecture, Hubei Province",
-      "price": 0,
-      "userRatingCount": 17589,
+      "sellerUrl": "http://zhangthree.cn",
+      "genres": [
+        "工具",
+        "生活"
+      ],
+      "sellerName": "Zhangsan Software Co., Ltd., Enshi Prefecture, Hubei Province",
+      "bundleId": "com.zhang333.dd",
+      "userRatingCount": 17669,
       "country": "CHN"
     }
   ]
