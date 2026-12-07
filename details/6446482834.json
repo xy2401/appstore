@@ -187,10 +187,8 @@
       "userRatingCount": 4509
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -326,8 +324,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/cn/developer/%E4%B8%8A%E6%B5%B7%E7%A8%80%E5%AE%87%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1682884211?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/0e/9c/0d0e9c27-bac3-50d7-69bf-586c8c4e4757/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/0e/9c/0d0e9c27-bac3-50d7-69bf-586c8c4e4757/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/58/e8/3958e8f1-584a-64d3-382f-cac8a542233e/00.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/13/85/4f138561-c1a2-430c-7018-7444f9953208/01.png/320x480bb.jpg",
@@ -335,6 +335,9 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/6a/0c/7f6a0c33-ede0-12a1-8a06-431b6a01fe54/03.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/ce/b9/32ceb999-2dea-c76c-5748-e600ece9213c/04.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/49/60/cb496074-4b07-ada7-b744-b05d435cd96e/05.png/320x480bb.jpg"
+      ],
+      "features": [
+        "iosUniversal"
       ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/9b/66/2d9b66d5-1caa-afb7-b211-41d745200632/00.png/360x480bb.jpg",
@@ -345,32 +348,35 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/dc/bb/27dcbbfd-8c1b-cf98-c6cd-a00b09eb408c/05.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/5d/fd/c85dfd86-9df8-2bf2-4bf6-eab3ebf24f1f/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/cn/developer/%E4%B8%8A%E6%B5%B7%E7%A8%80%E5%AE%87%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/id1682884211?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/5d/fd/c85dfd86-9df8-2bf2-4bf6-eab3ebf24f1f/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/5d/fd/c85dfd86-9df8-2bf2-4bf6-eab3ebf24f1f/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/100x100bb.jpg",
-      "bundleId": "com.ai.wanjuan",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/0e/9c/0d0e9c27-bac3-50d7-69bf-586c8c4e4757/AppIcon-0-0-1x_U007epad-0-1-0-P3-85-220.png/512x512bb.jpg",
+      "genres": [
+        "效率",
+        "工具"
+      ],
       "price": 0,
-      "artistId": 1682884211,
-      "artistName": "上海稀宇科技有限公司",
-      "minimumOsVersion": "16.0",
       "trackId": 6446482834,
       "trackName": "MiniMax Code - 通用AI Agent",
+      "sellerName": "Shanghai Xiyu Technology Co., LTD",
       "genreIds": [
         "6007",
         "6002"
       ],
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
-      "releaseDate": "2023-03-23T07:00:00Z",
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Shanghai Xiyu Technology Co., LTD",
-      "currentVersionReleaseDate": "2026-12-01T07:22:19Z",
+      "currentVersionReleaseDate": "2026-12-02T06:18:10Z",
+      "minimumOsVersion": "16.0",
       "releaseNotes": "品牌视觉焕新，并推出全新订阅 M Plan。",
-      "version": "4.25.0",
+      "version": "4.25.1",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "MiniMax Code 是一个能完成长程复杂任务的通用智能体，能多步规划出专家级解决方案，灵活拆解任务需求，并持续推进直至交付最终结果。并且支持远程控制，无论你是否在电脑前，都能随时掌控任务进度。\nMiniMax Code的能力包括：\n- 高效模式：全面提升聊天场景体验，更高效地处理问答、文档总结和创意写作等日常任务。\n- 深度研究与分析：整合全网信息，生成深度研究报告。\n- 多模态内容生成：轻松创作视频、音频和图片，丰富您的内容呈现。\n- 专业演示文稿制作：一键生成内容精美、视觉丰富的专业演示文稿。\n- 全栈应用构建：创建稳定且视觉效果出众的全栈应用程序，覆盖从前端到后端。\n- 代码编写与调试：您的智能编程伙伴，助您高效完成代码编写与测试。\n- 远程控制：任务在电脑端持续运行，您可以通过手机随时查看进度、补充指令或调整方向，离开工位也不中断工作。\n\n隐私政策: https://chat.minimaxi.com/doc/privacy-policy.html\n用户协议: https://chat.minimaxi.com/doc/terms-of-service.html\n服务协议: https://agent.minimax.io/doc/zh/payment-policy.html\n使用条款（Apple 标准 EULA）：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "averageUserRating": 4.56654,
+      "trackCensoredName": "MiniMax Code - 通用AI Agent",
+      "trackViewUrl": "https://apps.apple.com/cn/app/minimax-code-%E9%80%9A%E7%94%A8ai-agent/id6446482834?uo=4",
+      "contentAdvisoryRating": "17+",
+      "bundleId": "com.ai.wanjuan",
+      "averageUserRatingForCurrentVersion": 4.56654,
       "languageCodesISO2A": [
         "EN",
         "ID",
@@ -379,18 +385,12 @@
       ],
       "fileSizeBytes": "138918912",
       "formattedPrice": "免费",
-      "userRatingCountForCurrentVersion": 4640,
+      "userRatingCountForCurrentVersion": 4644,
       "trackContentRating": "17+",
-      "averageUserRatingForCurrentVersion": 4.56703,
-      "contentAdvisoryRating": "17+",
-      "averageUserRating": 4.56703,
-      "trackCensoredName": "MiniMax Code - 通用AI Agent",
-      "trackViewUrl": "https://apps.apple.com/cn/app/minimax-code-%E9%80%9A%E7%94%A8ai-agent/id6446482834?uo=4",
-      "genres": [
-        "效率",
-        "工具"
-      ],
-      "userRatingCount": 4640,
+      "releaseDate": "2023-03-23T07:00:00Z",
+      "artistId": 1682884211,
+      "artistName": "上海稀宇科技有限公司",
+      "userRatingCount": 4644,
       "country": "CHN"
     }
   ]

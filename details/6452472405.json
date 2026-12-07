@@ -2,11 +2,7 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [
-        "iosUniversal"
-      ],
       "isGameCenterEnabled": false,
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -141,7 +137,20 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [
+        "無制限のWebアクセス"
+      ],
       "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/94/07/6c9407d0-1b64-a1be-025a-ce5d1c6d8447/f56eb897-8ddb-4855-97f5-3c897d9b4f69_5.5__U00281242_x_2208_U0029_screenshot01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/72/28/08722833-6cb0-f66e-3bb7-c90a01137dfb/704562e1-8b69-482c-9702-8c313561c963_5.5__U00281242_x_2208_U0029_screenshot02.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/bb/49/d6bb499b-681c-368c-d85a-dfbde7d0e6a0/b72274cd-81bb-4f5d-a373-0fef6ae624c5_5.5__U00281242_x_2208_U0029_screenshot03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/e5/bf/8fe5bf0d-3f9a-1cfc-b6f4-c6280e846e84/9fd766bf-571a-4ba9-8fed-cf63086a5599_5.5__U00281242_x_2208_U0029_screenshot04.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/cf/a9/38cfa987-3b3a-a588-d02f-18e3a705b834/2777682e-0487-45a3-a04b-c864535b69b2_5.5__U00281242_x_2208_U0029_screenshot05.png/392x696bb.png"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/70/2c/18702cb5-dcaf-04f6-a480-a19954c4081e/f6e1563e-cd18-4448-8b49-a4f9b6eece2f_12.9-2__U00282048_x_2732_U0029_screenshot01.png/576x768bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/6c/0d/4f6c0d64-25b5-5443-3feb-bcf94fb8beb4/e9444cfa-9231-45fd-af95-10639829dfc9_12.9-2__U00282048_x_2732_U0029_screenshot02.png/576x768bb.png",
@@ -150,56 +159,49 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/6e/23/d46e2322-8344-9861-df84-646bc9e02df7/e09dfe7d-e6e0-496f-8f7f-bead5408eb09_12.9-2__U00282048_x_2732_U0029_screenshot05.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/85/eb/be85eb11-68d6-cbdd-f10b-44d61d6ad681/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/94/07/6c9407d0-1b64-a1be-025a-ce5d1c6d8447/f56eb897-8ddb-4855-97f5-3c897d9b4f69_5.5__U00281242_x_2208_U0029_screenshot01.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/72/28/08722833-6cb0-f66e-3bb7-c90a01137dfb/704562e1-8b69-482c-9702-8c313561c963_5.5__U00281242_x_2208_U0029_screenshot02.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/bb/49/d6bb499b-681c-368c-d85a-dfbde7d0e6a0/b72274cd-81bb-4f5d-a373-0fef6ae624c5_5.5__U00281242_x_2208_U0029_screenshot03.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/e5/bf/8fe5bf0d-3f9a-1cfc-b6f4-c6280e846e84/9fd766bf-571a-4ba9-8fed-cf63086a5599_5.5__U00281242_x_2208_U0029_screenshot04.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/cf/a9/38cfa987-3b3a-a588-d02f-18e3a705b834/2777682e-0487-45a3-a04b-c864535b69b2_5.5__U00281242_x_2208_U0029_screenshot05.png/392x696bb.png"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/2e/72/c82e72bd-c846-9240-cb3c-81a6b33cd80c/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEntt%E3%83%89%E3%82%B3%E3%83%A2/id396813773?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/85/eb/be85eb11-68d6-cbdd-f10b-44d61d6ad681/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/be/85/eb/be85eb11-68d6-cbdd-f10b-44d61d6ad681/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
-      "bundleId": "com.nttdocomo.ios.aftertool",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/2e/72/c82e72bd-c846-9240-cb3c-81a6b33cd80c/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/2e/72/c82e72bd-c846-9240-cb3c-81a6b33cd80c/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "price": 0,
-      "artistId": 396813773,
-      "artistName": "株式会社NTTドコモ",
       "genres": [
         "ユーティリティ"
       ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
+      "artistId": 396813773,
+      "artistName": "株式会社NTTドコモ",
+      "currentVersionReleaseDate": "2026-12-03T00:34:39Z",
+      "trackId": 6452472405,
+      "trackName": "【新】スマホ故障診断",
+      "releaseDate": "2024-03-17T07:00:00Z",
       "genreIds": [
         "6002"
       ],
-      "releaseDate": "2024-03-17T07:00:00Z",
-      "currentVersionReleaseDate": "2026-07-13T00:40:57Z",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "sellerName": "NTT DOCOMO, INC.",
+      "isVppDeviceBasedLicensingEnabled": true,
       "minimumOsVersion": "15.0",
-      "trackId": 6452472405,
-      "trackName": "【新】スマホ故障診断",
-      "releaseNotes": "・一部UIデザインの変更を行いました。\n・その他微修正をしました。",
-      "version": "16.0.0",
+      "releaseNotes": "・一部UIデザインの変更を行いました。\n・診断機能の追加を行いました。\n・その他微修正をしました。",
+      "version": "18.0.0",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "■主な特徴\n・「スマホの調子が悪い」と思われる症状があるときは、症状を選択して故障の有無を診断できます。\n選択せずとも、通信状態/ソフトウェアバージョン/ストレージ/センサー等について、故障の有無を自動で診断します。\n・診断した結果に基づき、改善方法、修理/交換/機種変更等の各種お手続きを案内します。\n\n■診断項目\n・各種センサー(照度、ジャイロスコープ、加速度、磁気、気圧、気温、湿度、近接、指紋)\n・電池、充電\n・モバイルネットワーク接続\n・Wi-Fi、Bluetoothチップセット\n・位置情報サービス\n・内部ストレージの読み書き\n・画面関連(タッチスクリーン、ディスプレイ）\n・通話関連(発着信、スピーカー、受話口）\n・イヤホンジャック、イヤホン、マイク\n・バイブレーター\n・各種ボタン(電源、音量、ホーム、サイレントスイッチ)\n・アウトカメラ(写真、動画)、インカメラ（写真、動画)\n・フラッシュ\n・ソフトウェアバージョン\n\n■注意事項\n・対応OSはiOS15.0以上です。\n・本ソフトウェアのダウンロード及びアップデートにはパケット通信料がかかります。\n・操作手順の確認、アプリの更新確認および更新実施、通信を伴う診断の実施、\n　もしくは本アプリのバージョンチェック等を伴うご利用時はパケット通信料がかかります。\n・dアカウントにログインすることで、「ケータイ補償サービス」と「smartあんしん補償」の\n　加入状況に応じた修理や交換のご提案が可能です。　\n・アプリを利用するスマホやタブレットのソフトウェアバージョンを最新にすることをおすすめします。",
+      "bundleId": "com.nttdocomo.ios.aftertool",
       "sellerUrl": "https://www.docomo.ne.jp/service/diagnosis/",
       "languageCodesISO2A": [
         "EN",
         "JA"
       ],
-      "fileSizeBytes": "122819584",
+      "fileSizeBytes": "123251712",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 4208,
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.14187,
-      "averageUserRating": 4.14187,
+      "userRatingCountForCurrentVersion": 4248,
+      "trackContentRating": "17+",
+      "averageUserRatingForCurrentVersion": 4.14259,
+      "contentAdvisoryRating": "17+",
       "trackCensoredName": "【新】スマホ故障診断",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E6%96%B0-%E3%82%B9%E3%83%9E%E3%83%9B%E6%95%85%E9%9A%9C%E8%A8%BA%E6%96%AD/id6452472405?uo=4",
-      "contentAdvisoryRating": "4+",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "NTT DOCOMO, INC.",
-      "userRatingCount": 4208,
+      "averageUserRating": 4.14218,
+      "userRatingCount": 4250,
       "country": "JPN"
     }
   ]

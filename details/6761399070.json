@@ -184,6 +184,15 @@
       "userRatingCount": 4
     },
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/wonderfy-inc/id1065477424?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/cb/09/1dcb091b-a75c-7e66-460b-b276614e511c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/cb/09/1dcb091b-a75c-7e66-460b-b276614e511c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/84/3d/e5843d05-5116-ee61-f2be-3c9d4479188c/kakudo_store_screenshot_iPhone_2796x1290_02.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/0f/c3/df0fc3af-4fe7-5a7e-55ef-ab4797840fb6/kakudo_store_screenshot_iPhone_2796x1290_03.png/320x480bb.jpg",
@@ -202,8 +211,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/cb/09/1dcb091b-a75c-7e66-460b-b276614e511c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -338,41 +345,21 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/jp/developer/wonderfy-inc/id1065477424?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/cb/09/1dcb091b-a75c-7e66-460b-b276614e511c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/cb/09/1dcb091b-a75c-7e66-460b-b276614e511c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.71831,
-      "sellerUrl": "https://angle.ultimate-math.com",
-      "languageCodesISO2A": [
-        "JA"
-      ],
-      "fileSizeBytes": "185814016",
-      "formattedPrice": "¥5,000",
-      "userRatingCountForCurrentVersion": 71,
-      "trackContentRating": "4+",
       "releaseNotes": "いつもご利用いただきありがとうございます！\n\n今回のアップデートはトップ画面です！\n他の究極シリーズにアクセスしやすくなりました。\nぜひチェックしてくださいね！\n\nそれではみなさま、猛暑続きの毎日ですが、\n体調には気をつけて、頑張っていきましょう！",
-      "artistId": 1065477424,
-      "artistName": "Wonderfy Inc.",
-      "genres": [
-        "教育"
-      ],
-      "bundleId": "com.ultimate-math.angle",
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6017"
-      ],
-      "sellerName": "Wonderfy Inc.",
+      "price": 5000,
       "minimumOsVersion": "15.0",
       "trackId": 6761399070,
       "trackName": "中学受験算数 究極の平面図形＜角度＞",
-      "currentVersionReleaseDate": "2026-08-12T03:07:02Z",
+      "artistId": 1065477424,
+      "artistName": "Wonderfy Inc.",
+      "genreIds": [
+        "6017"
+      ],
       "releaseDate": "2026-05-18T07:00:00Z",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-08-12T03:07:02Z",
       "version": "1.0.4",
       "wrapperType": "software",
       "currency": "JPY",
@@ -381,7 +368,20 @@
       "trackViewUrl": "https://apps.apple.com/jp/app/%E4%B8%AD%E5%AD%A6%E5%8F%97%E9%A8%93%E7%AE%97%E6%95%B0-%E7%A9%B6%E6%A5%B5%E3%81%AE%E5%B9%B3%E9%9D%A2%E5%9B%B3%E5%BD%A2-%E8%A7%92%E5%BA%A6/id6761399070?uo=4",
       "contentAdvisoryRating": "4+",
       "averageUserRating": 4.71831,
-      "price": 5000,
+      "languageCodesISO2A": [
+        "JA"
+      ],
+      "fileSizeBytes": "185814016",
+      "formattedPrice": "¥5,000",
+      "trackContentRating": "4+",
+      "sellerUrl": "https://angle.ultimate-math.com",
+      "userRatingCountForCurrentVersion": 71,
+      "averageUserRatingForCurrentVersion": 4.71831,
+      "sellerName": "Wonderfy Inc.",
+      "bundleId": "com.ultimate-math.angle",
+      "genres": [
+        "教育"
+      ],
       "userRatingCount": 71,
       "country": "JPN"
     }

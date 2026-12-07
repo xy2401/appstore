@@ -2,15 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "artistViewUrl": "https://apps.apple.com/us/developer/chengdu-yisitai-technology-co-ltd/id6788989730?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/47/dd/3047ddfc-8d29-13c1-fbc1-f547d103ed14/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/47/dd/3047ddfc-8d29-13c1-fbc1-f547d103ed14/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/71/62/76716295-09be-8d00-1149-c969820c9b33/0x0ss.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/4e/30/0d4e30aa-68c2-93a4-fe21-46801b82fdf1/0x0ss-2.png/320x480bb.jpg",
@@ -22,7 +13,15 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/1b/23/ba1b239a-81b4-46e4-a668-8c034a59b809/0x0ss-4.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/47/dd/3047ddfc-8d29-13c1-fbc1-f547d103ed14/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/03/b7/b303b785-db3f-b67e-b4a1-1e714148c820/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/03/b7/b303b785-db3f-b67e-b4a1-1e714148c820/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/03/b7/b303b785-db3f-b67e-b4a1-1e714148c820/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/us/developer/chengdu-yisitai-technology-co-ltd/id6788989730?uo=4",
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -154,47 +153,50 @@
         "iPadAir13M4Cellular-iPadAir13M4Cellular",
         "iPhone18Pro-iPhone18Pro",
         "iPhone18ProMax-iPhone18ProMax",
-        "iPhoneDuo-iPhoneDuo"
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "contentAdvisoryRating": "4+",
+      "kind": "software",
+      "sellerUrl": "https://easytier.cn/en/",
       "averageUserRating": 5,
       "trackCensoredName": "EasyTier",
+      "languageCodesISO2A": [
+        "EN",
+        "ZH"
+      ],
+      "fileSizeBytes": "42356736",
+      "formattedPrice": "$0.99",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 5,
       "trackViewUrl": "https://apps.apple.com/us/app/easytier/id6788989728?uo=4",
-      "minimumOsVersion": "16.0",
+      "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 5,
+      "releaseNotes": "- Add support for setting a maximum log size\n- Fix several UI and configuration bugs",
+      "artistId": 6788989730,
+      "artistName": "Chengdu Yisitai Technology Co., Ltd.",
       "genres": [
         "Utilities"
       ],
       "price": 0.99,
       "bundleId": "cn.easytier",
-      "releaseNotes": "- Fix multiple issue\n- Support secure mode in web panel mode",
       "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Chengdu Yisitai Technology Co., Ltd",
       "releaseDate": "2026-08-18T07:00:00Z",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
+      "currentVersionReleaseDate": "2026-12-05T07:26:03Z",
+      "trackId": 6788989728,
+      "trackName": "EasyTier",
+      "minimumOsVersion": "16.0",
       "genreIds": [
         "6002"
       ],
-      "currentVersionReleaseDate": "2026-09-21T01:46:33Z",
-      "version": "1.2.2",
+      "version": "1.2.4",
       "wrapperType": "software",
       "currency": "USD",
       "description": "A native iOS client for EasyTier VPN, providing a user-friendly interface to connect to EasyTier networks on your devices, with support for Network Extension for system-level VPN integration.",
-      "languageCodesISO2A": [
-        "EN",
-        "ZH"
-      ],
-      "fileSizeBytes": "42340352",
-      "formattedPrice": "$0.99",
-      "userRatingCountForCurrentVersion": 3,
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 5,
-      "sellerUrl": "https://easytier.cn/en/",
-      "trackName": "EasyTier",
-      "trackId": 6788989728,
-      "artistId": 6788989730,
-      "artistName": "Chengdu Yisitai Technology Co., Ltd.",
-      "userRatingCount": 3,
+      "sellerName": "Chengdu Yisitai Technology Co., Ltd",
+      "userRatingCount": 5,
       "country": "USA"
     }
   ]

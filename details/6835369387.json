@@ -2,9 +2,7 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [],
       "isGameCenterEnabled": false,
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -139,10 +137,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "features": [],
+      "advisories": [],
       "kind": "software",
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/29/83/ee298390-f8e8-46a0-deeb-25af76bffb86/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/63/17/27631755-4c4a-576b-cb3a-efb232f0cb6f/01_menu.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/0f/da/b20fdabd-6917-45a2-22af-eec6ed67dea3/02_mmm.png/320x480bb.jpg",
@@ -154,46 +151,49 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/21/65/8f216540-8104-b4e1-1b8a-f86e7c059698/08_jinjyacho.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/f2/d5/d6f2d56f-5807-13dc-0098-ac00e8e10246/09_notifications.png/320x480bb.jpg"
       ],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/73/53/f373532a-f2ac-951d-9cbd-da8f7b7264bb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/%E3%83%95%E3%82%A1%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%83%AA%E3%83%B3%E3%82%AF%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/id6831527296?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/29/83/ee298390-f8e8-46a0-deeb-25af76bffb86/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ee/29/83/ee298390-f8e8-46a0-deeb-25af76bffb86/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "bundleId": "com.famunitylink.onesea",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/73/53/f373532a-f2ac-951d-9cbd-da8f7b7264bb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/73/53/f373532a-f2ac-951d-9cbd-da8f7b7264bb/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "price": 0,
-      "artistId": 6831527296,
-      "artistName": "ファミュニティリンク株式会社",
       "genres": [
         "ソーシャルネットワーキング"
       ],
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
+      "artistId": 6831527296,
+      "artistName": "ファミュニティリンク株式会社",
+      "currentVersionReleaseDate": "2026-12-04T00:23:14Z",
+      "trackId": 6835369387,
+      "trackName": "One Sea（ワンシー）",
+      "releaseDate": "2026-11-25T08:00:00Z",
       "genreIds": [
         "6005"
       ],
-      "releaseDate": "2026-11-25T08:00:00Z",
-      "currentVersionReleaseDate": "2026-12-01T03:06:10Z",
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
+      "sellerName": "Famunity Link inc.",
+      "isVppDeviceBasedLicensingEnabled": true,
       "minimumOsVersion": "16.4",
-      "trackId": 6835369387,
-      "trackName": "One Sea（ワンシー）",
-      "releaseNotes": "・一部の端末で、ログイン時の「私はロボットではありません」にチェックが入らない点を直しました\n・下のメニューの表示を改善しました\n・シューマン音®が画面を移っても続けて再生されるようにしました\n・動作を軽くしました",
-      "version": "1.0.4",
+      "releaseNotes": "会員限定の動画と地図が表示されないことがある問題を修正しました。",
+      "version": "1.0.6",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "海はまだ、7つに分かれていない。\n\nOne Sea は、One Sea のわらわ〜会員のためのアプリです。\nMMM、セカイムラ、TalK、手帳など、One Sea のサービスをひとつのアプリから使えます。\n画面の下の「One sea」ボタンを押すと、各サービスのメニューが開きます。\n\n【One Sea のサービス】\n・MMM（MasterMindMembers）：世界中のメンバーとつながる、マスターマインド（集合知）の場\n・セカイムラ：お米や野菜を育て、仲間と助け合いながら、これからの暮らしを一緒につくる村\n・TalK：会員同士の個別トーク・グループトーク、音声通話・ビデオ通話\n・手帳：毎日の予定と記録\n・NATURA：自然派のお店を紹介し合う地図\n・神社町：参拝した神社の御朱印カードが集まる神社図鑑\n・コトヅテ、部活動MoAI、わらわ〜商店街\n\n【アプリならでは】\n・TalK の新しいメッセージや、お知らせをプッシュ通知でお届けします\n・アプリを開くと、MMM からすぐに始められます\n\n【ご利用について】\nこのアプリは、One Sea のわらわ〜会員の方専用です。\nアプリ内で会員登録やお支払いはできません。\n登録済みのメールアドレス、Google または Apple でログインしてご利用ください。",
+      "bundleId": "com.famunitylink.onesea",
       "languageCodesISO2A": [
         "EN"
       ],
-      "fileSizeBytes": "68460544",
+      "fileSizeBytes": "68472832",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 1,
+      "userRatingCountForCurrentVersion": 34,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 5,
-      "averageUserRating": 5,
+      "averageUserRatingForCurrentVersion": 4.5,
+      "contentAdvisoryRating": "4+",
       "trackCensoredName": "One Sea（ワンシー）",
       "trackViewUrl": "https://apps.apple.com/jp/app/one-sea-%E3%83%AF%E3%83%B3%E3%82%B7%E3%83%BC/id6835369387?uo=4",
-      "contentAdvisoryRating": "4+",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Famunity Link inc.",
-      "userRatingCount": 1,
+      "averageUserRating": 4.5,
+      "userRatingCount": 34,
       "country": "JPN"
     }
   ]

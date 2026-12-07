@@ -192,6 +192,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -329,9 +332,6 @@
       ],
       "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/da/2a/afda2aa0-6d4d-f640-7bb4-36244a5045fd/01_Exact_marks.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/cc/d6/c0ccd6bc-2036-e650-6bcf-7e5cae39c54c/02_Line_up_your_bender.png/320x480bb.jpg",
@@ -361,46 +361,46 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/4f/4d/374f4de2-ffe1-12a8-b95a-19205c24fba3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/4f/4d/374f4de2-ffe1-12a8-b95a-19205c24fba3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/francisco-alcala/id339407925?uo=4",
+      "artistId": 339407925,
+      "artistName": "Francisco Alcala",
       "genres": [
         "Productivity",
         "Utilities"
       ],
-      "artistId": 339407925,
-      "artistName": "Francisco Alcala",
-      "trackId": 339407922,
-      "trackName": "iBend Pipe",
-      "minimumOsVersion": "18.0",
+      "price": 5.99,
+      "bundleId": "com.yourcompany.iBend-Pipe",
+      "releaseNotes": "NEW PIPE SIZES REFERENCE\n• Find it in Practical Tips: pick a material and trade size to see the pipe's outside diameter and its center (half the OD), in fractions or metric\n\nNEW BENDERS\n• Current Tools 753 mechanical bender: 1/2\" to 1-1/4\" EMT and 1/2\" to 1\" IMC and rigid (10 benders), listed under the Mechanical type filter\n\nBENDER EDITING\n• Short-radius benders can now be saved. CL radius must be over 2\" and 90° deduct over 3\" (was 3\" and 4\")\n• The bender editor shows the NEC minimum bending radius for the selected pipe size, and warns you when the bender's radius is below it\n• Adding a new bender now starts with the correct gain for its radius and pipe size\n\nBENDER LIST\n• Newly added factory benders now appear next to others of the same pipe size instead of at the bottom of the list\n• New benders show a \"NEW\" tag for 30 days, and a banner with a Show button takes you to them\n• Fixed the Size filter showing the same size twice for users who came from the old app in metric\n\nFIXES\n• Four Bend (Bend Multiplier) now shows \"Invalid Bend\" when the first or last bend would run off the end of a 120\" stick, or when the two bends of either offset would be too close together, checked at a typical 4\" bender radius. Results are still shown\n• Concentric 90: the keypad now closes when you open a pipe instead of staying on top of the next screen\n\nCOMPATIBILITY\n• iBend Pipe now runs on iOS 18 and later, and the Apple Watch app on watchOS 11 and later",
       "genreIds": [
         "6007",
         "6002"
       ],
+      "currentVersionReleaseDate": "2026-11-26T21:56:39Z",
+      "minimumOsVersion": "18.0",
+      "trackId": 339407922,
+      "trackName": "iBend Pipe",
+      "releaseDate": "2009-11-16T22:52:49Z",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
       "sellerName": "Francisco Alcala",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-26T21:56:39Z",
-      "releaseNotes": "NEW PIPE SIZES REFERENCE\n• Find it in Practical Tips: pick a material and trade size to see the pipe's outside diameter and its center (half the OD), in fractions or metric\n\nNEW BENDERS\n• Current Tools 753 mechanical bender: 1/2\" to 1-1/4\" EMT and 1/2\" to 1\" IMC and rigid (10 benders), listed under the Mechanical type filter\n\nBENDER EDITING\n• Short-radius benders can now be saved. CL radius must be over 2\" and 90° deduct over 3\" (was 3\" and 4\")\n• The bender editor shows the NEC minimum bending radius for the selected pipe size, and warns you when the bender's radius is below it\n• Adding a new bender now starts with the correct gain for its radius and pipe size\n\nBENDER LIST\n• Newly added factory benders now appear next to others of the same pipe size instead of at the bottom of the list\n• New benders show a \"NEW\" tag for 30 days, and a banner with a Show button takes you to them\n• Fixed the Size filter showing the same size twice for users who came from the old app in metric\n\nFIXES\n• Four Bend (Bend Multiplier) now shows \"Invalid Bend\" when the first or last bend would run off the end of a 120\" stick, or when the two bends of either offset would be too close together, checked at a typical 4\" bender radius. Results are still shown\n• Concentric 90: the keypad now closes when you open a pipe instead of staying on top of the next screen\n\nCOMPATIBILITY\n• iBend Pipe now runs on iOS 18 and later, and the Apple Watch app on watchOS 11 and later",
       "version": "6.9",
       "wrapperType": "software",
       "currency": "USD",
       "description": "iBend Pipe — Bend It Right the 1st Time\n\niBend Pipe is a professional conduit bending calculator designed to help electricians make accurate bends faster and reduce wasted material. Whether you're bending a simple offset or laying out a complex compound bend around an obstruction, iBend Pipe gives you the information you need to bend it right—the first time.\n\n\n\nCONDUIT BENDING CALCULATORS\n\nCalculate the following bends using English or Metric measurements:\n\n• Offsets — bend toward or away from an obstruction\n• Rolling Offsets — bend toward or away from an obstruction\n• Parallel Offset Adjustments\n• 3-Bend Saddles\n• 4-Bend Saddles\n• Segmented Bends\n• Concentric 90° Bends\n• 90° Bends\n• Back-to-Back 90° Bends\n• Kicked 90° Bends\n• Compound 90° Bends around round obstructions\n• Compound 90° Bends around square obstructions\n• Compound 90° Bends around rectangular obstructions\n\n\n\nFAST, ONE-SCREEN CALCULATIONS\n\nEnter your measurements and see results update instantly. There's no need to work through multiple screens just to get a measurement. iBend Pipe is designed to keep the calculation and results visible so you can work quickly and efficiently.\n\nLarge, easy-to-read measurements make the app practical to use on the job.\n\n\n\nACCURATE, PRACTICAL RESULTS\n\niBend Pipe goes beyond basic bending multipliers. Centerline bending radius calculations are available for greater accuracy, and bends automatically account for shrink so you don't have to do the math yourself.\n\nWant to know where a number came from? On the basic bend screens, a step-by-step breakdown shows exactly how each result was calculated, with fractions.\n\nPre-position your bends, plan your layout, and get the information you need before you start bending.\n\nWhat's faster—bending it twice or bending it right the first time?\n\n\n\nBUILT-IN LEVEL\n\nTap the Level button on any calculation to check your bend angle as you bend. Your calculation's bend angles are loaded in as targets, and the level shows you when you've hit the angle, so you don't have to switch between tools.\n\n\n\nBENDER PROFILES\n\niBend Pipe includes more than 340 bender and conduit combinations from manufacturers including Greenlee, Klein, IDEAL, Milwaukee, Gardner Bender, Current Tools and iTOOLco. Find your bender quickly by filtering by size, type, material and manufacturer. You can also customize or modify profiles to match the benders and conduit you use in the field, including short-radius benders. The bender editor shows the NEC minimum bending radius for each pipe size and warns you when a bender is below it.\n\n\n\nPIPE SIZE REFERENCE\n\nPick a material and trade size to see the pipe's outside diameter and its center, in fractions or metric.\n\n\n\nFRACTIONS, NOT JUST DECIMALS\n\nEnter measurements as fractions instead of converting everything to decimals. The keypad replaces the old value as soon as you start typing, so entering measurements is quick. Get your results in practical measurements you can use on the job.\n\n\n\niPHONE AND iPAD\n\niBend Pipe works on iPhone and iPad. On larger screens, many calculations show the diagram and inputs side by side.\n\n\n\nBUILT FOR ELECTRICIANS\n\niBend Pipe is for the electrician who takes pride in their work.\n\nIf you're the person other electricians come to when they have a difficult bend, this app is for you. If you want less wasted conduit in the bone pile, this app is for you. If you can write your name in conduit, this app is definitely for you.\n\nFrom a first-year apprentice to a seasoned journeyman, iBend Pipe is designed to save time, reduce wasted material, and make difficult conduit bends easier to plan.\n\nBend it right. The first time.\n\nThanks for all the great reviews! If you have questions or suggestions, contact me at:\n\nsupport@ibendpipe.com",
-      "bundleId": "com.yourcompany.iBend-Pipe",
-      "averageUserRating": 4.34307,
+      "sellerUrl": "http://ibendpipe.com",
+      "averageUserRating": 4.37838,
       "trackCensoredName": "iBend Pipe",
       "languageCodesISO2A": [
         "EN"
       ],
-      "sellerUrl": "http://ibendpipe.com",
       "fileSizeBytes": "43110400",
       "formattedPrice": "$5.99",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 137,
+      "userRatingCountForCurrentVersion": 148,
       "trackViewUrl": "https://apps.apple.com/us/app/ibend-pipe/id339407922?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.34307,
-      "releaseDate": "2009-11-16T22:52:49Z",
-      "price": 5.99,
-      "userRatingCount": 137,
+      "averageUserRatingForCurrentVersion": 4.37838,
+      "userRatingCount": 148,
       "country": "USA"
     }
   ]

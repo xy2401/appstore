@@ -27,7 +27,10 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/2b/b0/4b2bb0a4-0a9a-c2ea-5358-f3a9fc37da0d/azooKey-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/2b/b0/4b2bb0a4-0a9a-c2ea-5358-f3a9fc37da0d/azooKey-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/life-labo-corp/id6803052890?uo=4",
-      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -162,14 +165,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "isGameCenterEnabled": false,
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
+      "averageUserRatingForCurrentVersion": 4.375,
+      "averageUserRating": 4.375,
+      "bundleId": "com.lifelabo.raku",
       "sellerUrl": "https://mobileapp.lifelabo.com/rakui",
-      "averageUserRatingForCurrentVersion": 4.42856,
-      "averageUserRating": 4.42856,
       "trackCensoredName": "ラク打ち 日本語入力キーボードアプリ",
       "languageCodesISO2A": [
         "EN",
@@ -178,9 +179,12 @@
       "fileSizeBytes": "88252416",
       "formattedPrice": "¥480",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 7,
+      "userRatingCountForCurrentVersion": 8,
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%A9%E3%82%AF%E6%89%93%E3%81%A1-%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%85%A5%E5%8A%9B%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%A2%E3%83%97%E3%83%AA/id6803052888?uo=4",
       "trackContentRating": "4+",
+      "genreIds": [
+        "6002"
+      ],
       "releaseNotes": "iOS 27.1 betaで変換候補領域がぼやけてしまうという報告があって、疑わしい点を変更いたしました。",
       "artistId": 6803052890,
       "artistName": "Life Labo Corp.",
@@ -188,24 +192,20 @@
         "ユーティリティ"
       ],
       "price": 480,
-      "genreIds": [
-        "6002"
-      ],
-      "bundleId": "com.lifelabo.raku",
-      "trackId": 6803052888,
-      "trackName": "ラク打ち 日本語入力キーボードアプリ",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
+      "trackId": 6803052888,
+      "trackName": "ラク打ち 日本語入力キーボードアプリ",
+      "minimumOsVersion": "16.0",
+      "sellerName": "Life Labo Corp.",
       "currentVersionReleaseDate": "2026-10-26T21:59:39Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "1.0.12",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "ラク打ち iOS版がついに登場！！\n・主流の入力方法である、フリック、ローマ字入力の他、２タッチ（ポケベル式）、ニコタッチに対応\n・フリックでは、同じキーを繰り返して文字を変えるケータイ式（繰り出し式）もサポート。中央のかなの周囲にかなを表示可能。\n・QWERTYキーボードでは、英小文字の他、フリックによってモードを変えずに、英大文字、数字、すべての半角記号を入力可能。\n・２タッチ、ニコタッチに対応　高速入力のために第１キーの際に描画抑制させることが可能。「英数字は半角小文字が先」を選べます。ニコタッチは、２タッチ式の一種で、英字や「や」行などが異なります。\n・横幅が大きい場合に、中央に近いキーのタッチがしやすくなるEZ Touch(TM)を利用可能\n・Enter/改行キーをタップしやすくなるEnter-矢印キーの入れ替え機能あり\n・絵文字パッドは、改行キーを長押しすると出ます。\n・フリックやローマ字/英語で、押したキーとは左右反対側の位置にガイド表示が表示可能\n・２タッチ、ニコタッチで「描画抑制」「英数字は半角小文字が先」を選べます\n・ライブ変換に対応",
-      "minimumOsVersion": "16.0",
       "releaseDate": "2026-08-25T07:00:00Z",
-      "sellerName": "Life Labo Corp.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 7,
+      "userRatingCount": 8,
       "country": "JPN"
     }
   ]

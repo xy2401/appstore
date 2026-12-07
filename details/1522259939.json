@@ -191,7 +191,6 @@
       "userRatingCount": 349
     },
     {
-      "features": [],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/ac/0d/c5ac0dfe-8bca-389c-8ba7-e2f6d35bbf45/62b264d7-86a1-44ac-a606-db446d5e1b51_App_store_tiles_1242_x_2208_1.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/37/9f/41379f4f-eeab-2bdb-6204-e4e6919d206a/52d52a84-aaf2-4c9f-8b57-34708a80ed8d_App_store_tiles_1242_x_2208_2.jpg/392x696bb.jpg",
@@ -204,7 +203,7 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/13/9e/39139e54-da86-b43b-082a-c4b23f5148e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -339,11 +338,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/snowdonia-national-park-authority/id1484095520?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/13/9e/39139e54-da86-b43b-082a-c4b23f5148e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/13/9e/39139e54-da86-b43b-082a-c4b23f5148e1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.78796,
       "sellerUrl": "https://www.snowdonia.gov.wales/",
       "languageCodesISO2A": [
         "EN"
@@ -352,24 +351,18 @@
       "formattedPrice": "£1.99",
       "userRatingCountForCurrentVersion": 349,
       "trackContentRating": "4+",
+      "releaseNotes": "New app design.",
+      "averageUserRatingForCurrentVersion": 4.78796,
+      "bundleId": "wales.gov.snowdonia.paths",
       "artistId": 1484095520,
       "artistName": "Snowdonia National Park Authority",
       "price": 1.99,
-      "primaryGenreName": "Navigation",
-      "primaryGenreId": 6010,
-      "genreIds": [
-        "6010",
-        "6003"
-      ],
-      "sellerName": "Snowdonia National Park Authority",
-      "bundleId": "wales.gov.snowdonia.paths",
-      "releaseDate": "2020-07-16T07:00:00Z",
       "trackId": 1522259939,
       "trackName": "Llwybrau'r Wyddfa",
-      "minimumOsVersion": "15.1",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2020-07-16T07:00:00Z",
+      "primaryGenreName": "Navigation",
+      "primaryGenreId": 6010,
       "currentVersionReleaseDate": "2026-07-09T00:31:24Z",
-      "releaseNotes": "New app design.",
       "version": "1.10",
       "wrapperType": "software",
       "currency": "GBP",
@@ -382,6 +375,13 @@
         "Navigation",
         "Travel"
       ],
+      "sellerName": "Snowdonia National Park Authority",
+      "genreIds": [
+        "6010",
+        "6003"
+      ],
+      "minimumOsVersion": "15.1",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 349,
       "country": "GBR"
     }

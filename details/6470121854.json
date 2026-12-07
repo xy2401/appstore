@@ -189,6 +189,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -344,37 +347,33 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/07/d9/9b07d9b1-a001-cdc9-e057-7fcbfe04da78/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/07/d9/9b07d9b1-a001-cdc9-e057-7fcbfe04da78/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/shuto-goto/id1558406144?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
-      "trackId": 6470121854,
-      "trackName": "Stardust 英会話",
+      "currentVersionReleaseDate": "2026-11-10T20:38:43Z",
+      "releaseNotes": "「ロック画面フレーズ」の機能を大幅変更し、細かく自分好みに設定をできるようにしました。",
       "artistId": 1558406144,
+      "artistName": "Shuto Goto",
       "genres": [
         "教育",
         "旅行"
       ],
-      "artistName": "Shuto Goto",
       "price": 0,
-      "currentVersionReleaseDate": "2026-11-10T20:38:43Z",
+      "releaseDate": "2023-10-26T07:00:00Z",
+      "trackId": 6470121854,
+      "trackName": "Stardust 英会話",
+      "minimumOsVersion": "17.0",
+      "sellerName": "Shuto Goto",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "genreIds": [
         "6017",
         "6003"
       ],
-      "releaseDate": "2023-10-26T07:00:00Z",
-      "minimumOsVersion": "17.0",
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "sellerName": "Shuto Goto",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "「ロック画面フレーズ」の機能を大幅変更し、細かく自分好みに設定をできるようにしました。",
       "version": "1.4.5",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "「簡単な単語だけなのに意味が理解できない」という経験ありませんか？\nそれは、直訳できない「決まり文句やお決まりのセリフ」だからです。ネイティブはそんな決まり文句を口癖のように使っています。\nこのアプリでは、そんな学校や教科書では学べないネイティブが本当に使う英会話フレーズを学ぶことができます。\n突然の質問に「Yes」や「No」しか出ない自分を卒業して、自然でカッコイイ日常英会話を手に入れよう！",
-      "bundleId": "com.gmail.syutty27.-------",
-      "averageUserRating": 4.7619,
       "averageUserRatingForCurrentVersion": 4.7619,
+      "averageUserRating": 4.7619,
       "trackCensoredName": "Stardust 英会話",
       "languageCodesISO2A": [
         "EN"
@@ -385,6 +384,7 @@
       "userRatingCountForCurrentVersion": 21,
       "trackViewUrl": "https://apps.apple.com/jp/app/stardust-%E8%8B%B1%E4%BC%9A%E8%A9%B1/id6470121854?uo=4",
       "trackContentRating": "4+",
+      "bundleId": "com.gmail.syutty27.-------",
       "userRatingCount": 21,
       "country": "JPN"
     }

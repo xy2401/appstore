@@ -206,9 +206,6 @@
       "userRatingCount": 382
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/bd/c6/16/bdc6162e-e7c3-7022-1f20-283830030fb8/29ba7afd-c475-463b-86a8-8503f1c7bddd_12343_DVSA_iPhone_5.5_inch_1242x2208_HWC_App_Store_images_v1_0_Artboard_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/97/0e/d5/970ed5cd-8efa-b903-718a-981710e528c8/f6c6db20-36b5-4084-912f-f8f35e3a9e4c_12343_DVSA_iPhone_5.5_inch_1242x2208_HWC_App_Store_images_v1_0_Artboard_2.png/392x696bb.png",
@@ -234,7 +231,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/c4/49/33c44961-00f4-905c-0ff3-5ffa3837503d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -369,11 +368,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/tso-the-stationery-office/id463289102?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/c4/49/33c44961-00f4-905c-0ff3-5ffa3837503d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/c4/49/33c44961-00f4-905c-0ff3-5ffa3837503d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.32832,
       "sellerUrl": "https://www.safedrivingforlife.info/",
       "languageCodesISO2A": [
         "EN"
@@ -382,24 +381,18 @@
       "formattedPrice": "£3.99",
       "userRatingCountForCurrentVersion": 399,
       "trackContentRating": "4+",
+      "releaseNotes": "Bug fixes, quiz question updates",
+      "averageUserRatingForCurrentVersion": 4.32832,
+      "bundleId": "com.tso.highwaycode",
       "artistId": 463289102,
       "artistName": "TSO (The Stationery Office)",
       "price": 3.99,
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "genreIds": [
-        "6017",
-        "6006"
-      ],
-      "sellerName": "The Stationery Office Limited",
-      "bundleId": "com.tso.highwaycode",
-      "releaseDate": "2012-05-14T07:00:00Z",
       "trackId": 522687241,
       "trackName": "The Official DVSA Highway Code",
-      "minimumOsVersion": "15.0",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2012-05-14T07:00:00Z",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "currentVersionReleaseDate": "2026-06-18T19:14:03Z",
-      "releaseNotes": "Bug fixes, quiz question updates",
       "version": "4.6.1",
       "wrapperType": "software",
       "currency": "GBP",
@@ -412,6 +405,13 @@
         "Education",
         "Reference"
       ],
+      "sellerName": "The Stationery Office Limited",
+      "genreIds": [
+        "6017",
+        "6006"
+      ],
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 399,
       "country": "GBR"
     }

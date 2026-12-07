@@ -2,10 +2,6 @@
   "resultCount": 1,
   "results": [
     {
-      "features": [],
-      "advisories": [],
-      "isGameCenterEnabled": false,
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/5b/d0/a05bd0f3-6860-8a83-ecae-14fec31e8a82/8399c9db-9027-40b7-8e36-5a474bfe685d_J_HGL_MS70CDR_-_5.5.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/a8/62/8ba8624d-01dc-7c1c-ec82-94d4c87c4ee0/67dde5a9-864a-4ca0-b7a6-ec45bd2e8501_D402_Effects_5.5_jp.PNG/392x696bb.png"
@@ -16,6 +12,10 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/84/21/be8421b7-293a-76b3-79c1-aa8833bbf41f/AppIcon-0-0-1x_U007ephone-0-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/84/21/be8421b7-293a-76b3-79c1-aa8833bbf41f/AppIcon-0-0-1x_U007ephone-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/zoom-corporation/id566291782?uo=4",
+      "isGameCenterEnabled": false,
+      "features": [],
+      "advisories": [],
+      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -143,47 +143,52 @@
         "iPadAir11M4-iPadAir11M4",
         "iPadAir11M4Cellular-iPadAir11M4Cellular",
         "iPadAir13M4-iPadAir13M4",
-        "iPadAir13M4Cellular-iPadAir13M4Cellular"
+        "iPadAir13M4Cellular-iPadAir13M4Cellular",
+        "iPhone18Pro-iPhone18Pro",
+        "iPhone18ProMax-iPhone18ProMax",
+        "iPhoneDuo-iPhoneDuo",
+        "iPadMiniA20Pro-iPadMiniA20Pro",
+        "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "bundleId": "jp.co.zoom.HandyGuitarLabforMS60BPlus",
-      "artistId": 566291782,
-      "artistName": "ZOOM Corporation",
-      "genres": [
-        "ミュージック",
-        "エンターテインメント"
-      ],
-      "price": 150,
-      "releaseDate": "2024-05-07T07:00:00Z",
-      "genreIds": [
-        "6011",
-        "6016"
-      ],
-      "primaryGenreName": "Music",
-      "primaryGenreId": 6011,
-      "sellerName": "ZOOM CORPORATION",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2024-06-25T06:00:02Z",
-      "releaseNotes": "iPhone/iPadのVoiceOver使用時にEditor画面のエフェクトパラメータが調整できないバグの修正",
-      "version": "1.1.0",
-      "wrapperType": "software",
-      "currency": "JPY",
-      "description": "Handy Guitar Lab for MS-60B+は、ZOOM MS-60B+ MULTISTOMP専用のリモート・コントロール・アプリです。\nこのアプリを使用すると、新しいエフェクトのダウンロードやMS-60B+にロードされているエフェクトの管理ができます。\n今後配信されるパッチメモリーの表示とダウンロード、MS-60B+上のパッチメモリーリストのカスタマイズ、保管用のバックアップ作成ができます。\nパッチメモリーを編集したり、ゼロから新しいパッチメモリーを作成したりすることができます。\nファームウェアのアップデートが利用可能になったときに通知を受けたり、アップデートを実行できます。\niOS/iPadOS VoiceOverをサポートし、視覚障害者にアクセシビリティを提供します。\n\n* このアプリが機能するには、ZOOM MS-60B+ が必要です。Handy Guitar Lab for MS-60B+は、USB（Type-C）ケーブルでMS-60B+と接続します。Lightningコネクタを搭載したiOS/iPadOSデバイスと接続するには、Lightning-USBカメラアダプタが必要です。",
-      "minimumOsVersion": "15",
-      "averageUserRatingForCurrentVersion": 2.85714,
+      "averageUserRatingForCurrentVersion": 2.71429,
+      "averageUserRating": 2.71429,
       "trackCensoredName": "Handy Guitar Lab for MS-60B+",
+      "languageCodesISO2A": [
+        "EN",
+        "JA"
+      ],
       "fileSizeBytes": "17657856",
       "formattedPrice": "¥150",
       "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 7,
       "trackViewUrl": "https://apps.apple.com/jp/app/handy-guitar-lab-for-ms-60b/id6477292651?uo=4",
       "trackContentRating": "4+",
-      "averageUserRating": 2.85714,
-      "languageCodesISO2A": [
-        "EN",
-        "JA"
+      "releaseNotes": "iPhone/iPadのVoiceOver使用時にEditor画面のエフェクトパラメータが調整できないバグの修正",
+      "genres": [
+        "ミュージック",
+        "エンターテインメント"
       ],
+      "price": 150,
+      "artistId": 566291782,
+      "artistName": "ZOOM Corporation",
+      "genreIds": [
+        "6011",
+        "6016"
+      ],
+      "bundleId": "jp.co.zoom.HandyGuitarLabforMS60BPlus",
       "trackId": 6477292651,
       "trackName": "Handy Guitar Lab for MS-60B+",
+      "primaryGenreName": "Music",
+      "primaryGenreId": 6011,
+      "sellerName": "ZOOM CORPORATION",
+      "minimumOsVersion": "15",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2024-06-25T06:00:02Z",
+      "version": "1.1.0",
+      "wrapperType": "software",
+      "currency": "JPY",
+      "description": "Handy Guitar Lab for MS-60B+は、ZOOM MS-60B+ MULTISTOMP専用のリモート・コントロール・アプリです。\nこのアプリを使用すると、新しいエフェクトのダウンロードやMS-60B+にロードされているエフェクトの管理ができます。\n今後配信されるパッチメモリーの表示とダウンロード、MS-60B+上のパッチメモリーリストのカスタマイズ、保管用のバックアップ作成ができます。\nパッチメモリーを編集したり、ゼロから新しいパッチメモリーを作成したりすることができます。\nファームウェアのアップデートが利用可能になったときに通知を受けたり、アップデートを実行できます。\niOS/iPadOS VoiceOverをサポートし、視覚障害者にアクセシビリティを提供します。\n\n* このアプリが機能するには、ZOOM MS-60B+ が必要です。Handy Guitar Lab for MS-60B+は、USB（Type-C）ケーブルでMS-60B+と接続します。Lightningコネクタを搭載したiOS/iPadOSデバイスと接続するには、Lightning-USBカメラアダプタが必要です。",
+      "releaseDate": "2024-05-07T07:00:00Z",
       "userRatingCount": 7,
       "country": "JPN"
     }

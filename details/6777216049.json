@@ -184,7 +184,6 @@
       "userRatingCount": 2
     },
     {
-      "features": [],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/a7/c7/a6a7c780-b5f4-b4f0-46ba-3cc92c30b8cc/1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/73/fd/5d/73fd5dae-2d03-7148-0fb1-2f40fb4ac7fa/2.png/320x480bb.jpg",
@@ -200,7 +199,7 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/ec/9a/a4ec9a49-d105-368f-8ef0-c3f69e09d81c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -335,11 +334,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/shambala/id1255976494?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/ec/9a/a4ec9a49-d105-368f-8ef0-c3f69e09d81c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/ec/9a/a4ec9a49-d105-368f-8ef0-c3f69e09d81c/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 3.375,
       "sellerUrl": "https://www.shambalafestival.org/",
       "languageCodesISO2A": [
         "EN"
@@ -348,24 +347,18 @@
       "formattedPrice": "£1.99",
       "userRatingCountForCurrentVersion": 16,
       "trackContentRating": "17+",
+      "releaseNotes": "Performance improvements & updated content",
+      "averageUserRatingForCurrentVersion": 3.375,
+      "bundleId": "events.vikin.shambala2026",
       "artistId": 1255976494,
       "artistName": "Shambala",
       "price": 1.99,
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "genreIds": [
-        "6016",
-        "6006"
-      ],
-      "sellerName": "KAMBE EVENTS LIMITED",
-      "bundleId": "events.vikin.shambala2026",
-      "releaseDate": "2026-07-08T07:00:00Z",
       "trackId": 6777216049,
       "trackName": "Shambala 2026",
-      "minimumOsVersion": "15.6",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2026-07-08T07:00:00Z",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
       "currentVersionReleaseDate": "2026-08-26T22:10:37Z",
-      "releaseNotes": "Performance improvements & updated content",
       "version": "1.5.1",
       "wrapperType": "software",
       "currency": "GBP",
@@ -378,6 +371,13 @@
         "Entertainment",
         "Reference"
       ],
+      "sellerName": "KAMBE EVENTS LIMITED",
+      "genreIds": [
+        "6016",
+        "6006"
+      ],
+      "minimumOsVersion": "15.6",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 16,
       "country": "GBR"
     }

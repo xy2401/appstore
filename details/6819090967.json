@@ -2,7 +2,15 @@
   "resultCount": 1,
   "results": [
     {
+      "ipadScreenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/aa/11/dcaa1187-75e2-059d-69d8-a81165d8f1e8/01-dashboard.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/df/c9/12dfc964-3a04-e7c4-5bde-c7f418268cb4/02-hub.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/20/6d/c4206dda-241b-9366-f6f9-535450ca4a82/03-notifications.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/db/a4/cddba4ff-9c4b-27c5-bd00-2d319a417ec2/04-light.png/360x480bb.jpg"
+      ],
+      "appletvScreenshotUrls": [],
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d2/af/1fd2afda-1347-b395-5e7e-6d797dd52bda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d2/af/1fd2afda-1347-b395-5e7e-6d797dd52bda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d2/af/1fd2afda-1347-b395-5e7e-6d797dd52bda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/de/developer/stephan-muehl/id1655208845?uo=4",
       "screenshotUrls": [
@@ -12,18 +20,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/ca/54/60ca54ed-ee9f-aa17-db27-98983bd50eaa/03-notifications.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/df/1b/3cdf1bd3-db5c-8338-f276-b244fac4b0d1/04-light.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dc/aa/11/dcaa1187-75e2-059d-69d8-a81165d8f1e8/01-dashboard.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/df/c9/12dfc964-3a04-e7c4-5bde-c7f418268cb4/02-hub.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/20/6d/c4206dda-241b-9366-f6f9-535450ca4a82/03-notifications.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/db/a4/cddba4ff-9c4b-27c5-bd00-2d319a417ec2/04-light.png/360x480bb.jpg"
-      ],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d2/af/1fd2afda-1347-b395-5e7e-6d797dd52bda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [
         "iosUniversal"
       ],
-      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -160,30 +160,23 @@
       ],
       "advisories": [],
       "kind": "software",
-      "contentAdvisoryRating": "4+",
-      "trackCensoredName": "AWTRIX NG",
-      "trackViewUrl": "https://apps.apple.com/de/app/awtrix-ng/id6819090967?uo=4",
-      "averageUserRating": 5,
       "averageUserRatingForCurrentVersion": 5,
       "sellerUrl": "https://awtrix.de",
+      "averageUserRating": 5,
+      "trackCensoredName": "AWTRIX NG",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "20925440",
-      "formattedPrice": "2,99 €",
-      "userRatingCountForCurrentVersion": 4,
+      "formattedPrice": "3,99 €",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 5,
+      "trackViewUrl": "https://apps.apple.com/de/app/awtrix-ng/id6819090967?uo=4",
       "trackContentRating": "4+",
+      "price": 3.99,
       "artistId": 1655208845,
       "artistName": "Stephan Muehl",
-      "genres": [
-        "Dienst­programme",
-        "Lifestyle"
-      ],
-      "price": 2.99,
-      "genreIds": [
-        "6002",
-        "6012"
-      ],
+      "bundleId": "de.awtrix.awtrixCompanion",
       "trackId": 6819090967,
       "trackName": "AWTRIX NG",
       "minimumOsVersion": "15.0",
@@ -191,14 +184,21 @@
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "sellerName": "Stephan Muehl",
+      "genreIds": [
+        "6002",
+        "6012"
+      ],
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-10-21T07:35:27Z",
       "version": "1.0.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "AWTRIX NG is the companion app for pixel clocks running the AWTRIX NG firmware, such as the Ulanzi TC001, the Ulanzi TC002 and other ESP32 LED displays.\n\nFIND YOUR CLOCKS\nThe app finds AWTRIX NG clocks in your Wi-Fi. You can also add a clock by its address.\n\nSEE AND CONTROL\n- See what your clock shows, live.\n- Open the clock's full web interface.\n- Start and stop scripts and games.\n\nAWTRIX HUB BUILT IN\nBrowse scripts and icons made by the community. The Hub shows only what runs on your clock and installs it with one tap.\n\nPLAY WITH YOUR PHONE\nTurn your phone into a gamepad for games on the clock. Two phones can play together.\n\nTALK TO YOUR CLOCK\nRecord a short voice message and play it on clocks with a speaker.\n\nSHARE TO YOUR CLOCK\nSend text and pictures from other apps to your clock, or save a picture as an icon.\n\nIPHONE NOTIFICATIONS ON THE TC002\nThe Ulanzi TC002 connects to your iPhone over Bluetooth. It shows your notifications and the music that is playing. You choose which apps appear.\n\nPRIVATE BY DESIGN\nThe app talks to your clocks directly in your home network. No ads, no tracking, no analytics.\n\nRequires a clock running the AWTRIX NG firmware.",
-      "bundleId": "de.awtrix.awtrixCompanion",
-      "userRatingCount": 4,
+      "currentVersionReleaseDate": "2026-10-21T07:35:27Z",
+      "genres": [
+        "Dienst­programme",
+        "Lifestyle"
+      ],
+      "userRatingCount": 5,
       "country": "DEU"
     }
   ]

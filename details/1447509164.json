@@ -197,7 +197,6 @@
       "userRatingCount": 1204
     },
     {
-      "features": [],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/92/eb/6e/92eb6e17-39c4-5e1f-9d16-bf12f258351c/d83fdd68-aa58-473a-a289-6b1501042e0e_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/ed/32/8d/ed328dfe-ce1b-6250-b90d-e626e4588e1e/a19eedae-75a3-45f4-9f40-892ba90b024e_2.png/392x696bb.png",
@@ -210,7 +209,7 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c7/b4/cdc7b4a9-02cd-39f9-c1ed-aae7979aa0f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -346,11 +345,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/the-positive-birth-company-ltd/id1137760588?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c7/b4/cdc7b4a9-02cd-39f9-c1ed-aae7979aa0f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/c7/b4/cdc7b4a9-02cd-39f9-c1ed-aae7979aa0f5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.88274,
       "sellerUrl": "https://thepositivebirthcompany.com",
       "languageCodesISO2A": [
         "EN",
@@ -364,24 +363,18 @@
       "formattedPrice": "£4.99",
       "userRatingCountForCurrentVersion": 1211,
       "trackContentRating": "4+",
+      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBug fixes and improvements",
+      "averageUserRatingForCurrentVersion": 4.88274,
+      "bundleId": "com.thepositivebirthcompany.surgetracker",
       "artistId": 1137760588,
       "artistName": "The Positive Birth Company Ltd.",
       "price": 4.99,
-      "primaryGenreName": "Medical",
-      "primaryGenreId": 6020,
-      "genreIds": [
-        "6020",
-        "6013"
-      ],
-      "sellerName": "The Positive Birth Company Ltd.",
-      "bundleId": "com.thepositivebirthcompany.surgetracker",
-      "releaseDate": "2019-02-09T06:28:15Z",
       "trackId": 1447509164,
       "trackName": "Freya • Surge Timer",
-      "minimumOsVersion": "16.0",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2019-02-09T06:28:15Z",
+      "primaryGenreName": "Medical",
+      "primaryGenreId": 6020,
       "currentVersionReleaseDate": "2025-07-18T09:28:02Z",
-      "releaseNotes": "This app has been updated by Apple to prepare for watchOS 27 compatibility. No new features are included.\n\nBug fixes and improvements",
       "version": "7.2",
       "wrapperType": "software",
       "currency": "GBP",
@@ -394,6 +387,13 @@
         "Medical",
         "Health & Fitness"
       ],
+      "sellerName": "The Positive Birth Company Ltd.",
+      "genreIds": [
+        "6020",
+        "6013"
+      ],
+      "minimumOsVersion": "16.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 1211,
       "country": "GBR"
     }

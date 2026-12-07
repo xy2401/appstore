@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/05/b7/c9/05b7c919-f884-c39a-4741-b66cd9a291b6/mzl.xtbaigqz.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/50/63/d9/5063d924-7633-6b98-f408-3f05768e7e5a/mzl.cquhmtrl.png/392x696bb.png",
@@ -18,11 +19,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/da/66/13/da661300-1e24-22d7-205a-a3b1041831e3/mzl.klfuzybe.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/a8/f3/71a8f3d4-60d9-84c4-0dd7-483072d04dee/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "artistViewUrl": "https://apps.apple.com/us/developer/instructure-inc/id418441198?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/a8/f3/71a8f3d4-60d9-84c4-0dd7-483072d04dee/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/71/a8/f3/71a8f3d4-60d9-84c4-0dd7-483072d04dee/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/1b/9dce1bb2-d132-7712-0e83-92cb74bea683/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "features": [
         "iosUniversal"
       ],
@@ -162,7 +159,11 @@
       ],
       "advisories": [],
       "kind": "software",
-      "sellerUrl": "https://www.canvaslms.com/",
+      "artistViewUrl": "https://apps.apple.com/us/developer/instructure-inc/id418441198?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/1b/9dce1bb2-d132-7712-0e83-92cb74bea683/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/1b/9dce1bb2-d132-7712-0e83-92cb74bea683/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.65473,
+      "releaseNotes": "- Improved login experience to better support passkeys, external authenticator apps and password autofills.\n- Submission comment counts are now visible on the assignment list and detail screens, including a blue dot for unread comments.\n- Added search, filtering and other improvements to announcement and discussion lists.\n- Added search and inline grading period filtering to assignment list.\n- Added Notebook widget to Learner Dashboard.\n- Added institution events to Calendar.\n- Events from newly joined courses now appear in the Calendar.\n- Added Asset Processor EULA support for assignment details screen.\n- Added support for iPhone Duo.\n- Audio comment recorder now allows access to the content while recording.\n- Improved date pickers to enable year selection.\n- Improved file upload screen.\n- Renamed assignment list group name from Overdue to Past.\n- Improved VoiceOver support for Study Tools.\n- Fixed an issue where Studio was missing from the submission options for some courses.\n- Fixed VoiceOver not announcing the attachment type picker in message compose as a list.\n- Fixed conference descriptions showing raw HTML tags.\n- Fixed course invitations remaining on the dashboard after acceptance.\n- Fixed an issue where screenshots submitted directly to an assignment were not rendered properly.\n- Fixed images from a user's personal files missing in offline mode after syncing a course page.\n- Fixed an error when opening a link to a page whose title was changed.\n- Fixed opening pages failing in some cases.\n- Fixed various rotation/resizing issues for iPads in course details.",
       "languageCodesISO2A": [
         "AR",
         "CA",
@@ -195,42 +196,41 @@
         "VI",
         "CY"
       ],
-      "fileSizeBytes": "228656128",
+      "fileSizeBytes": "233575424",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2767724,
+      "userRatingCountForCurrentVersion": 2767697,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.65475,
-      "trackCensoredName": "Canvas by Instructure",
-      "trackViewUrl": "https://apps.apple.com/us/app/canvas-by-instructure/id480883488?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.65475,
+      "sellerUrl": "https://www.canvaslms.com/",
       "artistId": 418441198,
       "artistName": "Instructure Inc.",
       "genres": [
         "Education",
         "Productivity"
       ],
+      "price": 0,
+      "bundleId": "com.instructure.icanvas",
+      "minimumOsVersion": "18.0",
+      "releaseDate": "2011-12-08T17:41:59Z",
       "trackId": 480883488,
       "trackName": "Canvas by Instructure",
-      "releaseDate": "2011-12-08T17:41:59Z",
       "genreIds": [
         "6017",
         "6007"
       ],
-      "minimumOsVersion": "18.0",
       "primaryGenreName": "Education",
       "primaryGenreId": 6017,
       "sellerName": "Instructure, Inc.",
-      "currentVersionReleaseDate": "2026-11-05T09:15:50Z",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "- Added Notebook Offline support, Notes can be created, viewed, and organized anytime without an internet connection. \n- Fixed “Mark as Done” button missing on Page type module items.\n- Fixed image opened from Files was aligned to the left after rotating the device.\n- Fixed text next to an existing Notebook highlight could not be highlighted.\n- Fixed app could freeze on launch and close itself.\n- Fixed Page Editor appearing empty in some cases if editing a Page is enabled.\n- Fixed Calendar List could appear empty after opening the New Event form.\n- Fixed the Find School screen during login so search results stay visible in landscape.",
-      "version": "8.14.1",
+      "currentVersionReleaseDate": "2026-12-03T10:16:31Z",
+      "version": "8.15.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Your learning, anywhere.\nStay connected to your courses with the official Canvas app for learners. Whether you’re in class, commuting, or offline, Canvas helps you stay organized and engaged.\n\nNote for instructors: For teaching and grading features, use the Canvas Teacher app.\n\nWhat you can do\n• Organize: View grades, track assignments, homework, and schoolwork; get reminders, push notifications and add customizable widgets for quick access\n• Engage: Send messages, join class discussions and collaborate with classmates in real time\n• Learn: Submit assignments, PDFs, docs, and media files for teachers to annotate in SpeedGrader, take quizzes, and watch videos on the go\n• Offline: Download full courses and keep studying even without internet\n• Integration & inclusivity: Use integrated classroom tools (LTIs), enjoy dark mode, and rely on built-in accessibility for everyone (VPAT 2.2 compliant)\n• Lifelong learning: Support for continuous learning, career-focused skill based learning programs, and AI-powered learning experience via Career experience\n\nTrusted by over 40 million learners worldwide.",
-      "bundleId": "com.instructure.icanvas",
-      "price": 0,
-      "userRatingCount": 2767724,
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "Canvas by Instructure",
+      "trackViewUrl": "https://apps.apple.com/us/app/canvas-by-instructure/id480883488?uo=4",
+      "averageUserRating": 4.65473,
+      "userRatingCount": 2767697,
       "country": "USA"
     }
   ]

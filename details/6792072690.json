@@ -2,6 +2,8 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/83/04/b98304cd-6c88-2f52-839a-369a642733af/iPhone-6.9-W01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/99/59/0a9959af-156a-98ab-eb4b-0a6a715ea4d9/iPhone-6.9-W02.png/320x480bb.jpg",
@@ -23,11 +25,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/14/b1/1714b164-ea58-2391-686d-e8311e007aef/iPad-13-WP08.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/35/8e/a9358e62-deae-5fb0-6292-a27c50d7defa/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/c5/9c/85c59cdf-7604-369f-fd1f-c7967d6b6206/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/c5/9c/85c59cdf-7604-369f-fd1f-c7967d6b6206/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/c5/9c/85c59cdf-7604-369f-fd1f-c7967d6b6206/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/cn/developer/%E5%A4%AA%E5%BD%AC-%E9%83%AD/id6792054754?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/35/8e/a9358e62-deae-5fb0-6292-a27c50d7defa/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/35/8e/a9358e62-deae-5fb0-6292-a27c50d7defa/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.jpg",
       "features": [
         "iosUniversal"
       ],
@@ -167,45 +168,44 @@
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
       "advisories": [],
-      "kind": "software",
-      "sellerUrl": "https://github.com/Chipmunk1995/banzhuren-ios-pages",
-      "languageCodesISO2A": [
-        "ZH"
-      ],
-      "fileSizeBytes": "98772992",
-      "formattedPrice": "¥49.90",
-      "userRatingCountForCurrentVersion": 38,
-      "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.97368,
-      "releaseNotes": "这一版的改动，很多来自群里老师的截图和建议，谢谢大家。\n\n· 请假：分成「现在 · 记录 · 月汇总」，往前翻月份能找到以前的请假；返校方式按班设一次，可以到时间自动算返校。\n· 点名：点一下请假的同学就能销假、这次记到；以前没点返校的请假会提示，可以一起销。\n· 作业：科目只显示真正的科目，可以自己整理；表扬可以分档（A+ / A、优秀 / 良好，也能自己改）。\n· 课后服务：点一天看这天的每条记录，能改节数、删掉重复的；没排的日子（换课、代课）点一下就能记一次；设置里每一节的时间分开写。\n· 培优辅差：小组里直接看谁掉队、名次进退和走势，点名字能记谈话。\n· 加减分、选学生的拼音字母条更跟手，划到哪个字母就停在哪。\n· 更新后第一次打开，有一个小彩蛋。",
-      "trackCensoredName": "班主任工作台",
-      "trackViewUrl": "https://apps.apple.com/cn/app/%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%B7%A5%E4%BD%9C%E5%8F%B0/id6792072690?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 3.97368,
-      "artistId": 6792054754,
-      "artistName": "太彬 郭",
+      "releaseDate": "2026-07-24T07:00:00Z",
+      "price": 49.9,
       "genres": [
         "效率"
       ],
-      "price": 49.9,
-      "bundleId": "cn.guotaibin.banzhuren",
-      "releaseDate": "2026-07-24T07:00:00Z",
+      "artistId": 6792054754,
+      "artistName": "太彬 郭",
+      "releaseNotes": "这一版的改动，继续来自群里老师们的实测截图和建议，谢谢大家一直陪着打磨。\n\n· 班级收支带凭证导出：支持导出含票据图的 PDF 公示单（明细表按「图1、图2…」编号对应下方票据图片，合为一份文件适合直接发家长群）以及 Excel 与凭证原图包（内含带票据预览的表格与按编号整理的凭证文件夹）；导出范围自动跟随当前页签（在「支出」页点导出默认仅导出支出），单笔详情也支持一键分享本笔与凭证。\n· 我的课表与授课备注：点任意一节课可以直接写这一节的授课备注（普通课、晚自习、课后服务都支持），顺带对照上一节讲到哪儿了；按住拖动即可快速换课；新建排课点保存直接回到课表，不再多弹空白卡片；修复非周一开学周次错位和冬季作息丢课问题。\n· 课后服务与费用统计：课后服务计费和晚自习时段彻底解耦，在课表上点任意一节课都能单独开关计费和设单价；原来的「课后服务」「课时与工作量」合并为一个清爽页面，上面月历一键打钩确认，下面直接看本月和本学期总金额、分类小计与明细，也支持顺手记一次临时值班/监考并导出给财务；去掉了冗余的「课表以外的工作」页面。\n· 本周手帐与分享海报：把留痕里的学生谈话、培优辅差以及点名、作业、值日、查寝、班费、课后服务等日常班务全部算进工作量，升级了周报详情和精美分享海报。\n· 积分与请假：积分「全部明细」改成了按天分组、可搜索修改的记录明细页，和排行榜分开；请假月汇总点进单个学生后，每一条请假记录都能直接点开编辑或补记返校。\n· 座位表、点名与稳定性：座位表支持单独给某一大组加排或收回，不均等小组轮排更自然；学生名单、加减分与点名右侧常驻拼音索引条；修复了部分机型点名与课表操作时的卡顿和闪退问题。",
+      "minimumOsVersion": "17.0",
       "trackId": 6792072690,
       "trackName": "班主任工作台",
-      "minimumOsVersion": "17.0",
-      "genreIds": [
-        "6007"
-      ],
-      "primaryGenreName": "Productivity",
-      "primaryGenreId": 6007,
-      "sellerName": "太彬 郭",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "3.5",
+      "version": "3.6",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "班主任工作台是一款面向一线教师的班级管理工具，把每天反复出现的事务集中到清晰、安静的工作台中。\n\n【今日工作台】\n集中查看待办、考试倒计时、本班课表、教师个人课表与班级动态。支持带时间提醒、桌面小组件、主屏幕快捷操作及 iPhone Action Button 语音记待办。家长群、班主任群的通知可整理为待确认的待办、请假和寝室扣分，只认本班，确认后才保存。\n\n【日常事务】\n记录请假、销假、违纪、量化积分、处分跟踪、作业跟进、值日、用餐登记、班级收支、宿舍管理、培优辅差及课后服务。\n\n【学生与成绩】\n支持手动添加或从 Excel、CSV 导入学生、成绩和课表。支持学生档案、拼音检索、年级/市级等排名趋势、全班历次成绩进退、分组、积分、宿舍及座位安排，并可导出 PDF、Excel、Word 等资料。\n\n【工作留痕】\n保存班级活动、主题班会、安全教育和学生沟通记录。支持照片时间水印、录音、签名、附件、关联学生及多格式导出。\n\n【数据与备份】\n无需注册或登录，不含广告、追踪或开发者统计服务。业务数据只保存在设备中，用户可随时主动导出完整备份文件，自行保管。数据不会上传至开发者服务器。\n\n支持小学、初中、高中、职业学校及大学辅导员等不同工作场景，部分入口会根据学段自动调整。",
-      "currentVersionReleaseDate": "2026-11-30T19:47:02Z",
-      "userRatingCount": 38,
+      "sellerUrl": "https://github.com/Chipmunk1995/banzhuren-ios-pages",
+      "averageUserRatingForCurrentVersion": 4.025,
+      "averageUserRating": 4.025,
+      "trackCensoredName": "班主任工作台",
+      "languageCodesISO2A": [
+        "ZH"
+      ],
+      "fileSizeBytes": "99993600",
+      "formattedPrice": "¥49.90",
+      "contentAdvisoryRating": "4+",
+      "userRatingCountForCurrentVersion": 40,
+      "trackViewUrl": "https://apps.apple.com/cn/app/%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%B7%A5%E4%BD%9C%E5%8F%B0/id6792072690?uo=4",
+      "trackContentRating": "4+",
+      "bundleId": "cn.guotaibin.banzhuren",
+      "sellerName": "太彬 郭",
+      "primaryGenreName": "Productivity",
+      "primaryGenreId": 6007,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6007"
+      ],
+      "currentVersionReleaseDate": "2026-12-06T21:50:56Z",
+      "userRatingCount": 40,
       "country": "CHN"
     }
   ]

@@ -213,9 +213,6 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/07/2a/1f072af7-7074-7c4f-975e-488d6b4940b0/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "features": [
-        "iosUniversal"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -354,14 +351,14 @@
         "偶尔/轻微的卡通或幻想暴力"
       ],
       "kind": "software",
+      "features": [
+        "iosUniversal"
+      ],
+      "averageUserRating": 3.4375,
+      "contentAdvisoryRating": "9+",
       "trackCensoredName": "RPGViewer",
       "trackViewUrl": "https://apps.apple.com/cn/app/rpgviewer/id6479395335?uo=4",
-      "contentAdvisoryRating": "9+",
-      "averageUserRating": 3.4375,
-      "fileSizeBytes": "66817024",
-      "formattedPrice": "¥28.00",
-      "userRatingCountForCurrentVersion": 16,
-      "trackContentRating": "9+",
+      "averageUserRatingForCurrentVersion": 3.4375,
       "languageCodesISO2A": [
         "AR",
         "EN",
@@ -372,7 +369,10 @@
         "ES",
         "ZH"
       ],
-      "averageUserRatingForCurrentVersion": 3.4375,
+      "fileSizeBytes": "66817024",
+      "formattedPrice": "¥28.00",
+      "userRatingCountForCurrentVersion": 16,
+      "trackContentRating": "9+",
       "artistId": 1403694478,
       "artistName": "Ludan Cui",
       "genres": [
@@ -380,25 +380,25 @@
         "娱乐"
       ],
       "price": 28,
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
+      "bundleId": "ld.fkapp.mveditor",
       "releaseDate": "2024-04-07T07:00:00Z",
-      "trackId": 6479395335,
-      "trackName": "RPGViewer",
+      "minimumOsVersion": "15.0",
       "genreIds": [
         "6002",
         "6016"
       ],
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
       "sellerName": "Ludan Cui",
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-12-01T19:13:21Z",
       "releaseNotes": "兼容性提升：修复了部分 RPG Maker MV/MZ 游戏在开始新游戏时出现的报错，更多作品现在可以顺利运行；同时优化了 OGG 音频支持，并提升了对需要 Steam 认证的游戏兼容性。",
       "version": "2.7",
       "wrapperType": "software",
       "currency": "CNY",
       "description": "RPGViewer 是一款用来运行你自己项目的播放器 —— 你自己的 RPG Maker 与 Flash 游戏。它是从零开始重写的原生 iOS 应用。\n\n游戏由你带来，RPGViewer 负责运行它。\n\n一款 App，覆盖你手上真正在用的那些引擎：\n\n• RPG Maker XP、VX 与 VX Ace —— 通过移植的 RGSS 原生引擎直接运行，不是模拟。原速运行，中间不隔浏览器。\n• RPG Maker MV 与 MZ —— 完整支持，包括 OGG 音频，无需重新转码。\n• Flash（SWF）—— 通过 Ruffle 播放，包括那些从未被转成 HTML5 的 Flash 游戏。\n• HTML5 游戏 —— 任何自包含的网页，从库里打开即可。\n\n为在手机上游玩而做\n• 屏幕虚拟手柄，按键可自定义。把任意实体或屏幕按键绑定到游戏读取的按键上。\n• 支持真实手柄。接上手柄即接管，屏幕手柄会自动让位。\n• 统一的菜单。所有引擎都是同一个控件、同一个位置，只有行数变化 —— 而且只显示真正能用的功能。\n• 原生引擎游戏支持快进。\n• 支持横屏与竖屏，iPhone 与 iPad 皆可。\n\n仅限 RPG Maker MV 与 MZ\n• 菜单内置作弊面板 —— 不离开游戏即可调整数值、道具与队伍成员。\n\n请注意\n• RPGViewer 只是播放器，不含任何游戏，也无法下载游戏。请确认你运行的项目来自正当渠道。\n• 它是通用运行环境，不修改 RPG Maker 或 Flash 项目的源代码，也不模拟它们。\n• Flash 播放由 Ruffle 提供。依赖服务器端组件或需要联网服务的游戏无法运行。\n\n为正在做 RPG Maker 游戏的人而做：在发布前先在手机上试一遍，同时继续玩你已有的那些游戏。",
-      "bundleId": "ld.fkapp.mveditor",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "minimumOsVersion": "15.0",
+      "trackId": 6479395335,
+      "trackName": "RPGViewer",
       "userRatingCount": 16,
       "country": "CHN"
     }

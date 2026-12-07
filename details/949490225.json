@@ -191,6 +191,10 @@
       "userRatingCount": 19402
     },
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -325,7 +329,8 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "isGameCenterEnabled": false,
+      "advisories": [],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/79/77/317977a8-9fd3-fd00-cb86-d1390dfad4c6/s__en-US__IPHONE_67__1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/0b/5d/c00b5db4-aef9-5e2f-1c56-33f7f58a61ea/s__en-US__IPHONE_67__2.png/320x480bb.jpg",
@@ -339,20 +344,39 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/92/51/8e92513f-28d4-1fb9-c58c-d21df202cd36/s__en-US__IPAD_PRO_3GEN_129__4.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/clafou-ltd/id424537553?uo=4",
-      "features": [
-        "iosUniversal"
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
+      "genres": [
+        "Photo & Video",
+        "Graphics & Design"
       ],
-      "advisories": [],
-      "kind": "software",
-      "trackName": "Print to Size",
+      "price": 2.99,
+      "releaseDate": "2015-01-21T19:02:33Z",
+      "minimumOsVersion": "16.0",
+      "genreIds": [
+        "6008",
+        "6027"
+      ],
       "trackId": 949490225,
-      "sellerUrl": "http://www.clafou.com/print",
-      "averageUserRating": 4.8554,
+      "trackName": "Print to Size",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "sellerName": "Clafou Ltd",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-15T01:29:31Z",
+      "releaseNotes": "Fixed bugs introduced in the last update (sorry):\n• When sharing an image from another app, choosing to open it in Print to Size failed to add the image to the page.\n• On some iPads with a connected hardware keyboard, the buttons at the bottom did not respond.\nI hope the app continues to be useful to you! This is made by me, Seb, a human developer (not an AI) and I can always be reached via the Send Feedback menu.",
+      "version": "1.12",
+      "wrapperType": "software",
+      "currency": "USD",
+      "description": "Print images exactly how you want them on the page. Resize and crop in inches or centimeters. Print multiple photos on one sheet. No more surprises or waste.\n\nREAL SIZES\nSize and crop your images in inches or centimeters. Each printed image will match exactly the size displayed on screen.\n\nHIGH QUALITY\nWill it look pixelated? The PPI (DPI) display tells you. For best results avoid stretching photos below 200-300 PPI.\nEach image is sent to the printer at full resolution to guarantee optimal quality.\n\nSAVE PAPER\nPlace multiple images anywhere on the page. Fill the empty spaces on your sheet and use less paper.\n\nSAVE INK\nChoose the most economical print mode (photo or general quality, color or grayscale).\nCrop to print only what you need and waste no ink.\n\nIntuitive and quick to use with familiar touch gestures:\n• Select your paper size\n• Add images\n• Size and crop them to exact dimensions anywhere inside the page\n• Align, rotate, flip and duplicate\n• Choose your mode (photo or general quality, color or grayscale) then print.\n\nRequires an AirPrint compatible printer. If you don't have one, you can still use this app to create a PDF or JPEG file that you can then print via other methods.\n\nPerfect for all kinds of printing projects:\n• Picture frames\n• Greeting cards\n• Scrapbooking\n• Arts and crafts\n• Collages\n• Door signs\n• Labels\n• Badges\n\nPrinter manufacturers have ink and photo paper to sell, so their apps aren’t designed to help avoid waste. This app is different. It is designed to let you get it right the first time.\n\nDOWNLOAD NOW and make the best use of your ink and paper!",
+      "bundleId": "com.clafou.print",
+      "averageUserRating": 4.85513,
       "trackCensoredName": "Print to Size",
+      "trackViewUrl": "https://apps.apple.com/us/app/print-to-size/id949490225?uo=4",
+      "contentAdvisoryRating": "4+",
+      "sellerUrl": "http://www.clafou.com/print",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -363,39 +387,16 @@
       ],
       "fileSizeBytes": "8707072",
       "formattedPrice": "$2.99",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 20311,
-      "trackViewUrl": "https://apps.apple.com/us/app/print-to-size/id949490225?uo=4",
+      "userRatingCountForCurrentVersion": 20372,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.8554,
+      "averageUserRatingForCurrentVersion": 4.85513,
       "artistId": 424537553,
       "artistName": "Clafou Ltd",
-      "genres": [
-        "Photo & Video",
-        "Graphics & Design"
-      ],
-      "price": 2.99,
-      "bundleId": "com.clafou.print",
-      "minimumOsVersion": "16.0",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "sellerName": "Clafou Ltd",
-      "currentVersionReleaseDate": "2026-11-15T01:29:31Z",
-      "releaseNotes": "Fixed bugs introduced in the last update (sorry):\n• When sharing an image from another app, choosing to open it in Print to Size failed to add the image to the page.\n• On some iPads with a connected hardware keyboard, the buttons at the bottom did not respond.\nI hope the app continues to be useful to you! This is made by me, Seb, a human developer (not an AI) and I can always be reached via the Send Feedback menu.",
-      "releaseDate": "2015-01-21T19:02:33Z",
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "version": "1.12",
-      "wrapperType": "software",
-      "currency": "USD",
-      "description": "Print images exactly how you want them on the page. Resize and crop in inches or centimeters. Print multiple photos on one sheet. No more surprises or waste.\n\nREAL SIZES\nSize and crop your images in inches or centimeters. Each printed image will match exactly the size displayed on screen.\n\nHIGH QUALITY\nWill it look pixelated? The PPI (DPI) display tells you. For best results avoid stretching photos below 200-300 PPI.\nEach image is sent to the printer at full resolution to guarantee optimal quality.\n\nSAVE PAPER\nPlace multiple images anywhere on the page. Fill the empty spaces on your sheet and use less paper.\n\nSAVE INK\nChoose the most economical print mode (photo or general quality, color or grayscale).\nCrop to print only what you need and waste no ink.\n\nIntuitive and quick to use with familiar touch gestures:\n• Select your paper size\n• Add images\n• Size and crop them to exact dimensions anywhere inside the page\n• Align, rotate, flip and duplicate\n• Choose your mode (photo or general quality, color or grayscale) then print.\n\nRequires an AirPrint compatible printer. If you don't have one, you can still use this app to create a PDF or JPEG file that you can then print via other methods.\n\nPerfect for all kinds of printing projects:\n• Picture frames\n• Greeting cards\n• Scrapbooking\n• Arts and crafts\n• Collages\n• Door signs\n• Labels\n• Badges\n\nPrinter manufacturers have ink and photo paper to sell, so their apps aren’t designed to help avoid waste. This app is different. It is designed to let you get it right the first time.\n\nDOWNLOAD NOW and make the best use of your ink and paper!",
-      "genreIds": [
-        "6008",
-        "6027"
-      ],
-      "userRatingCount": 20311,
+      "userRatingCount": 20372,
       "country": "USA"
     },
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/79/77/317977a8-9fd3-fd00-cb86-d1390dfad4c6/s__en-US__IPHONE_67__1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/0b/5d/c00b5db4-aef9-5e2f-1c56-33f7f58a61ea/s__en-US__IPHONE_67__2.png/320x480bb.jpg",
@@ -409,11 +410,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/92/51/8e92513f-28d4-1fb9-c58c-d21df202cd36/s__en-US__IPAD_PRO_3GEN_129__4.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/gb/developer/clafou-ltd/id424537553?uo=4",
-      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -548,14 +545,17 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/gb/developer/clafou-ltd/id424537553?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
-      "kind": "software",
-      "averageUserRatingForCurrentVersion": 4.84025,
-      "averageUserRating": 4.84025,
-      "trackCensoredName": "Print to Size",
+      "releaseNotes": "Fixed bugs introduced in the last update (sorry):\n• When sharing an image from another app, choosing to open it in Print to Size failed to add the image to the page.\n• On some iPads with a connected hardware keyboard, the buttons at the bottom did not respond.\nI hope the app continues to be useful to you! This is made by me, Seb, a human developer (not an AI) and I can always be reached via the Send Feedback menu.",
+      "averageUserRatingForCurrentVersion": 4.8406,
+      "sellerUrl": "http://www.clafou.com/print",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -564,29 +564,21 @@
         "ZH",
         "ES"
       ],
-      "fileSizeBytes": "8707072",
-      "formattedPrice": "£2.99",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 4194,
-      "trackViewUrl": "https://apps.apple.com/gb/app/print-to-size/id949490225?uo=4",
+      "userRatingCountForCurrentVersion": 4197,
       "trackContentRating": "4+",
-      "sellerUrl": "http://www.clafou.com/print",
-      "releaseNotes": "Fixed bugs introduced in the last update (sorry):\n• When sharing an image from another app, choosing to open it in Print to Size failed to add the image to the page.\n• On some iPads with a connected hardware keyboard, the buttons at the bottom did not respond.\nI hope the app continues to be useful to you! This is made by me, Seb, a human developer (not an AI) and I can always be reached via the Send Feedback menu.",
-      "artistId": 424537553,
-      "artistName": "Clafou Ltd",
-      "price": 2.99,
+      "trackId": 949490225,
+      "trackName": "Print to Size",
       "genres": [
         "Photo & Video",
         "Graphics & Design"
       ],
-      "bundleId": "com.clafou.print",
-      "trackId": 949490225,
-      "trackName": "Print to Size",
+      "artistId": 424537553,
+      "artistName": "Clafou Ltd",
       "genreIds": [
         "6008",
         "6027"
       ],
-      "minimumOsVersion": "16.0",
+      "bundleId": "com.clafou.print",
       "primaryGenreName": "Photo & Video",
       "primaryGenreId": 6008,
       "sellerName": "Clafou Ltd",
@@ -596,14 +588,20 @@
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Print images exactly how you want them on the page. Resize and crop in inches or centimeters. Print multiple photos on one sheet. No more surprises or waste.\n\nREAL SIZES\nSize and crop your images in inches or centimeters. Each printed image will match exactly the size displayed on screen.\n\nHIGH QUALITY\nWill it look pixelated? The PPI (DPI) display tells you. For best results avoid stretching photos below 200-300 PPI.\nEach image is sent to the printer at full resolution to guarantee optimal quality.\n\nSAVE PAPER\nPlace multiple images anywhere on the page. Fill the empty spaces on your sheet and use less paper.\n\nSAVE INK\nChoose the most economical print mode (photo or general quality, color or grayscale).\nCrop to print only what you need and waste no ink.\n\nIntuitive and quick to use with familiar touch gestures:\n• Select your paper size\n• Add images\n• Size and crop them to exact dimensions anywhere inside the page\n• Align, rotate, flip and duplicate\n• Choose your mode (photo or general quality, color or grayscale) then print.\n\nRequires an AirPrint compatible printer. If you don't have one, you can still use this app to create a PDF or JPEG file that you can then print via other methods.\n\nPerfect for all kinds of printing projects:\n• Picture frames\n• Greeting cards\n• Scrapbooking\n• Arts and crafts\n• Collages\n• Door signs\n• Labels\n• Badges\n\nPrinter manufacturers have ink and photo paper to sell, so their apps aren’t designed to help avoid waste. This app is different. It is designed to let you get it right the first time.\n\nDOWNLOAD NOW and make the best use of your ink and paper!",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.8406,
+      "fileSizeBytes": "8707072",
+      "trackCensoredName": "Print to Size",
+      "trackViewUrl": "https://apps.apple.com/gb/app/print-to-size/id949490225?uo=4",
+      "formattedPrice": "£2.99",
       "releaseDate": "2015-01-21T19:02:33Z",
-      "userRatingCount": 4194,
+      "minimumOsVersion": "16.0",
+      "price": 2.99,
+      "userRatingCount": 4197,
       "country": "GBR"
     },
     {
       "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/ae/26/a9ae26d0-5d8f-930d-f956-49d096278cb4/s__de-DE__IPHONE_67__1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/d2/ea/9cd2ea7a-c7b5-553c-c6a6-388a4ac6edfb/s__de-DE__IPHONE_67__2.png/320x480bb.jpg",
@@ -621,6 +619,11 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/99/0e/b3990ee6-5b31-0610-0a8b-1ff23d7b621b/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/de/developer/clafou-ltd/id424537553?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -755,37 +758,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "currentVersionReleaseDate": "2026-11-15T01:29:31Z",
       "releaseNotes": "Fehler behoben, die mit dem letzten Update eingeführt wurden (sorry):\n• Beim Teilen eines Bildes aus einer anderen App wurde das Bild nicht zur Seite hinzugefügt, wenn man es in Print to Size öffnen wollte.\n• Auf einigen iPads mit angeschlossener Hardware-Tastatur reagierten die Tasten am unteren Bildschirmrand nicht.\nIch hoffe, die App ist weiterhin nützlich für euch! Sie wird von mir, Seb, einem menschlichen Entwickler (keiner KI) gemacht, und ich bin jederzeit über die Taste „...“ erreichbar.",
-      "bundleId": "com.clafou.print",
-      "genres": [
-        "Foto und Video",
-        "Grafik und Design"
-      ],
-      "artistId": 424537553,
-      "artistName": "Clafou Ltd",
-      "trackName": "Print to Size",
-      "trackId": 949490225,
-      "price": 2.99,
-      "releaseDate": "2015-01-21T19:02:33Z",
-      "minimumOsVersion": "16.0",
-      "genreIds": [
-        "6008",
-        "6027"
-      ],
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "sellerName": "Clafou Ltd",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "1.12",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Drucken Sie Fotos exakt so aus, wie sie auf der Seite erscheinen sollen. Mit genauer Größenänderung und Zuschneidung in Zentimetern. Drucken Sie mehrere Fotos auf eine Seite. Keine Überraschungen und keine Papierverschwendung mehr.\n\nECHTE GRÖSSEN\nZentimetergenaue Größenänderung und Zuschneidung Ihrer Bilder. Jedes gedruckte Bild wird exakt der auf dem Bildschirm gezeigten Größe entsprechen.\n\nHOHE QUALITÄT\nWird das Bild verpixelt aussehen? Die PPI (Pixel pro Zoll) bzw. DPI (Punkte pro Zoll)-Anzeige verrät es Ihnen. Um bestmögliche Ergebnisse zu erzielen, vermeiden Sie es, Fotos unterhalb von 200-300 PPI zu vergrößern.\nJedes Bild wird in voller Auflösung an den Drucker gesendet, um optimale Qualität zu garantieren.\n\nSPAREN SIE PAPIER\nPlatzieren Sie mehrere Bilder auf der Seite. Füllen Sie die leeren Bereiche auf Ihrem Blatt, um weniger Papier zu nutzen.\n\nSPAREN SIE TINTE\nWählen Sie den sparsamten Druckmodus (Foto oder allgemeine Qualität, Farbe oder Graustufen). Schneiden Sie Ihre Bilder so zu, dass Sie nur das Benötigte drucken und keine Tinte verschwenden.\n\nIntuitive und schnelle Nutzung mit bekannten Berührungsgesten:\n• Wählen Sie Ihre Papiergröße\n• Fügen Sie Bilder hinzu\n• Ändern Sie die Größe und schneiden Sie die Bilder auf exakte Maße an beliebiger Stelle auf dem Papier zu\n• Ausrichten, drehen, kippen und duplizieren\n• Wählen Sie Ihren Modus (Foto oder allgemeine Qualität, Farbe oder Graustufen) und drucken Sie dann.\n\nErfordert einen AirPrint-kompatiblen Drucker. Wenn Sie keinen haben, können Sie eine PDF-Datei erstellen und diese anderweitig drucken.\n\nPerfekt für alle Arten von Heimdruckprojekten:\n• Bilderrahmen\n• Grußkarten\n• Türschilder\n• Etiketten\n• Abzeichen\n\nDruckerhersteller wollen Tinte und Fotopapier verkaufen, darum sind ihre Apps nicht auf das Vermeiden von Papierverschwendung ausgelegt. Diese App ist anders. Sie wurde so gestaltet, dass Ihnen der Druck beim ersten Mal gelingt. Laden Sie sie jetzt herunter und nutzen Sie Ihre Tinte und Ihr Papier optimal!",
-      "averageUserRatingForCurrentVersion": 4.84835,
-      "averageUserRating": 4.84835,
+      "sellerUrl": "http://www.clafou.com/print",
+      "averageUserRating": 4.84848,
       "trackCensoredName": "Print to Size",
       "languageCodesISO2A": [
         "EN",
@@ -798,11 +773,36 @@
       "fileSizeBytes": "8707072",
       "formattedPrice": "2,99 €",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 1121,
+      "userRatingCountForCurrentVersion": 1122,
       "trackViewUrl": "https://apps.apple.com/de/app/print-to-size/id949490225?uo=4",
       "trackContentRating": "4+",
-      "sellerUrl": "http://www.clafou.com/print",
-      "userRatingCount": 1121,
+      "averageUserRatingForCurrentVersion": 4.84848,
+      "genres": [
+        "Foto und Video",
+        "Grafik und Design"
+      ],
+      "price": 2.99,
+      "bundleId": "com.clafou.print",
+      "releaseDate": "2015-01-21T19:02:33Z",
+      "minimumOsVersion": "16.0",
+      "genreIds": [
+        "6008",
+        "6027"
+      ],
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "sellerName": "Clafou Ltd",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-15T01:29:31Z",
+      "version": "1.12",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Drucken Sie Fotos exakt so aus, wie sie auf der Seite erscheinen sollen. Mit genauer Größenänderung und Zuschneidung in Zentimetern. Drucken Sie mehrere Fotos auf eine Seite. Keine Überraschungen und keine Papierverschwendung mehr.\n\nECHTE GRÖSSEN\nZentimetergenaue Größenänderung und Zuschneidung Ihrer Bilder. Jedes gedruckte Bild wird exakt der auf dem Bildschirm gezeigten Größe entsprechen.\n\nHOHE QUALITÄT\nWird das Bild verpixelt aussehen? Die PPI (Pixel pro Zoll) bzw. DPI (Punkte pro Zoll)-Anzeige verrät es Ihnen. Um bestmögliche Ergebnisse zu erzielen, vermeiden Sie es, Fotos unterhalb von 200-300 PPI zu vergrößern.\nJedes Bild wird in voller Auflösung an den Drucker gesendet, um optimale Qualität zu garantieren.\n\nSPAREN SIE PAPIER\nPlatzieren Sie mehrere Bilder auf der Seite. Füllen Sie die leeren Bereiche auf Ihrem Blatt, um weniger Papier zu nutzen.\n\nSPAREN SIE TINTE\nWählen Sie den sparsamten Druckmodus (Foto oder allgemeine Qualität, Farbe oder Graustufen). Schneiden Sie Ihre Bilder so zu, dass Sie nur das Benötigte drucken und keine Tinte verschwenden.\n\nIntuitive und schnelle Nutzung mit bekannten Berührungsgesten:\n• Wählen Sie Ihre Papiergröße\n• Fügen Sie Bilder hinzu\n• Ändern Sie die Größe und schneiden Sie die Bilder auf exakte Maße an beliebiger Stelle auf dem Papier zu\n• Ausrichten, drehen, kippen und duplizieren\n• Wählen Sie Ihren Modus (Foto oder allgemeine Qualität, Farbe oder Graustufen) und drucken Sie dann.\n\nErfordert einen AirPrint-kompatiblen Drucker. Wenn Sie keinen haben, können Sie eine PDF-Datei erstellen und diese anderweitig drucken.\n\nPerfekt für alle Arten von Heimdruckprojekten:\n• Bilderrahmen\n• Grußkarten\n• Türschilder\n• Etiketten\n• Abzeichen\n\nDruckerhersteller wollen Tinte und Fotopapier verkaufen, darum sind ihre Apps nicht auf das Vermeiden von Papierverschwendung ausgelegt. Diese App ist anders. Sie wurde so gestaltet, dass Ihnen der Druck beim ersten Mal gelingt. Laden Sie sie jetzt herunter und nutzen Sie Ihre Tinte und Ihr Papier optimal!",
+      "trackId": 949490225,
+      "trackName": "Print to Size",
+      "artistId": 424537553,
+      "artistName": "Clafou Ltd",
+      "userRatingCount": 1122,
       "country": "DEU"
     }
   ]

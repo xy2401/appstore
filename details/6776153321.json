@@ -186,9 +186,6 @@
       "userRatingCount": 1
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/79/2a/a8792a6f-7e18-8fab-7ffb-eb8b48d08d76/Simulator_Screenshot_-_Screenshots_-_2026-06-24_at_09.22.27.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/80/5a/27805a39-eab7-79a9-5ebe-636020a89422/Simulator_Screenshot_-_Screenshots_-_2026-06-24_at_09.22.14.png/320x480bb.jpg",
@@ -210,7 +207,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/9a/94/1c9a948d-1949-e593-65dc-a745c2e0e7ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -345,11 +344,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/wild-in-art-ltd/id1239381198?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/9a/94/1c9a948d-1949-e593-65dc-a745c2e0e7ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/9a/94/1c9a948d-1949-e593-65dc-a745c2e0e7ef/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.5,
       "sellerUrl": "https://trunksacrossthethames.co.uk/",
       "languageCodesISO2A": [
         "EN"
@@ -358,24 +357,18 @@
       "formattedPrice": "£1.99",
       "userRatingCountForCurrentVersion": 2,
       "trackContentRating": "4+",
+      "releaseNotes": "Fix for sculpture pages with removed rewards",
+      "averageUserRatingForCurrentVersion": 4.5,
+      "bundleId": "com.wildinart.trunksacrossthethames",
       "artistId": 1239381198,
       "artistName": "Wild In Art Ltd.",
       "price": 1.99,
-      "primaryGenreName": "Graphics & Design",
-      "primaryGenreId": 6027,
-      "genreIds": [
-        "6027",
-        "6010"
-      ],
-      "sellerName": "Wild in Art Limited",
-      "bundleId": "com.wildinart.trunksacrossthethames",
-      "releaseDate": "2026-07-07T07:00:00Z",
       "trackId": 6776153321,
       "trackName": "Trunks across the Thames",
-      "minimumOsVersion": "15.1",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2026-07-07T07:00:00Z",
+      "primaryGenreName": "Graphics & Design",
+      "primaryGenreId": 6027,
       "currentVersionReleaseDate": "2026-07-16T21:05:58Z",
-      "releaseNotes": "Fix for sculpture pages with removed rewards",
       "version": "1.0.3",
       "wrapperType": "software",
       "currency": "GBP",
@@ -388,6 +381,13 @@
         "Graphics & Design",
         "Navigation"
       ],
+      "sellerName": "Wild in Art Limited",
+      "genreIds": [
+        "6027",
+        "6010"
+      ],
+      "minimumOsVersion": "15.1",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 2,
       "country": "GBR"
     }

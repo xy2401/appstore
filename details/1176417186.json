@@ -194,6 +194,15 @@
       "userRatingCount": 283
     },
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/kaname-ohara/id899986346?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/89/1f/0e891fec-2f54-7467-2dac-265095ef894b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/89/1f/0e891fec-2f54-7467-2dac-265095ef894b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/ef/04/e7ef04dd-f921-7e38-0fbc-5411a084c31e/pr_source.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/dc/ae/15dcae49-2a86-0159-89cd-cc46aa203dc7/pr_source.png/392x696bb.png"
@@ -204,8 +213,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/89/1f/0e891fec-2f54-7467-2dac-265095ef894b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -340,44 +347,22 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/jp/developer/kaname-ohara/id899986346?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/89/1f/0e891fec-2f54-7467-2dac-265095ef894b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/89/1f/0e891fec-2f54-7467-2dac-265095ef894b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.1021,
-      "sellerUrl": "https://kaname-surya.firebaseapp.com/",
-      "languageCodesISO2A": [
-        "EN",
-        "JA"
-      ],
-      "fileSizeBytes": "17324032",
-      "formattedPrice": "¥900",
-      "userRatingCountForCurrentVersion": 284,
-      "trackContentRating": "4+",
       "releaseNotes": "iPhone Duoに対応しました。",
+      "price": 900,
+      "minimumOsVersion": "17.0",
+      "trackId": 1176417186,
+      "trackName": "ズーム100x 望遠カメラ",
       "artistId": 899986346,
       "artistName": "KANAME OHARA",
-      "genres": [
-        "写真／ビデオ",
-        "ユーティリティ"
-      ],
-      "bundleId": "com.kaname.surya.ios.zoomcamera",
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6008",
         "6002"
       ],
-      "sellerName": "KANAME OHARA",
-      "minimumOsVersion": "17.0",
-      "trackId": 1176417186,
-      "trackName": "ズーム100x 望遠カメラ",
-      "currentVersionReleaseDate": "2026-11-06T14:20:53Z",
       "releaseDate": "2016-11-17T01:09:15Z",
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-06T14:20:53Z",
       "version": "2.0.4",
       "wrapperType": "software",
       "currency": "JPY",
@@ -386,7 +371,22 @@
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%82%BA%E3%83%BC%E3%83%A0100x-%E6%9C%9B%E9%81%A0%E3%82%AB%E3%83%A1%E3%83%A9/id1176417186?uo=4",
       "contentAdvisoryRating": "4+",
       "averageUserRating": 4.1021,
-      "price": 900,
+      "languageCodesISO2A": [
+        "EN",
+        "JA"
+      ],
+      "fileSizeBytes": "17324032",
+      "formattedPrice": "¥900",
+      "trackContentRating": "4+",
+      "sellerUrl": "https://kaname-surya.firebaseapp.com/",
+      "userRatingCountForCurrentVersion": 284,
+      "averageUserRatingForCurrentVersion": 4.1021,
+      "sellerName": "KANAME OHARA",
+      "bundleId": "com.kaname.surya.ios.zoomcamera",
+      "genres": [
+        "写真／ビデオ",
+        "ユーティリティ"
+      ],
       "userRatingCount": 284,
       "country": "JPN"
     }

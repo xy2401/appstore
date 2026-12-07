@@ -21,7 +21,10 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/f1/46/e3f146b0-2c18-eb3d-b5c0-52ec8fe922ef/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/f1/46/e3f146b0-2c18-eb3d-b5c0-52ec8fe922ef/PulseOSC-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%B8%85%E6%BA%90-%E6%AC%A7%E9%98%B3/id1853453095?uo=4",
-      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -157,14 +160,12 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "isGameCenterEnabled": false,
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
-      "sellerUrl": "http://linktr.ee/foxxoccino",
       "averageUserRatingForCurrentVersion": 4.33333,
       "averageUserRating": 4.33333,
+      "bundleId": "com.folf.heartrateOSC",
+      "sellerUrl": "http://linktr.ee/foxxoccino",
       "trackCensoredName": "PulseOSC: VRChatで心拍数表示",
       "languageCodesISO2A": [
         "EN",
@@ -182,6 +183,10 @@
       "userRatingCountForCurrentVersion": 3,
       "trackViewUrl": "https://apps.apple.com/jp/app/pulseosc-vrchat%E3%81%A7%E5%BF%83%E6%8B%8D%E6%95%B0%E8%A1%A8%E7%A4%BA/id6757429299?uo=4",
       "trackContentRating": "4+",
+      "genreIds": [
+        "6013",
+        "6002"
+      ],
       "releaseNotes": "- 設定にVRChatチャットボックスとOSCパラメータを同時に送信するオプションを追加しました。",
       "artistId": 1853453095,
       "artistName": "清源 欧阳",
@@ -190,24 +195,19 @@
         "ユーティリティ"
       ],
       "price": 200,
-      "genreIds": [
-        "6013",
-        "6002"
-      ],
-      "bundleId": "com.folf.heartrateOSC",
-      "trackId": 6757429299,
-      "trackName": "PulseOSC: VRChatで心拍数表示",
       "primaryGenreName": "Health & Fitness",
       "primaryGenreId": 6013,
+      "trackId": 6757429299,
+      "trackName": "PulseOSC: VRChatで心拍数表示",
+      "minimumOsVersion": "16",
+      "sellerName": "清源 欧阳",
       "currentVersionReleaseDate": "2026-11-30T17:00:24Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "version": "2.5",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "PulseOSCは、Apple Watch、互換性のあるヘッドフォン（AirPods Pro 3、Powerbeats Pro 2）、またはサードパーティ製のBluetoothデバイスのヘルスケアデータを、VRChatやResoniteなどのOSC対応アプリケーションとシームレスに連携させます。心拍数を使ってアバターのアニメーションを動かしたり、チャットボックスに現在の心拍数を表示させたりすることが、簡単かつ確実に実現できます。\n\nリアルタイム心拍数同期: Apple Watch、互換性のあるヘッドフォン（AirPods Pro 3、Powerbeats Pro 2）、またはサードパーティ製のBluetoothデバイスのリアルタイム心拍数データを、OSCプロトコル経由で低遅延でデバイスに送信します。\nVRChat完全対応: VRChatのアバターパラメータ（アニメーションやエフェクトの制御）およびチャットボックスへの心拍数表示機能をネイティブサポート。\n高度なカスタマイズ: ターゲットIP、ポート、OSCアドレスを自由に設定でき、複雑なセットアップにも対応します。\n洗練されたデザイン: モダンで美しいインターフェースで、接続状態や心拍数データを一目で確認できます。\nプライバシー第一: あなたの健康データは完全にあなたの管理下にあります。データはあなたが指定したローカルIPまたはドメインへのみ直接送信され、外部のクラウドサーバー等は一切経由しません。\n\n*本アプリはVRChat Inc.またはYellow Dog Man Studios S.r.o.の承認、推奨、またはサポートを受けているものではありません。OSCプロトコルを通じて送信される心拍数データのみがVRChatまたはResoniteクライアントによって取得可能です。この技術的な相互作用を除き、これらとの間に提携関係はありません。",
-      "minimumOsVersion": "16",
       "releaseDate": "2026-01-08T08:00:00Z",
-      "sellerName": "清源 欧阳",
-      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 3,
       "country": "JPN"
     }

@@ -2,6 +2,7 @@
   "resultCount": 1,
   "results": [
     {
+      "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/5e/5e/f65e5e02-ba09-ec53-adb3-85a77adfc908/goveehome_apple_6.9_01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/57/09/ca570910-8f1a-d921-4dd2-5545a1bb6a6f/goveehome_apple_6.9_02.png/320x480bb.jpg",
@@ -11,15 +12,13 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/0a/26/890a2605-fbd1-b17d-c824-061ad145209c/goveehome_apple_6.9_06.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/14/50/be14509f-25f6-dcaf-9784-354cf7da1fef/goveehome_apple_6.9_07.png/320x480bb.jpg"
       ],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/0b/10/050b10cf-7cff-73d8-7173-f3136a429552/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/60x60bb.jpg",
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/0b/10/050b10cf-7cff-73d8-7173-f3136a429552/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/0b/10/050b10cf-7cff-73d8-7173-f3136a429552/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.jpg",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/8d/fa/d38dfae0-eb5a-1d79-c592-c78faa4e9757/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/60x60bb.jpg",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/8d/fa/d38dfae0-eb5a-1d79-c592-c78faa4e9757/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/8d/fa/d38dfae0-eb5a-1d79-c592-c78faa4e9757/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/shenzhen-intellirocks-tech-co-ltd/id1514739340?uo=4",
-      "isGameCenterEnabled": false,
       "features": [],
-      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -155,11 +154,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
-      "averageUserRatingForCurrentVersion": 4.20895,
-      "trackViewUrl": "https://apps.apple.com/us/app/govee-home/id1395696823?uo=4",
-      "trackContentRating": "4+",
-      "averageUserRating": 4.20895,
+      "releaseNotes": "1. Revamped widget styles and in-app interactions for a better look and smoother operation.\n2. A brand-new Palette Assistant is now available for more efficient color tuning.\n3. Optimized the light control page, covering Timer, Music Mode and Finger Sketch.\n4. Added layout placeholders during loading and labels for bottom navigation to deliver smoother loading experience and clearer UI.",
+      "averageUserRatingForCurrentVersion": 4.64342,
+      "averageUserRating": 4.64342,
       "trackCensoredName": "Govee Home",
       "languageCodesISO2A": [
         "AR",
@@ -176,35 +175,36 @@
         "ZH",
         "TR"
       ],
-      "fileSizeBytes": "639300608",
+      "fileSizeBytes": "817164288",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 11304,
-      "releaseNotes": "1.Supports more devices.\n2.Fixed some existing bugs.",
+      "userRatingCountForCurrentVersion": 35406,
+      "trackViewUrl": "https://apps.apple.com/us/app/govee-home/id1395696823?uo=4",
+      "trackContentRating": "4+",
+      "price": 0,
       "artistId": 1514739340,
       "artistName": "Shenzhen Intellirocks Tech Co. Ltd.",
       "genres": [
         "Utilities"
       ],
-      "price": 0,
+      "trackId": 1395696823,
+      "trackName": "Govee Home",
+      "minimumOsVersion": "15.0",
+      "bundleId": "com.ihoment.GoVeeSensor",
+      "releaseDate": "2018-07-27T01:58:32Z",
       "genreIds": [
         "6002"
       ],
-      "bundleId": "com.ihoment.GoVeeSensor",
-      "minimumOsVersion": "15.0",
-      "releaseDate": "2018-07-27T01:58:32Z",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "sellerName": "Shenzhen Intellirocks Tech Co. Ltd.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "trackId": 1395696823,
-      "trackName": "Govee Home",
-      "currentVersionReleaseDate": "2026-11-11T02:23:35Z",
-      "version": "7.7.20",
+      "currentVersionReleaseDate": "2026-12-02T02:10:13Z",
+      "version": "7.8.01",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Govee Home is an app to help you manage your smart devices.\n-Check the status of your device in real time\n-Connect new devices in seconds\n-Enjoy the artistry & magic of lighting effects\n-Get a first look at new tech and share your ideas\n-Fast and efficient customer service\n\n[HealthKit]\n-GoveeHome has integrated with HealthKit. You may choose to sync your weight, BMI and body fat percentage data to Apple Health.\n-GoveeHome does not obtain or retrieve any data from Apple Health.",
-      "userRatingCount": 11304,
+      "userRatingCount": 35406,
       "country": "USA"
     }
   ]

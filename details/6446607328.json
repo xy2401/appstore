@@ -2,20 +2,17 @@
   "resultCount": 1,
   "results": [
     {
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/11/73/f611738b-aa11-091c-719c-eac6da3a7511/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/04/d1/cc04d1e4-d904-636f-2d2c-d619c4d4c524/a5dbc7bc-e393-4c59-afc7-518669bdd9e4_1_about_smarthr.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/7d/17/417d17ed-64ad-f801-f7c5-8feea18872ec/e15f8321-4dbe-4cef-a3e3-f6e8079eadea_3_push_notification.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/27/08/09270874-e7d8-b657-a571-5b218d072c04/e851cdb8-8328-4411-aa24-1892f9d2734e_4_smartphone.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/09/6e/a2096ed0-6e09-50e1-4550-1c9dc1d40db6/2f685a85-51e7-4ece-b562-3d97f0b124e4_2_check_notification.png/392x696bb.png"
       ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/98/81/09988194-d475-f7a5-140d-1d156bf29fb7/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/98/81/09988194-d475-f7a5-140d-1d156bf29fb7/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/98/81/09988194-d475-f7a5-140d-1d156bf29fb7/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/smarthr-inc/id1369821600?uo=4",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -150,11 +147,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
-      "features": [],
-      "averageUserRatingForCurrentVersion": 4.20918,
-      "averageUserRating": 4.20918,
-      "trackCensoredName": "SmartHR（スマートエイチアール）",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/smarthr-inc/id1369821600?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/11/73/f611738b-aa11-091c-719c-eac6da3a7511/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/11/73/f611738b-aa11-091c-719c-eac6da3a7511/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/100x100bb.jpg",
       "languageCodesISO2A": [
         "EN",
         "ID",
@@ -165,12 +162,11 @@
         "ZH",
         "VI"
       ],
-      "fileSizeBytes": "7628800",
+      "fileSizeBytes": "7682048",
       "formattedPrice": "無料",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 38856,
-      "trackViewUrl": "https://apps.apple.com/jp/app/smarthr-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A2%E3%83%BC%E3%83%AB/id6446607328?uo=4",
+      "userRatingCountForCurrentVersion": 39238,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.20929,
       "artistId": 1369821600,
       "artistName": "SmartHR, Inc.",
       "genres": [
@@ -179,10 +175,10 @@
       ],
       "price": 0,
       "bundleId": "jp.co.smarthr.mobile",
-      "releaseDate": "2023-09-27T07:00:00Z",
+      "minimumOsVersion": "16.0",
       "trackId": 6446607328,
       "trackName": "SmartHR（スマートエイチアール）",
-      "currentVersionReleaseDate": "2026-11-16T01:52:44Z",
+      "releaseDate": "2023-09-27T07:00:00Z",
       "genreIds": [
         "6000",
         "6007"
@@ -190,14 +186,18 @@
       "primaryGenreName": "Business",
       "primaryGenreId": 6000,
       "sellerName": "SMARTHR, INC.",
-      "minimumOsVersion": "16.0",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "画面の上部の表示領域が小さい端末（iPhone Duo など）で、ログイン画面や画面ロックの案内画面の表示位置を調整しました。その他、軽微な変更を行いました。",
-      "version": "1.11.4",
+      "currentVersionReleaseDate": "2026-12-07T01:50:29Z",
+      "releaseNotes": "アプリをより安全にご利用いただくための改善と、軽微な不具合の修正を行いました。",
+      "version": "1.11.5",
       "wrapperType": "software",
       "currency": "JPY",
-      "description": "クラウド型人事労務ソフト「SmartHR」のスマートフォン向けアプリです。人事労務に関わる会社からの連絡をプッシュ通知で受け取れ、SmartHRのさまざまな操作をスマートフォンアプリ上で完結できます。\nご自身の情報変更に伴う会社への申請や、給与明細の確認、人事労務に関わる必要書類のチェックなど、SmartHRでできることがいつでもどこでも行なえます。",
-      "userRatingCount": 38856,
+      "description": "人と組織のためのバックオフィスシステム「SmartHR」のスマートフォン向けアプリです。人事・労務・情シスに関わる会社からの連絡をプッシュ通知で受け取れ、SmartHRのさまざまな操作をスマートフォンアプリ上で完結できます。\n\nご自身の情報変更に伴う会社への申請や、給与明細の確認、人事・労務に関わる必要書類のチェックなど、「SmartHR」でできることがスマホからいつでもどこでも行なえます。",
+      "averageUserRating": 4.20929,
+      "contentAdvisoryRating": "4+",
+      "trackCensoredName": "SmartHR（スマートエイチアール）",
+      "trackViewUrl": "https://apps.apple.com/jp/app/smarthr-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%82%A8%E3%82%A4%E3%83%81%E3%82%A2%E3%83%BC%E3%83%AB/id6446607328?uo=4",
+      "userRatingCount": 39238,
       "country": "JPN"
     }
   ]

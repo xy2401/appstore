@@ -3,8 +3,6 @@
   "results": [
     {
       "isGameCenterEnabled": false,
-      "advisories": [],
-      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/9e/92/169e92a2-ed92-16b7-89a3-1f6593514f33/iOS_Phones__6.9-01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/66/2a/5b/662a5bd5-1a1f-3037-78cd-bb5605fdb161/iOS_Phones__6.9-02.png/320x480bb.jpg",
@@ -21,6 +19,11 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/01/d5/cd01d591-2480-c7c3-05d3-e2a6f3fd4b75/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cd/01/d5/cd01d591-2480-c7c3-05d3-e2a6f3fd4b75/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/de/developer/andre-kosak/id1420499674?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [],
+      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -155,36 +158,7 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "currentVersionReleaseDate": "2026-02-11T03:03:33Z",
       "releaseNotes": "Zusätzliche App-Sprachen hinzugefügt: Deutsch, Französisch, Spanisch, Ukrainisch. Wir sind jetzt eine mehrsprachige Familie!",
-      "bundleId": "com.ikosak.PersoPhoto",
-      "genres": [
-        "Foto und Video",
-        "Dienst­programme"
-      ],
-      "artistId": 1420499674,
-      "artistName": "Andre Kosak",
-      "trackName": "PersoPhoto",
-      "trackId": 1420499675,
-      "price": 0.99,
-      "releaseDate": "2018-08-06T22:41:34Z",
-      "minimumOsVersion": "15.1",
-      "genreIds": [
-        "6008",
-        "6002"
-      ],
-      "primaryGenreName": "Photo & Video",
-      "primaryGenreId": 6008,
-      "sellerName": "Andre Kosak",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "2.0.1",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Keine Lust in ein Fotostudio zu gehen und viel Geld auszugeben? Erstelle dir doch selbst ein Passbild in 5 Minuten!\n\nIn drei Schritten biometrische Passfotos für Personalausweis, Reisepass, Führerschein, Bewerbungen oder elektronische Gesundheitskarte erstellen:\n1. Foto importieren oder Kamera verwenden.\n2. Zuschneiden nach dem Muster.\n3. Generierten Collage mitnehmen und auf dem 10x15cm Papier ausdrucken. (ca 0,20€ pro Abzug bei DM)\n\nPro ein Fotoabzug erhalten Sie 4 Bilder 3,5x4,5cm zum selbst ausschneiden. Natürlich entsprechen die Bilder den offiziellen deutschen Vorgaben für biometrische Passbilder. Wenn alles gut geklappt hat, geeignet das Foto Personalausweis, Reisepass & Co.\n\nDatenschutzhinweis: Ihre Fotos bleiben in Ihrem Handy und werden nicht ins Netz übermittelt.",
-      "averageUserRatingForCurrentVersion": 3.46789,
       "averageUserRating": 3.46789,
       "trackCensoredName": "PersoPhoto",
       "languageCodesISO2A": [
@@ -201,6 +175,32 @@
       "userRatingCountForCurrentVersion": 218,
       "trackViewUrl": "https://apps.apple.com/de/app/persophoto/id1420499675?uo=4",
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 3.46789,
+      "genres": [
+        "Foto und Video",
+        "Dienst­programme"
+      ],
+      "price": 0.99,
+      "bundleId": "com.ikosak.PersoPhoto",
+      "releaseDate": "2018-08-06T22:41:34Z",
+      "minimumOsVersion": "15.1",
+      "genreIds": [
+        "6008",
+        "6002"
+      ],
+      "primaryGenreName": "Photo & Video",
+      "primaryGenreId": 6008,
+      "sellerName": "Andre Kosak",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-02-11T03:03:33Z",
+      "version": "2.0.1",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Keine Lust in ein Fotostudio zu gehen und viel Geld auszugeben? Erstelle dir doch selbst ein Passbild in 5 Minuten!\n\nIn drei Schritten biometrische Passfotos für Personalausweis, Reisepass, Führerschein, Bewerbungen oder elektronische Gesundheitskarte erstellen:\n1. Foto importieren oder Kamera verwenden.\n2. Zuschneiden nach dem Muster.\n3. Generierten Collage mitnehmen und auf dem 10x15cm Papier ausdrucken. (ca 0,20€ pro Abzug bei DM)\n\nPro ein Fotoabzug erhalten Sie 4 Bilder 3,5x4,5cm zum selbst ausschneiden. Natürlich entsprechen die Bilder den offiziellen deutschen Vorgaben für biometrische Passbilder. Wenn alles gut geklappt hat, geeignet das Foto Personalausweis, Reisepass & Co.\n\nDatenschutzhinweis: Ihre Fotos bleiben in Ihrem Handy und werden nicht ins Netz übermittelt.",
+      "trackId": 1420499675,
+      "trackName": "PersoPhoto",
+      "artistId": 1420499674,
+      "artistName": "Andre Kosak",
       "userRatingCount": 218,
       "country": "DEU"
     }

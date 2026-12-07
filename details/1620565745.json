@@ -3,6 +3,9 @@
   "results": [
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -141,9 +144,6 @@
         "Frequent/Intense Medical/Treatment Information"
       ],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/6c/75/896c756e-06d3-8b40-fc9d-688f792861c2/Simulator_Screenshot_-_iPhone_16_Plus_-_2025-12-04_at_14.30.51.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/de/72/3ede7284-83ea-c9ca-b472-fc596088da4e/Simulator_Screenshot_-_iPhone_16_Plus_-_2025-12-04_at_14.31.05.png/320x480bb.jpg",
@@ -161,36 +161,38 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/4e/71/a04e71fa-78cf-3a39-5d54-eba924bc839e/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a0/4e/71/a04e71fa-78cf-3a39-5d54-eba924bc839e/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/keaton-benning-llc/id1692217678?uo=4",
+      "artistId": 1692217678,
+      "artistName": "Keaton Benning, LLC",
       "genres": [
         "Medical",
         "Education"
       ],
-      "artistId": 1692217678,
-      "artistName": "Keaton Benning, LLC",
-      "trackId": 1620565745,
-      "trackName": "Nject",
-      "minimumOsVersion": "15.1",
+      "price": 4.99,
+      "bundleId": "com.medspanetwork.Nject",
+      "releaseNotes": "-- new Training content",
       "genreIds": [
         "6020",
         "6017"
       ],
+      "currentVersionReleaseDate": "2026-01-13T09:11:56Z",
+      "minimumOsVersion": "15.1",
+      "trackId": 1620565745,
+      "trackName": "Nject",
+      "releaseDate": "2022-04-26T07:00:00Z",
       "primaryGenreName": "Medical",
       "primaryGenreId": 6020,
       "sellerName": "Keaton Benning, LLC",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-01-13T09:11:56Z",
-      "releaseNotes": "-- new Training content",
       "version": "6.0.0",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Nject is a one stop shop for all your Aesthetics needs like: Dilution Calculators, Partnerships, Live Forum with experts, Vascular Occlusion help, and more...",
-      "bundleId": "com.medspanetwork.Nject",
+      "sellerUrl": "https://www.studioxdesigns.com/",
       "averageUserRating": 3.96825,
       "trackCensoredName": "Nject",
       "languageCodesISO2A": [
         "EN"
       ],
-      "sellerUrl": "https://www.studioxdesigns.com/",
       "fileSizeBytes": "71651328",
       "formattedPrice": "$4.99",
       "contentAdvisoryRating": "17+",
@@ -198,8 +200,6 @@
       "trackViewUrl": "https://apps.apple.com/us/app/nject/id1620565745?uo=4",
       "trackContentRating": "17+",
       "averageUserRatingForCurrentVersion": 3.96825,
-      "releaseDate": "2022-04-26T07:00:00Z",
-      "price": 4.99,
       "userRatingCount": 126,
       "country": "USA"
     }

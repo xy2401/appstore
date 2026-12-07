@@ -191,6 +191,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -352,36 +355,32 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/0c/c3/040cc30d-643a-910b-cd45-9202c901c473/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/0c/c3/040cc30d-643a-910b-cd45-9202c901c473/AppIcon-prod-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/flash-co-ltd/id1770505331?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
-      "trackId": 6723876042,
-      "trackName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
+      "currentVersionReleaseDate": "2026-12-01T03:01:25Z",
+      "releaseNotes": "いつもミリオンをご利用いただきありがとうございます。\n\n【今回のアップデート】\n・新しいアニメとドラマが追加されました。\n・軽微な不具合の修正とパフォーマンスの改善をしました。",
       "artistId": 1770505331,
+      "artistName": "FLASH Co., Ltd.",
       "genres": [
         "エンターテインメント"
       ],
-      "artistName": "FLASH Co., Ltd.",
       "price": 0,
-      "currentVersionReleaseDate": "2026-12-01T03:01:25Z",
+      "releaseDate": "2024-11-18T08:00:00Z",
+      "trackId": 6723876042,
+      "trackName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
+      "minimumOsVersion": "16.0",
+      "sellerName": "FLASH Co., Ltd.",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
       "genreIds": [
         "6016"
       ],
-      "releaseDate": "2024-11-18T08:00:00Z",
-      "minimumOsVersion": "16.0",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
-      "sellerName": "FLASH Co., Ltd.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "いつもミリオンをご利用いただきありがとうございます。\n\n【今回のアップデート】\n・新しいアニメとドラマが追加されました。\n・軽微な不具合の修正とパフォーマンスの改善をしました。",
       "version": "0.2.4",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "１話ごとにハラハラ楽しめる縦型ショートドラマアプリ\nミリオンに掲載されているドラマは１話2分以内で視聴可能です。\n電車に乗っている時間や、ちょっとした待ち時間など、隙間時間でも満足できるコンテンツを取り揃えています。\n恋愛、コメディ、ミステリー、ホラーなど、他では見られないオリジナル作品を配信中！",
-      "bundleId": "com.flash.flashdramaApp",
-      "averageUserRating": 4.3529,
-      "averageUserRatingForCurrentVersion": 4.3529,
       "sellerUrl": "https://flashinc.jp/",
+      "averageUserRatingForCurrentVersion": 4.35142,
+      "averageUserRating": 4.35142,
       "trackCensoredName": "ミリオン-ショートドラマ見放題人気ドラマアプリMillion",
       "languageCodesISO2A": [
         "EN",
@@ -390,10 +389,11 @@
       "fileSizeBytes": "101873664",
       "formattedPrice": "無料",
       "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 7529,
+      "userRatingCountForCurrentVersion": 7558,
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%83%9F%E3%83%AA%E3%82%AA%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%9E%E8%A6%8B%E6%94%BE%E9%A1%8C%E4%BA%BA%E6%B0%97%E3%83%89%E3%83%A9%E3%83%9E%E3%82%A2%E3%83%97%E3%83%AAmillion/id6723876042?uo=4",
       "trackContentRating": "12+",
-      "userRatingCount": 7529,
+      "bundleId": "com.flash.flashdramaApp",
+      "userRatingCount": 7558,
       "country": "JPN"
     }
   ]

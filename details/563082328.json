@@ -186,6 +186,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -322,9 +325,6 @@
       ],
       "advisories": [],
       "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/39/6d/95396d29-d636-39ae-84c0-08a4a3e91850/Marketing-01-Retirement-at-a-Glance-1206x2622.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/40/f6/1940f63f-e4b9-7a6f-6bb1-9cce9330c0af/Marketing-02-Compare-Scenarios-1206x2622.png/320x480bb.jpg",
@@ -349,31 +349,33 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/c6/b5/2bc6b5aa-5096-583f-f356-042f955cd21b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/c6/b5/2bc6b5aa-5096-583f-f356-042f955cd21b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/lynnfield-llc/id563082511?uo=4",
+      "artistId": 563082511,
+      "artistName": "LYNNFIELD LLC",
       "genres": [
         "Finance",
         "Reference"
       ],
-      "artistId": 563082511,
-      "artistName": "LYNNFIELD LLC",
-      "trackId": 563082328,
-      "trackName": "Military Retirement",
-      "minimumOsVersion": "16.0",
+      "price": 5.99,
+      "bundleId": "com.LynnField.MilitaryRetire",
+      "releaseNotes": "• 2027 VA disability rates\n• Refined user interface\n• Support for Extraordinary Heroism for enlisted members\n• Bug fixes",
       "genreIds": [
         "6015",
         "6006"
       ],
+      "currentVersionReleaseDate": "2026-11-30T14:19:40Z",
+      "minimumOsVersion": "16.0",
+      "trackId": 563082328,
+      "trackName": "Military Retirement",
+      "releaseDate": "2012-09-26T02:26:31Z",
       "primaryGenreName": "Finance",
       "primaryGenreId": 6015,
       "sellerName": "LYNNFIELD LLC",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-30T14:19:40Z",
-      "releaseNotes": "• 2027 VA disability rates\n• Refined user interface\n• Support for Extraordinary Heroism for enlisted members\n• Bug fixes",
       "version": "2026.14",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Military Retirement is a stand alone application intended to assist military personnel from all branches of military service by informing them of their benefits upon retirement from military service. Military Retirement gives assistance by calculating an estimation of retirement pay based on the data you enter. This data is secure and does not leave your device and is not tracked in any way. Military Retirement incorporates highly detailed algorithms to calculate your retirement pay to the highest level of accuracy possible. Compare multiple scenario options to determine which retirement option is best for you. \n\nNo login required. No personally identifying information to enter. No demographic tracking of who you are. No spam.\n\nMilitary Retirement works for Active Duty and Reserve/Guard for the following types of retirement plans: Final Pay, High-3, BRS, and CSB/REDUX personnel. \n\nSpecifically, Military Retirement will calculate\n• RETIREMENT PAY : Based on Rank, Years and Months of Service, and Date of Retirement. Also works for time in rank of less than 3 years.\n• SURVIVOR BENEFIT PLAN : Benefit and Premium\n• TRICARE MEDICAL INSURANCE : Options and Premium\n• DISABILITY PAY : Based on disability rating\n• VETERANS GROUP LIFE INSURANCE : Coverage and Premium\n• FEDERAL TAXES : Based on filing status\n\n** Note **\nInformation provided by Military Retirement should be used for educational and initial informative purposes only. Should not be used to plan retirement budget, as actual financial figures may slightly differ.\nMilitary Retirement supports retirement dates from 2012 onwards.\n\nLynnfield LLC is disabled-veteran owned.",
-      "bundleId": "com.LynnField.MilitaryRetire",
-      "averageUserRating": 4.85193,
+      "averageUserRating": 4.85147,
       "trackCensoredName": "Military Retirement",
       "languageCodesISO2A": [
         "EN"
@@ -381,13 +383,11 @@
       "fileSizeBytes": "19494912",
       "formattedPrice": "$5.99",
       "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 13973,
+      "userRatingCountForCurrentVersion": 14005,
       "trackViewUrl": "https://apps.apple.com/us/app/military-retirement/id563082328?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.85193,
-      "releaseDate": "2012-09-26T02:26:31Z",
-      "price": 5.99,
-      "userRatingCount": 13973,
+      "averageUserRatingForCurrentVersion": 4.85147,
+      "userRatingCount": 14005,
       "country": "USA"
     }
   ]

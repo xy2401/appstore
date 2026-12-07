@@ -204,9 +204,6 @@
       "userRatingCount": 14824
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/bc/a5/74bca560-84fd-e556-a806-3087a20a5868/d7ca487a-57a5-48e5-a1dd-6e96ea957df1_12343_DVSA_iPhone_5.5_inch_1242x2208_TTK_App_Store_images_01.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/1e/68/c41e68f9-b40e-d5ec-e2d4-decbc814ad3e/cfc7b785-5746-4ddc-a686-311c6a944948_12343_DVSA_iPhone_5.5_inch_1242x2208_TTK_App_Store_images_02.png/392x696bb.png",
@@ -230,7 +227,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/a6/9b66a692-cb36-5250-b040-db5823b097e5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -365,37 +364,31 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/tso-the-stationery-office/id463289102?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/a6/9b66a692-cb36-5250-b040-db5823b097e5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/66/a6/9b66a692-cb36-5250-b040-db5823b097e5/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.52436,
       "sellerUrl": "https://www.safedrivingforlife.info/",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "1237028864",
       "formattedPrice": "£5.49",
-      "userRatingCountForCurrentVersion": 15905,
+      "userRatingCountForCurrentVersion": 15957,
       "trackContentRating": "4+",
+      "releaseNotes": "LATEST UPDATES\n• New revision questions for car and motorcycle theory tests\n• Updated study content for cars and motorcycles\n• New visual media clips for motorcyclists",
+      "averageUserRatingForCurrentVersion": 4.52566,
+      "bundleId": "com.tso.cartheorytestkit",
       "artistId": 463289102,
       "artistName": "TSO (The Stationery Office)",
       "price": 5.49,
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "genreIds": [
-        "6017",
-        "6006"
-      ],
-      "sellerName": "The Stationery Office Limited",
-      "bundleId": "com.tso.cartheorytestkit",
-      "releaseDate": "2011-09-20T10:03:39Z",
       "trackId": 463295925,
       "trackName": "Official DVSA Theory Test Kit",
-      "minimumOsVersion": "15.0",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2011-09-20T10:03:39Z",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "currentVersionReleaseDate": "2026-08-18T11:01:13Z",
-      "releaseNotes": "LATEST UPDATES\n• New revision questions for car and motorcycle theory tests\n• Updated study content for cars and motorcycles\n• New visual media clips for motorcyclists",
       "version": "6.14.4",
       "wrapperType": "software",
       "currency": "GBP",
@@ -403,12 +396,19 @@
       "trackCensoredName": "Official DVSA Theory Test Kit",
       "trackViewUrl": "https://apps.apple.com/gb/app/official-dvsa-theory-test-kit/id463295925?uo=4",
       "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.52436,
+      "averageUserRating": 4.52566,
       "genres": [
         "Education",
         "Reference"
       ],
-      "userRatingCount": 15905,
+      "sellerName": "The Stationery Office Limited",
+      "genreIds": [
+        "6017",
+        "6006"
+      ],
+      "minimumOsVersion": "15.0",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "userRatingCount": 15956,
       "country": "GBR"
     }
   ]

@@ -205,9 +205,6 @@
       "userRatingCount": 1674
     },
     {
-      "features": [
-        "iosUniversal"
-      ],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/5d/14/e7/5d14e794-f9b7-6966-d01a-a5405dd30d78/pr_source.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/99/7c/50/997c50fb-dc98-cf8a-5185-95a50d519b96/pr_source.jpg/392x696bb.jpg",
@@ -235,7 +232,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/d4/21/38d42162-75a9-1360-6b8e-3a006ba7fc5a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -370,11 +369,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/natalie-peall/id1114320456?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/d4/21/38d42162-75a9-1360-6b8e-3a006ba7fc5a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/d4/21/38d42162-75a9-1360-6b8e-3a006ba7fc5a/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.62662,
       "languageCodesISO2A": [
         "EN"
       ],
@@ -382,23 +381,18 @@
       "formattedPrice": "£5.99",
       "userRatingCountForCurrentVersion": 1682,
       "trackContentRating": "4+",
+      "releaseNotes": "Performance improvements and bug fixes.",
+      "averageUserRatingForCurrentVersion": 4.62662,
+      "bundleId": "com.natalie.babyled",
       "artistId": 1114320456,
       "artistName": "Natalie Peall",
       "price": 5.99,
-      "primaryGenreName": "Lifestyle",
-      "primaryGenreId": 6012,
-      "genreIds": [
-        "6012"
-      ],
-      "sellerName": "Natalie Peall",
-      "bundleId": "com.natalie.babyled",
-      "releaseDate": "2016-05-17T14:42:58Z",
       "trackId": 1114320457,
       "trackName": "Baby Led Weaning Recipes",
-      "minimumOsVersion": "11.0",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2016-05-17T14:42:58Z",
+      "primaryGenreName": "Lifestyle",
+      "primaryGenreId": 6012,
       "currentVersionReleaseDate": "2026-01-25T20:50:42Z",
-      "releaseNotes": "Performance improvements and bug fixes.",
       "version": "2.3.6",
       "wrapperType": "software",
       "currency": "GBP",
@@ -410,6 +404,12 @@
       "genres": [
         "Lifestyle"
       ],
+      "sellerName": "Natalie Peall",
+      "genreIds": [
+        "6012"
+      ],
+      "minimumOsVersion": "11.0",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 1682,
       "country": "GBR"
     }

@@ -183,7 +183,6 @@
       "userRatingCount": 2
     },
     {
-      "features": [],
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/a9/c7/afa9c770-12c7-9ff0-8e1c-427773f45e21/Simulator_Screenshot_-_Screenshots_-_2026-06-22_at_10.46.29.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/a2/28/62a2283e-1136-83e8-3554-9a308b6448c3/Simulator_Screenshot_-_Screenshots_-_2026-06-22_at_10.46.34.png/320x480bb.jpg",
@@ -197,7 +196,7 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/43/21/834321d4-398e-b923-61a7-60c5b092211e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -332,11 +331,11 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/gb/developer/wild-in-art-ltd/id1239381198?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/43/21/834321d4-398e-b923-61a7-60c5b092211e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/43/21/834321d4-398e-b923-61a7-60c5b092211e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 3,
       "sellerUrl": "https://talesonthetyne.co.uk/",
       "languageCodesISO2A": [
         "EN"
@@ -345,22 +344,16 @@
       "formattedPrice": "£1.99",
       "userRatingCountForCurrentVersion": 4,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 3,
+      "bundleId": "com.wildinart.talesonthetyne",
       "artistId": 1239381198,
       "artistName": "Wild In Art Ltd.",
       "price": 1.99,
-      "primaryGenreName": "Graphics & Design",
-      "primaryGenreId": 6027,
-      "genreIds": [
-        "6027",
-        "6010"
-      ],
-      "sellerName": "Wild in Art Limited",
-      "bundleId": "com.wildinart.talesonthetyne",
-      "releaseDate": "2026-07-13T07:00:00Z",
       "trackId": 6774624118,
       "trackName": "Tales on the Tyne",
-      "minimumOsVersion": "15.1",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2026-07-13T07:00:00Z",
+      "primaryGenreName": "Graphics & Design",
+      "primaryGenreId": 6027,
       "currentVersionReleaseDate": "2026-07-13T13:12:38Z",
       "version": "1.0",
       "wrapperType": "software",
@@ -374,6 +367,13 @@
         "Graphics & Design",
         "Navigation"
       ],
+      "sellerName": "Wild in Art Limited",
+      "genreIds": [
+        "6027",
+        "6010"
+      ],
+      "minimumOsVersion": "15.1",
+      "isVppDeviceBasedLicensingEnabled": true,
       "userRatingCount": 4,
       "country": "GBR"
     }

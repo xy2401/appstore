@@ -193,6 +193,9 @@
     },
     {
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -344,36 +347,32 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/44/1f/90441f4d-abef-7d27-e70f-fdb9bc54d621/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/44/1f/90441f4d-abef-7d27-e70f-fdb9bc54d621/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/jp/developer/%E3%83%A2%E3%83%81%E3%83%99%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE/id1459352353?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
-      "trackId": 1459352354,
-      "trackName": "BLEND",
+      "currentVersionReleaseDate": "2026-11-30T21:01:45Z",
+      "releaseNotes": "動作の改善を行いました",
       "artistId": 1459352353,
+      "artistName": "モチベーションワークス株式会社",
       "genres": [
         "教育"
       ],
-      "artistName": "モチベーションワークス株式会社",
       "price": 0,
-      "currentVersionReleaseDate": "2026-11-30T21:01:45Z",
+      "releaseDate": "2019-11-23T08:00:00Z",
+      "trackId": 1459352354,
+      "trackName": "BLEND",
+      "minimumOsVersion": "15",
+      "sellerName": "Motivation Works Inc.",
+      "primaryGenreName": "Education",
+      "primaryGenreId": 6017,
       "genreIds": [
         "6017"
       ],
-      "releaseDate": "2019-11-23T08:00:00Z",
-      "minimumOsVersion": "15",
-      "primaryGenreName": "Education",
-      "primaryGenreId": 6017,
-      "sellerName": "Motivation Works Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "動作の改善を行いました",
       "version": "1.2.37",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "学校からの連絡確認や、欠席や遅刻連絡の送信、\n出欠や成績の確認が可能です。\n※学校から配布されたアカウントを用いてご利用ください。",
-      "bundleId": "school.blend",
-      "averageUserRating": 1.90722,
-      "averageUserRatingForCurrentVersion": 1.90722,
       "sellerUrl": "https://blend.school",
+      "averageUserRatingForCurrentVersion": 1.8866,
+      "averageUserRating": 1.8866,
       "trackCensoredName": "BLEND",
       "languageCodesISO2A": [
         "EN"
@@ -384,6 +383,7 @@
       "userRatingCountForCurrentVersion": 194,
       "trackViewUrl": "https://apps.apple.com/jp/app/blend/id1459352354?uo=4",
       "trackContentRating": "4+",
+      "bundleId": "school.blend",
       "userRatingCount": 194,
       "country": "JPN"
     }

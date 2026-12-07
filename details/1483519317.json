@@ -225,6 +225,17 @@
       "userRatingCount": 23
     },
     {
+      "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
+      "advisories": [
+        "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及"
+      ],
+      "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/jp/developer/adrien-gardes/id1519413058?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/b5/fe/8eb5fea5-af9a-cf1c-1b83-50aab3692c0e/01.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/8f/63/bd8f63c8-9c9d-4fff-541e-a8a5aa49def5/02.jpg/320x480bb.jpg",
@@ -251,10 +262,6 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
-      "advisories": [
-        "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -389,43 +396,22 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
-      ],
-      "artistViewUrl": "https://apps.apple.com/jp/developer/adrien-gardes/id1519413058?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 0,
-      "sellerUrl": "https://wikifarmsaustralia.com",
-      "languageCodesISO2A": [
-        "EN"
-      ],
-      "fileSizeBytes": "68873216",
-      "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 0,
-      "trackContentRating": "12+",
       "releaseNotes": "• 2027年3月1日からビザのルールが変わります。「日数」画面のカードで、2027年2月28日までに88日を終えて申請も提出するようお知らせします\n• 位置がおおよその農場は点線の輪で表示。タップするとエリアが見られます\n• 給与明細を追加するときに住所の候補を表示\n• 雇用主の電話番号やメールを共有して、次のバックパッカーを助けよう\n• 設定画面をシンプルに\n• 細かな修正",
+      "price": 0,
+      "minimumOsVersion": "16.4",
+      "trackId": 1483519317,
+      "trackName": "WikiFarms Australia",
       "artistId": 1519413058,
       "artistName": "Adrien Gardes",
-      "genres": [
-        "ナビゲーション",
-        "旅行"
-      ],
-      "bundleId": "com.adrien.wikifarms",
-      "primaryGenreName": "Navigation",
-      "primaryGenreId": 6010,
-      "isVppDeviceBasedLicensingEnabled": true,
       "genreIds": [
         "6010",
         "6003"
       ],
-      "sellerName": "Adrien Gardes",
-      "minimumOsVersion": "16.4",
-      "trackId": 1483519317,
-      "trackName": "WikiFarms Australia",
-      "currentVersionReleaseDate": "2026-11-17T22:14:43Z",
       "releaseDate": "2019-11-06T08:00:00Z",
+      "primaryGenreName": "Navigation",
+      "primaryGenreId": 6010,
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-11-17T22:14:43Z",
       "version": "2.0.2",
       "wrapperType": "software",
       "currency": "JPY",
@@ -434,12 +420,31 @@
       "trackViewUrl": "https://apps.apple.com/jp/app/wikifarms-australia/id1483519317?uo=4",
       "contentAdvisoryRating": "12+",
       "averageUserRating": 0,
-      "price": 0,
+      "languageCodesISO2A": [
+        "EN"
+      ],
+      "fileSizeBytes": "68873216",
+      "formattedPrice": "無料",
+      "trackContentRating": "12+",
+      "sellerUrl": "https://wikifarmsaustralia.com",
+      "userRatingCountForCurrentVersion": 0,
+      "averageUserRatingForCurrentVersion": 0,
+      "sellerName": "Adrien Gardes",
+      "bundleId": "com.adrien.wikifarms",
+      "genres": [
+        "ナビゲーション",
+        "旅行"
+      ],
       "userRatingCount": 0,
       "country": "JPN"
     },
     {
       "isGameCenterEnabled": false,
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artistViewUrl": "https://apps.apple.com/fr/developer/adrien-gardes/id1519413058?uo=4",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -578,6 +583,18 @@
         "Scènes rares/modérées de consommation ou de référence à l’alcool, au tabac ou à la drogue"
       ],
       "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/a5/a1/31a5a1c2-d289-0468-e3be-e583882f3825/01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/68/55/2068556d-35b0-e2de-0185-3a3ebabc6169/02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/7a/f1/8a7af184-4036-b6b5-d08e-05a77c3d42e1/03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/fc/48/40fc4863-0fa9-e04a-e8a5-06aa33428aae/04.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/98/7d/db987d0b-3a3b-bcf0-a326-17acecb3e003/05.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/42/f3/aa42f366-2a92-0794-ac4e-bf817d97bb63/06.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/b1/f1/acb1f1a1-00c0-e1a9-3383-2a8fed44fa08/07.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/6f/39/c06f3934-fafa-4d4e-dd23-e82e22d81878/08.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/83/89/7e838955-5b91-0fc4-1136-a5a4a42e50c3/09.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/cf/f4/1acff476-6ba4-f905-a696-324565bd22df/10.jpg/320x480bb.jpg"
+      ],
       "ipadScreenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/bf/84/46bf84ef-1edd-22f7-9ecf-4bf026a9550a/01.jpg/360x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/8c/18/cf8c18dd-79d9-b70c-b1b8-c59b143d5680/02.jpg/360x480bb.jpg",
@@ -591,38 +608,26 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/8c/20/558c2025-3304-95f2-f62c-ca026a62e039/10.jpg/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/43/7d/ec437db8-90ef-137b-51e3-47045df36e33/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/adrien-gardes/id1519413058?uo=4",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/a5/a1/31a5a1c2-d289-0468-e3be-e583882f3825/01.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/68/55/2068556d-35b0-e2de-0185-3a3ebabc6169/02.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/7a/f1/8a7af184-4036-b6b5-d08e-05a77c3d42e1/03.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/fc/48/40fc4863-0fa9-e04a-e8a5-06aa33428aae/04.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/98/7d/db987d0b-3a3b-bcf0-a326-17acecb3e003/05.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/42/f3/aa42f366-2a92-0794-ac4e-bf817d97bb63/06.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/b1/f1/acb1f1a1-00c0-e1a9-3383-2a8fed44fa08/07.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/6f/39/c06f3934-fafa-4d4e-dd23-e82e22d81878/08.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/83/89/7e838955-5b91-0fc4-1136-a5a4a42e50c3/09.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/cf/f4/1acff476-6ba4-f905-a696-324565bd22df/10.jpg/320x480bb.jpg"
-      ],
-      "features": [
-        "iosUniversal"
-      ],
-      "releaseNotes": "• Les règles du visa changent le 1er mars 2027 : un encadré dans Mes jours te rappelle de finir tes 88 jours ET de déposer ta demande avant le 28 février 2027\n• Fermes à position approximative : anneau en pointillés, touche-en une pour voir sa zone\n• Suggestions d'adresse pour tes fiches de paie\n• Partage le téléphone ou l'e-mail d'un employeur pour aider les suivants\n• Réglages repensés, plus simples\n• Petites corrections",
+      "trackViewUrl": "https://apps.apple.com/fr/app/wikifarms-australia/id1483519317?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRating": 5,
+      "artistId": 1519413058,
+      "artistName": "Adrien Gardes",
       "genres": [
         "Navigation",
         "Voyages"
       ],
-      "releaseDate": "2019-11-06T08:00:00Z",
-      "trackId": 1483519317,
-      "trackName": "WikiFarms Australia",
+      "bundleId": "com.adrien.wikifarms",
       "minimumOsVersion": "16.4",
       "genreIds": [
         "6010",
         "6003"
       ],
+      "trackId": 1483519317,
+      "trackName": "WikiFarms Australia",
+      "releaseNotes": "• Les règles du visa changent le 1er mars 2027 : un encadré dans Mes jours te rappelle de finir tes 88 jours ET de déposer ta demande avant le 28 février 2027\n• Fermes à position approximative : anneau en pointillés, touche-en une pour voir sa zone\n• Suggestions d'adresse pour tes fiches de paie\n• Partage le téléphone ou l'e-mail d'un employeur pour aider les suivants\n• Réglages repensés, plus simples\n• Petites corrections",
       "primaryGenreName": "Navigation",
       "primaryGenreId": 6010,
       "sellerName": "Adrien Gardes",
@@ -632,23 +637,18 @@
       "wrapperType": "software",
       "currency": "EUR",
       "description": "WikiFarms Australia : la carte du travail en ferme, faite par des backpackers\n\nVous cherchez un job en ferme pendant votre PVT, ou vous visez vos 88 jours pour le second visa ? WikiFarms Australia réunit sur une seule carte plus de 3 500 fermes, working hostels et agences, à contacter directement.\n\nTROUVER DU TRAVAIL EN FERME\n• Toutes les fermes sur la carte de l'Australie, avec ce qu'elles cultivent et les mois où elles embauchent\n• Filtres par culture et par saison, et « éligibles seulement » pour ne voir que les lieux qui comptent pour votre visa 417 ou 462\n• Appel, e-mail ou itinéraire depuis la fiche, avec l'heure locale pour ne pas appeler à l'aube\n• La tournée : plusieurs fermes en un seul trajet, sans revenir sur vos pas\n• Cartes hors ligne : téléchargez votre région et gardez tous les numéros, même sans réseau dans le bush\n• Avis et pouces des autres backpackers\n• Une ferme manque ? Ajoutez-la en quelques touches\n\nCOMPTER VOS JOURS\n• Ajoutez vos fiches de paie en photo, en PDF ou à la main : l'app compte vos 88 ou 179 jours selon les règles officielles\n• Le compte à rebours de votre visa, et le parcours de Kev : quelles régions viser, de saison en saison, pour finir avant la fin de votre visa\n• Un dossier visa avec vos fiches prêtes, et une estimation de la super à récupérer en partant\n\nTRAVAILLER EN SÉCURITÉ, ÊTRE BIEN PAYÉ\n• Vérifier ma paie : votre taux horaire ou à la pièce est-il légal ? D'après les minimums officiels de Fair Work\n• Signaux d'alerte : ce qu'il faut surveiller avant d'accepter un job, et qui appeler en cas de souci\n• Vérificateur de codes postaux pour les visas 417 et 462\n\nET UN PEU DE FUN\nDes badges, un tampon par région dans votre passeport, un carnet d'argot avec Kev le perroquet… et une fenêtre cachée pleine de Big Things australiens, si vous trouvez Wally.\n\nBON À SAVOIR\n• Les noms, les contacts, le zoom complet et les cartes hors ligne viennent avec l'accès à la carte : un seul achat, sans abonnement. Vous aviez déjà acheté WikiFarms ? Votre accès revient.\n• Le compte (Apple ou Google) est facultatif : il garde votre carnet si vous changez de téléphone.\n• WikiFarms est un annuaire de contacts, pas un site d'offres d'emploi. Nous ne pouvons pas garantir qu'une ferme embauche ou réponde. D'expérience, appeler ou passer sur place marche mieux qu'un seul e-mail : beaucoup de fermes recrutent à la dernière minute en saison.\n• Les contacts sont vérifiés régulièrement, et vous pouvez signaler celui qui ne marche plus.\n\nQUI SOMMES-NOUS\nDes backpackers, comme vous. Quand nous cherchions du travail en ferme pour notre propre second visa, nous avons eu du mal à trouver des informations fiables : nous avons créé l'outil qui nous manquait. Nous sommes une toute petite équipe et chaque achat nous aide à améliorer l'app.\n\nUne question ? info.wikifarms@gmail.com",
-      "sellerUrl": "https://wikifarmsaustralia.com",
+      "userRatingCountForCurrentVersion": 2,
+      "trackContentRating": "12+",
       "averageUserRatingForCurrentVersion": 5,
-      "averageUserRating": 5,
       "trackCensoredName": "WikiFarms Australia",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "68873216",
       "formattedPrice": "Gratuit",
-      "contentAdvisoryRating": "12+",
-      "trackViewUrl": "https://apps.apple.com/fr/app/wikifarms-australia/id1483519317?uo=4",
-      "trackContentRating": "12+",
-      "userRatingCountForCurrentVersion": 2,
-      "bundleId": "com.adrien.wikifarms",
+      "sellerUrl": "https://wikifarmsaustralia.com",
+      "releaseDate": "2019-11-06T08:00:00Z",
       "price": 0,
-      "artistId": 1519413058,
-      "artistName": "Adrien Gardes",
       "userRatingCount": 2,
       "country": "FRA"
     }

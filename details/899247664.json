@@ -228,6 +228,9 @@
       "userRatingCount": 787849
     },
     {
+      "features": [
+        "iosUniversal"
+      ],
       "isGameCenterEnabled": false,
       "supportedDevices": [
         "MacDesktop-MacDesktop",
@@ -385,9 +388,7 @@
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/512x512bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/ed/fb/b3edfb91-3ac2-080e-f4a1-49b5f93c7f31/AppIcon-0-1x_U007epad-0-1-0-P3-85-220-0.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/us/developer/apple/id284417353?mt=12&uo=4",
-      "features": [
-        "iosUniversal"
-      ],
+      "bundleId": "com.apple.TestFlight",
       "artistId": 284417353,
       "artistName": "Apple",
       "genres": [
@@ -397,22 +398,16 @@
       "isVppDeviceBasedLicensingEnabled": true,
       "trackId": 899247664,
       "trackName": "TestFlight",
-      "sellerName": "Apple Inc.",
-      "releaseDate": "2014-07-23T19:48:08Z",
-      "minimumOsVersion": "16.0",
       "genreIds": [
         "6026"
       ],
-      "primaryGenreName": "Developer Tools",
-      "primaryGenreId": 6026,
+      "minimumOsVersion": "16.0",
       "currentVersionReleaseDate": "2026-10-22T16:40:36Z",
       "releaseNotes": "With this update, TestFlight includes:\n• Support for iPhone Duo.\n• Stability improvements and bug fixes.",
       "version": "4.4.1",
       "wrapperType": "software",
       "currency": "USD",
       "description": "TestFlight makes it easy to test beta versions of apps and App Clips to provide valuable feedback to developers before they release their apps on the App Store. Developers can invite testers through email or a public link.\n\nWhen you test a beta app or App Clip, Apple collects and sends crash logs, usage information, and any feedback you submit to the developer. The developer may use this information to improve their app and related products. Apple may use crash logs and usage information to improve our products and services.\n\nFor instructions on installation, testing, and feedback submission and for details on how your data is handled, see testflight.apple.com.",
-      "averageUserRatingForCurrentVersion": 4.74529,
-      "sellerUrl": "https://developer.apple.com/testflight/",
       "averageUserRating": 4.74529,
       "trackCensoredName": "TestFlight",
       "languageCodesISO2A": [
@@ -464,11 +459,16 @@
       "fileSizeBytes": "22933504",
       "formattedPrice": "Free",
       "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 794455,
+      "userRatingCountForCurrentVersion": 794830,
       "trackViewUrl": "https://apps.apple.com/us/app/testflight/id899247664?uo=4",
       "trackContentRating": "12+",
-      "bundleId": "com.apple.TestFlight",
-      "userRatingCount": 794455,
+      "sellerUrl": "https://developer.apple.com/testflight/",
+      "averageUserRatingForCurrentVersion": 4.74529,
+      "releaseDate": "2014-07-23T19:48:08Z",
+      "sellerName": "Apple Inc.",
+      "primaryGenreName": "Developer Tools",
+      "primaryGenreId": 6026,
+      "userRatingCount": 794816,
       "country": "USA"
     },
     {
