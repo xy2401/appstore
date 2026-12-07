@@ -1,5 +1,5 @@
 {
-  "resultCount": 21,
+  "resultCount": 22,
   "results": [
     {
       "date": "20251203",
@@ -385,8 +385,8 @@
       "date": "20261201",
       "country": "gb",
       "mediaType": "podcasts",
-      "feed": "top-podcasts",
-      "rank": 52,
+      "feed": "top-subscriber-podcasts",
+      "rank": 44,
       "artistName": "Audiochuck",
       "id": "1322200189",
       "name": "Crime Junkie",
@@ -403,10 +403,10 @@
     },
     {
       "date": "20261201",
-      "country": "gb",
+      "country": "us",
       "mediaType": "podcasts",
-      "feed": "top-subscriber-podcasts",
-      "rank": 20,
+      "feed": "top-podcasts",
+      "rank": 3,
       "artistName": "Audiochuck",
       "id": "1322200189",
       "name": "Crime Junkie",
@@ -416,10 +416,30 @@
         {
           "genreId": "1488",
           "name": "True Crime",
-          "url": "https://itunes.apple.com/gb/genre/id1488"
+          "url": "https://itunes.apple.com/us/genre/id1488"
         }
       ],
-      "url": "https://podcasts.apple.com/gb/podcast/crime-junkie/id1322200189"
+      "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
+    },
+    {
+      "date": "20261201",
+      "country": "us",
+      "mediaType": "podcasts",
+      "feed": "top-subscriber-podcasts",
+      "rank": 5,
+      "artistName": "Audiochuck",
+      "id": "1322200189",
+      "name": "Crime Junkie",
+      "kind": "podcasts",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/8c/35/04/8c350430-2fbf-98d0-0a25-00b76550ffeb/mza_13445204151221888086.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "1488",
+          "name": "True Crime",
+          "url": "https://itunes.apple.com/us/genre/id1488"
+        }
+      ],
+      "url": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189"
     }
   ]
 }

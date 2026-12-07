@@ -136,14 +136,25 @@
       "country": "fr",
       "mediaType": "apps",
       "feed": "top-free",
-      "rank": 6,
+      "rank": 11,
       "artistName": "Mondial Relay",
       "id": "1633060599",
       "name": "Mondial Relay, suivi de colis",
       "releaseDate": "2022-09-15",
       "kind": "apps",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/fe/36/41fe36dd-ea83-c497-6055-4ad67c5af5ad/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "genres": [],
+      "genres": [
+        {
+          "genreId": "6002",
+          "name": "Utilitaires",
+          "url": "https://itunes.apple.com/fr/genre/id6002"
+        },
+        {
+          "genreId": "6024",
+          "name": "Shopping",
+          "url": "https://itunes.apple.com/fr/genre/id6024"
+        }
+      ],
       "url": "https://apps.apple.com/fr/app/mondial-relay-suivi-de-colis/id1633060599"
     }
   ]
