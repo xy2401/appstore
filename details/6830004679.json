@@ -405,10 +405,11 @@
       "country": "USA"
     },
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/fr/developer/trappist/id1896658019?uo=4",
+      "isGameCenterEnabled": false,
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/6d/3e/7d6d3e8d-f8de-b65b-ccdb-a91d0942bbff/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/6d/3e/7d6d3e8d-f8de-b65b-ccdb-a91d0942bbff/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -543,7 +544,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/c4/bf/06c4bf88-7e9a-5ab8-c9c4-de595814a94e/01-hero-67.png/320x480bb.jpg",
@@ -554,36 +554,38 @@
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/6d/3e/7d6d3e8d-f8de-b65b-ccdb-a91d0942bbff/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "features": [],
-      "averageUserRating": 0,
+      "advisories": [],
       "trackCensoredName": "Sidefill : Élargi pour Safari",
+      "releaseNotes": "Les boutons flottants et boutons de fermeture qui passaient sous la barre de commandes latérale de Safari restent désormais à portée de doigt, et les fenêtres modales restent bien contenues dans la zone visible sans s’étirer sous la barre.\n\nÉgalement inclus : correction du scintillement au défilement avec la protection avancée contre le suivi et le fingerprinting activée, correction des panneaux coulissants coupés à gauche, bascule Gauche/Droite en un geste pour Split View et détection mise à jour de l’écran externe pour les versions récentes d’iOS.",
+      "averageUserRating": 5,
       "trackViewUrl": "https://apps.apple.com/fr/app/sidefill-%C3%A9largi-pour-safari/id6830004679?uo=4",
       "contentAdvisoryRating": "4+",
       "artistId": 1896658019,
       "artistName": "Trappist",
-      "bundleId": "com.trappist.brim",
+      "genres": [
+        "Utilitaires",
+        "Productivité"
+      ],
       "price": 1.99,
-      "minimumOsVersion": "26.0",
-      "trackName": "Sidefill : Élargi pour Safari",
-      "trackId": 6830004679,
-      "currentVersionReleaseDate": "2026-12-01T15:55:34Z",
       "releaseDate": "2026-11-03T08:00:00Z",
+      "currentVersionReleaseDate": "2026-12-01T15:55:34Z",
+      "trackId": 6830004679,
+      "trackName": "Sidefill : Élargi pour Safari",
+      "minimumOsVersion": "26.0",
       "genreIds": [
         "6002",
         "6007"
       ],
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Trappist",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "sellerName": "Trappist",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "Les boutons flottants et boutons de fermeture qui passaient sous la barre de commandes latérale de Safari restent désormais à portée de doigt, et les fenêtres modales restent bien contenues dans la zone visible sans s’étirer sous la barre.\n\nÉgalement inclus : correction du scintillement au défilement avec la protection avancée contre le suivi et le fingerprinting activée, correction des panneaux coulissants coupés à gauche, bascule Gauche/Droite en un geste pour Split View et détection mise à jour de l’écran externe pour les versions récentes d’iOS.",
       "version": "26.49.0",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Sur l’écran externe de l’iPhone Duo, Safari regroupe ses commandes dans une barre sur le côté, et les pages web s’arrêtent juste avant. Sidefill rend cet espace à la page.\n\nD’UN BORD À L’AUTRE\nLes pages au format mobile s’étendent sur tout l’écran externe, jusque sous la barre de commandes latérale de Safari. Articles, photos et vidéos profitent de la place que l’écran a déjà.\n\nTOUJOURS CLIQUABLE\nLes liens, menus et boutons qui tomberaient sous les commandes reviennent à portée de doigt. Les en-têtes et barres d’onglets fixes prolongent leur couleur jusqu’au bord sans masquer leur contenu. Un flou facultatif sous les commandes les garde lisibles sur les pages chargées.\n\nUN SEUL RÉGLAGE\nChoisissez Large ou Désactivé dans le menu de la page de Safari : le choix s’applique à tous les sites et à tous les onglets, et chaque site peut être laissé tel quel d’un simple toucher. Les pages au format ordinateur ne sont jamais modifiées : elles s’affichent exactement comme dans Safari.\n\nCONÇU POUR LA CONFIDENTIALITÉ\nPas de compte, pas d’analyse, aucune requête réseau. Sidefill ajuste la mise en page sur votre iPhone et ne lit ni n’envoie jamais ce que vous consultez.\n\nUN SEUL ACHAT\nAchetez-le une fois, gardez-le pour toujours. Pas d’abonnement, pas d’achats intégrés.\n\nINSTALLATION\n1. Réglages > Apps > Safari > Extensions > Sidefill\n2. Activez « Autoriser l’extension » et réglez « Tous les sites web » sur « Autoriser »\n3. Dans Safari : menu de la page > Sidefill > Large\n\nSidefill est conçu pour l’iPhone Duo. Sur les autres iPhone, Safari utilise déjà toute la largeur : Sidefill n’a rien à changer.",
-      "averageUserRatingForCurrentVersion": 0,
-      "sellerUrl": "https://brim-app-rho.vercel.app/fr",
-      "userRatingCountForCurrentVersion": 0,
+      "bundleId": "com.trappist.brim",
+      "averageUserRatingForCurrentVersion": 5,
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -599,12 +601,10 @@
       ],
       "fileSizeBytes": "1108992",
       "formattedPrice": "1,99 €",
+      "userRatingCountForCurrentVersion": 1,
       "trackContentRating": "4+",
-      "genres": [
-        "Utilitaires",
-        "Productivité"
-      ],
-      "userRatingCount": 0,
+      "sellerUrl": "https://brim-app-rho.vercel.app/fr",
+      "userRatingCount": 1,
       "country": "FRA"
     },
     {

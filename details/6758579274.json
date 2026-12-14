@@ -207,6 +207,9 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/07/46/bf074628-b6d3-7164-362d-7f6013e2d9df/AppIcon-sanpo_shin-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [
+        "まれ／軽度な過激な言葉遣いまたは下品なユーモア"
+      ],
       "features": [
         "iosUniversal"
       ],
@@ -344,32 +347,34 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "まれ／軽度な過激な言葉遣いまたは下品なユーモア"
-      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/jp/developer/qdan-inc/id1132973909?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/07/46/bf074628-b6d3-7164-362d-7f6013e2d9df/AppIcon-sanpo_shin-0-0-1x_U007emarketing-0-11-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/07/46/bf074628-b6d3-7164-362d-7f6013e2d9df/AppIcon-sanpo_shin-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.89655,
+      "releaseNotes": "・バックグラウンドからのセッション復帰の有効期限を伸ばしました\n・表示や文言の細かな改善を行いました\n・安定性を改善しました",
       "languageCodesISO2A": [
         "EN",
         "JA"
       ],
       "fileSizeBytes": "49894400",
       "formattedPrice": "¥330",
-      "userRatingCountForCurrentVersion": 115,
+      "userRatingCountForCurrentVersion": 116,
       "trackContentRating": "9+",
-      "releaseNotes": "・バックグラウンドからのセッション復帰の有効期限を伸ばしました\n・表示や文言の細かな改善を行いました\n・安定性を改善しました",
-      "averageUserRatingForCurrentVersion": 4.89565,
-      "bundleId": "com.yurugames.sanposhin",
+      "genres": [
+        "エンターテインメント",
+        "ボード",
+        "ゲーム",
+        "単語"
+      ],
       "artistId": 1132973909,
       "artistName": "Qdan Inc.",
       "price": 330,
+      "releaseDate": "2026-03-30T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "trackId": 6758579274,
       "trackName": "さんぽ神｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
-      "releaseDate": "2026-03-30T07:00:00Z",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
+      "bundleId": "com.yurugames.sanposhin",
       "currentVersionReleaseDate": "2026-10-15T05:17:10Z",
       "version": "1.0.4",
       "wrapperType": "software",
@@ -378,23 +383,18 @@
       "trackCensoredName": "さんぽ神｜ドロッセルマイヤーさんの公式ゆるゲーアプリ",
       "trackViewUrl": "https://apps.apple.com/jp/app/%E3%81%95%E3%82%93%E3%81%BD%E7%A5%9E-%E3%83%89%E3%83%AD%E3%83%83%E3%82%BB%E3%83%AB%E3%83%9E%E3%82%A4%E3%83%A4%E3%83%BC%E3%81%95%E3%82%93%E3%81%AE%E5%85%AC%E5%BC%8F%E3%82%86%E3%82%8B%E3%82%B2%E3%83%BC%E3%82%A2%E3%83%97%E3%83%AA/id6758579274?uo=4",
       "contentAdvisoryRating": "9+",
-      "averageUserRating": 4.89565,
-      "genres": [
-        "エンターテインメント",
-        "ボード",
-        "ゲーム",
-        "単語"
-      ],
-      "sellerName": "Qdan Inc.",
+      "averageUserRating": 4.89655,
       "genreIds": [
         "6016",
         "7004",
         "6014",
         "7019"
       ],
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "sellerName": "Qdan Inc.",
       "minimumOsVersion": "15.6",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 115,
+      "userRatingCount": 116,
       "country": "JPN"
     }
   ]

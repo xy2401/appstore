@@ -2,10 +2,13 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/fr/developer/raphael-wach/id896216110?uo=4",
+      "isGameCenterEnabled": false,
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/4e/c5/554ec53a-c9b7-b63b-18ca-82b77363243e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/4e/c5/554ec53a-c9b7-b63b-18ca-82b77363243e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -140,7 +143,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/b2/88/54/b288548a-9ef1-6c27-664f-ace875550fed/3db5efc5-5805-4f2e-90bc-109896b8b115_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-06-13_at_17.49.57.png/392x696bb.png",
@@ -159,48 +161,46 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/4e/c5/554ec53a-c9b7-b63b-18ca-82b77363243e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
-      "averageUserRating": 4.75,
+      "advisories": [],
       "trackCensoredName": "Hiragana : learn and memorize",
+      "releaseNotes": "Maintenant, l'application sauvegarde les niveaux que vous avez choisi de pratiquer d'une session à l'autre.",
+      "averageUserRating": 4.75,
       "trackViewUrl": "https://apps.apple.com/fr/app/hiragana-learn-and-memorize/id897522135?uo=4",
       "contentAdvisoryRating": "4+",
       "artistId": 896216110,
       "artistName": "Raphael Wach",
-      "bundleId": "com.raphaelwach.Hiragana",
+      "genres": [
+        "Éducation",
+        "Jeux"
+      ],
       "price": 0.99,
-      "minimumOsVersion": "26.0",
-      "trackName": "Hiragana : learn and memorize",
-      "trackId": 897522135,
-      "currentVersionReleaseDate": "2026-03-14T23:45:04Z",
       "releaseDate": "2014-07-22T21:51:49Z",
+      "currentVersionReleaseDate": "2026-03-14T23:45:04Z",
+      "trackId": 897522135,
+      "trackName": "Hiragana : learn and memorize",
+      "minimumOsVersion": "26.0",
       "genreIds": [
         "6017",
         "6014"
       ],
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Raphael Wach",
       "primaryGenreName": "Education",
       "primaryGenreId": 6017,
-      "sellerName": "Raphael Wach",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "Maintenant, l'application sauvegarde les niveaux que vous avez choisi de pratiquer d'une session à l'autre.",
       "version": "2.0.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Cette application est un moyen extrêmement simple et rapide pour apprendre et mémoriser les Hiragana.\n\nJ'ai créé cette application pour moi quand j'ai commencé à apprendre le Japonais. Efficacité prouvée ! Essayez là si vous voulez apprendre et mémoriser tous les Hiragana en quelques heures avec une méthode très simple, rapide et efficace.",
+      "bundleId": "com.raphaelwach.Hiragana",
       "averageUserRatingForCurrentVersion": 4.75,
-      "userRatingCountForCurrentVersion": 8,
       "languageCodesISO2A": [
         "EN",
         "FR"
       ],
       "fileSizeBytes": "474112",
       "formattedPrice": "0,99 €",
+      "userRatingCountForCurrentVersion": 8,
       "trackContentRating": "4+",
-      "genres": [
-        "Éducation",
-        "Jeux"
-      ],
       "userRatingCount": 8,
       "country": "FRA"
     }

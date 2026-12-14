@@ -2,6 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/de/developer/braintoss-b-v/id576226039?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/97/dd/c197ddbc-ee21-1f3f-8017-6267b007e9e7/iOS__Scherm_2.png/320x480bb.jpg",
@@ -19,15 +22,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/40/c7/bf40c781-7048-e384-8c11-72d5c90b6dca/Simulator_Screenshot_-_iPad__U0028A16_U0029_-_2026-05-06_at_11.03.03.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/d9/d7/b4d9d798-b16f-8d63-a936-fd5385e097d7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/braintoss-b-v/id576226039?uo=4",
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
-      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -163,10 +161,15 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "Subject prefix: any word now works, such as Work, and is used exactly as you type it.\n\nA note that starts with a title line keeps that title as its subject.\n\nLock Screen tiles keep showing the Braintoss mark after a restart or an iOS update.\n\nCalendar files made from a photo no longer get a made-up time.\n\nCarPlay: the waveform and the Undo line move again.",
-      "sellerUrl": "https://braintoss.app",
-      "averageUserRating": 3.43333,
+      "advisories": [],
+      "kind": "software",
       "trackCensoredName": "Braintoss",
+      "trackViewUrl": "https://apps.apple.com/de/app/braintoss/id576226036?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.43333,
+      "releaseNotes": "Subject prefix: any word now works, such as Work, and is used exactly as you type it.\n\nA note that starts with a title line keeps that title as its subject.\n\nLock Screen tiles keep showing the Braintoss mark after a restart or an iOS update.\n\nCalendar files made from a photo no longer get a made-up time.\n\nCarPlay: the waveform and the Undo line move again.",
+      "averageUserRatingForCurrentVersion": 3.43333,
+      "sellerUrl": "https://braintoss.app",
       "languageCodesISO2A": [
         "NL",
         "EN",
@@ -176,23 +179,19 @@
       ],
       "fileSizeBytes": "18830336",
       "formattedPrice": "2,99 €",
-      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 30,
-      "trackViewUrl": "https://apps.apple.com/de/app/braintoss/id576226036?uo=4",
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.43333,
-      "genres": [
-        "Produktivität",
-        "Wirtschaft"
-      ],
-      "price": 2.99,
+      "artistName": "Braintoss B.V.",
+      "artistId": 576226039,
       "bundleId": "com.braintoss.braintoss",
       "releaseDate": "2013-01-09T19:41:39Z",
-      "minimumOsVersion": "16.6",
+      "trackId": 576226036,
+      "trackName": "Braintoss",
       "genreIds": [
         "6007",
         "6000"
       ],
+      "minimumOsVersion": "16.6",
       "primaryGenreName": "Productivity",
       "primaryGenreId": 6007,
       "sellerName": "Braintoss B.V.",
@@ -202,10 +201,11 @@
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Braintoss captures a thought in seconds—type, speak, or photograph it—and sends it to your email or webhook destinations in one flow.\n\nWHAT YOU USE IT FOR\n• Voice notes transcribed and emailed\n• Photos of whiteboards, receipts, documents, or business cards—sent with a useful subject\n• Quick typed reminders and to-dos\n• Share from Safari, Mail, Photos, and other apps into Braintoss, then send where you want\n\nVERSION 10\nBraintoss 10 is rebuilt as a native iOS app with a modern capture screen, clearer Settings, and steadier delivery and retries. Long-press Send (or Edit in History) to choose destination, subject, and optional message body before sending. Share extension and Apple Watch work with Quick or Advanced modes. Dark mode on the main screen. Optional on-device speech and image analysis for captions; sending uses secure connections to Braintoss’s delivery service.\n\nPRIVACY, LOCAL-FIRST\nYour captures go to the destinations you configure. App Store builds ship with optional usage telemetry turned off by default. Optional Help & Support Debug Mode can add context to emails you choose to send to support; logs stay on your device unless you share them.\n\nLearn more: braintoss.app/support — Privacy: braintoss.app/privacy",
-      "trackId": 576226036,
-      "trackName": "Braintoss",
-      "artistId": 576226039,
-      "artistName": "Braintoss B.V.",
+      "genres": [
+        "Produktivität",
+        "Wirtschaft"
+      ],
+      "price": 2.99,
       "userRatingCount": 30,
       "country": "DEU"
     }

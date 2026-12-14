@@ -2,6 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/de/developer/subsembly-gmbh/id501043737?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e5/43/e6e543e5-255a-ba6a-e117-e0d65eb2cdb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e5/43/e6e543e5-255a-ba6a-e117-e0d65eb2cdb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/83/68/418368ea-8d86-1f7e-7bc1-48bb0d9af202/Simulator_Screenshot_-_iPhone_16_Pro_Max_-_2025-10-13_at_12.20.35.png/320x480bb.jpg",
@@ -18,15 +21,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/77/9f/93779fdc-b773-121b-2be3-eb11e2d94020/Simulator_Screenshot_-_iPad_Pro_13-inch__U0028M4_U0029_-_2025-10-13_at_14.33.54.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/74/18/6f7418da-296b-7104-5ed9-4a3ecac9a09e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/74/18/6f7418da-296b-7104-5ed9-4a3ecac9a09e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/74/18/6f7418da-296b-7104-5ed9-4a3ecac9a09e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/subsembly-gmbh/id501043737?uo=4",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/e5/43/e6e543e5-255a-ba6a-e117-e0d65eb2cdb6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
-      "kind": "software",
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -162,48 +160,50 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "•  Es wurde eine wesentliche Performance-Optimierung bei großen Anzahlen von ungelesenen Buchungen vorgenommen.\n•  In der Übersicht wird nun statt der Gesamtanzahl der neuen Buchungen die Anzahl der neuen Gutschriften und Belastungen getrennt angezeigt.\n•  Verschiedene kleinere Verbesserungen und Fehlerbehebungen.",
-      "sellerUrl": "https://subsembly.com/",
-      "averageUserRating": 3.96065,
+      "advisories": [],
+      "kind": "software",
       "trackCensoredName": "Banking4 Home",
+      "trackViewUrl": "https://apps.apple.com/de/app/banking4-home/id508439497?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 3.95881,
+      "releaseNotes": "• Business: Zusätzliche Optionen batchBookings und ntrysFormatVersion für Umsatzupload zu REST Integrationsschnittstelle hinzugefügt.\n• Business: Synchronisierung mit Buchhaltungsdienst über REST Integrationsschnittstelle kann jetzt auch über das Kontextmenü beim Konto direkt gestartet werden. Auch für offline geführte Konten.\n• Anpassung BMW Bank Screen-Scraper.\n• Anpassung N26 Bank Screen-Scraper.\n• Abruf des Postfachs unter FinTS ist jetzt auch ohne expliziten UPD-Eintrag für HKPOF möglich.\n• In der Liste der verfügbaren automatischen Backups wird nun auch die Dateigröße der Backups angezeigt.\n• Verschiedene kleinere Verbesserungen und Fehlerbehebungen.",
+      "averageUserRatingForCurrentVersion": 3.95881,
+      "sellerUrl": "https://subsembly.com/",
       "languageCodesISO2A": [
         "EN",
         "FR",
         "DE"
       ],
-      "fileSizeBytes": "75822080",
+      "fileSizeBytes": "75875328",
       "formattedPrice": "9,99 €",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 1042,
-      "trackViewUrl": "https://apps.apple.com/de/app/banking4-home/id508439497?uo=4",
+      "userRatingCountForCurrentVersion": 1044,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 3.96065,
+      "artistName": "Subsembly GmbH",
+      "artistId": 501043737,
+      "bundleId": "com.Subsembly.PodBanking",
+      "releaseDate": "2012-04-18T20:16:18Z",
+      "trackId": 508439497,
+      "trackName": "Banking4 Home",
+      "genreIds": [
+        "6015",
+        "6000"
+      ],
+      "minimumOsVersion": "15.0",
+      "primaryGenreName": "Finance",
+      "primaryGenreId": 6015,
+      "sellerName": "Subsembly GmbH",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-09T03:59:34Z",
+      "version": "9.5.0",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Mit Banking4 (vormals Banking 4i) haben Sie alle Ihre Konten bankübergreifend unter Kontrolle – einfach, zuverlässig und sicher.\n\nPerfekt kategorisiert und langjährig abrufbar: Splitbuchungen, frei definierbare Kategorien und dynamische Regeln vereinfachen die detaillierte Auswertung der Umsätze – simpel und fast vollautomatisch.\n\nIhre sensiblen Finanzdaten sind im stark verschlüsselten Datentresor sicher aufgehoben - und mit iCloud, Dropbox oder WebDAV können sie sogar Plattform übergreifend genutzt werden.\n\nKeine andere App kann so viel: Zum Beispiel echte elektronische Kontoauszüge als PDF abrufen.\n\nSicherheit groß geschrieben: Banking4 steht für besonders sicheres Onlinebanking: Natürlich werden die neuen Chip-TAN, Smart-TAN und Mobile-TAN-Verfahren ebenso unterstützt wie die klassischen TAN-Verfahren.\n\nEIGENSCHAFTEN\n\n\n\n• Girokonto, Tagesgeld, Sparbuch, Wertpapierdepot, Kreditkarte, Festgeld, Währungskonto, Offlinekonto, Kassenbestand\n• Saldo, Umsätze, Überweisung, Terminaufträge, Daueraufträge, Auslandsüberweisung\n• Fotoüberweisung\n• Splitbuchungen und frei definierbare Kategorien\n• Abruf elektronische Kontoauszüge\n• Bequemes suchen und filtern von Kontoumsätzen\n• Erstellen von PDF Ausdrucken\n• Bankanbindung über FinTS\n• Überweisung aus QR-Code abfotografieren",
       "genres": [
         "Finanzen",
         "Wirtschaft"
       ],
       "price": 9.99,
-      "bundleId": "com.Subsembly.PodBanking",
-      "releaseDate": "2012-04-18T20:16:18Z",
-      "minimumOsVersion": "15.0",
-      "genreIds": [
-        "6015",
-        "6000"
-      ],
-      "primaryGenreName": "Finance",
-      "primaryGenreId": 6015,
-      "sellerName": "Subsembly GmbH",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-11-30T23:19:25Z",
-      "version": "9.4.2",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Mit Banking4 (vormals Banking 4i) haben Sie alle Ihre Konten bankübergreifend unter Kontrolle – einfach, zuverlässig und sicher.\n\nPerfekt kategorisiert und langjährig abrufbar: Splitbuchungen, frei definierbare Kategorien und dynamische Regeln vereinfachen die detaillierte Auswertung der Umsätze – simpel und fast vollautomatisch.\n\nIhre sensiblen Finanzdaten sind im stark verschlüsselten Datentresor sicher aufgehoben - und mit iCloud, Dropbox oder WebDAV können sie sogar Plattform übergreifend genutzt werden.\n\nKeine andere App kann so viel: Zum Beispiel echte elektronische Kontoauszüge als PDF abrufen.\n\nSicherheit groß geschrieben: Banking4 steht für besonders sicheres Onlinebanking: Natürlich werden die neuen Chip-TAN, Smart-TAN und Mobile-TAN-Verfahren ebenso unterstützt wie die klassischen TAN-Verfahren.\n\nEIGENSCHAFTEN\n\n\n\n• Girokonto, Tagesgeld, Sparbuch, Wertpapierdepot, Kreditkarte, Festgeld, Währungskonto, Offlinekonto, Kassenbestand\n• Saldo, Umsätze, Überweisung, Terminaufträge, Daueraufträge, Auslandsüberweisung\n• Fotoüberweisung\n• Splitbuchungen und frei definierbare Kategorien\n• Abruf elektronische Kontoauszüge\n• Bequemes suchen und filtern von Kontoumsätzen\n• Erstellen von PDF Ausdrucken\n• Bankanbindung über FinTS\n• Überweisung aus QR-Code abfotografieren",
-      "trackId": 508439497,
-      "trackName": "Banking4 Home",
-      "artistId": 501043737,
-      "artistName": "Subsembly GmbH",
-      "userRatingCount": 1042,
+      "userRatingCount": 1044,
       "country": "DEU"
     }
   ]

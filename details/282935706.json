@@ -264,6 +264,12 @@
     },
     {
       "isGameCenterEnabled": false,
+      "advisories": [
+        "Infrequent/Mild Mature/Suggestive Themes",
+        "Infrequent/Mild Horror/Fear Themes",
+        "Infrequent/Mild Realistic Violence",
+        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -398,16 +404,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [
-        "Infrequent/Mild Horror/Fear Themes",
-        "Infrequent/Mild Realistic Violence",
-        "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-        "Infrequent/Mild Mature/Suggestive Themes"
-      ],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/us/developer/life-church/id282935709?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/d6/f4/a1d6f432-dd90-3582-3dff-5c921fa001c2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/d6/f4/a1d6f432-dd90-3582-3dff-5c921fa001c2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/09/4a/01094a74-c513-5384-3991-34af0ff4eef3/EN_iOS_01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/aa/26/78/aa267871-f41a-32e7-a3c4-e75329ebcb11/EN_iOS_02.png/320x480bb.jpg",
@@ -432,37 +432,40 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/ed/34/2fed34ba-1045-cad1-805c-480bbc3ce7cc/22323e8e-1572-4d2b-a333-711c6ec93296_frame-9-prayer-list.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/60/85/ce608542-ae61-972c-60e1-ec01caa41422/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/life-church/id282935709?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/60/85/ce608542-ae61-972c-60e1-ec01caa41422/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ce/60/85/ce608542-ae61-972c-60e1-ec01caa41422/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.jpg",
-      "releaseNotes": "Added a closed captions toggle to the video context menu.\nAdded a setting to choose who can see your highlights.\nRedesigned plan details to make starting and managing plans easier.\nBug fixes and performance improvements.",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/d6/f4/a1d6f432-dd90-3582-3dff-5c921fa001c2/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "genres": [
         "Reference",
         "Books"
       ],
-      "trackId": 282935706,
-      "trackName": "Bible",
       "artistId": 282935709,
       "artistName": "Life.Church",
-      "minimumOsVersion": "18.0",
       "bundleId": "tv.lifechurch.bible",
-      "primaryGenreName": "Reference",
-      "primaryGenreId": 6006,
-      "releaseDate": "2019-02-12T08:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "minimumOsVersion": "18.0",
+      "trackId": 282935706,
+      "trackName": "Bible",
       "genreIds": [
         "6006",
         "6018"
       ],
+      "primaryGenreName": "Reference",
+      "primaryGenreId": 6006,
       "sellerName": "Life.Church",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-03T17:32:14Z",
-      "version": "11.37.0",
+      "releaseDate": "2019-02-12T08:00:00Z",
+      "currentVersionReleaseDate": "2026-12-07T20:36:43Z",
+      "releaseNotes": "Added a closed captions toggle to the video context menu.\nAdded a setting to choose who can see your highlights.\nRedesigned plan details to make starting and managing plans easier.\nBug fixes and performance improvements.",
+      "version": "11.37.1",
       "wrapperType": "software",
       "currency": "USD",
       "description": "Take God’s Word with you wherever you go with the free YouVersion Bible App. Listen to Audio Bibles, create Prayers, study with Friends, watch engaging Videos, explore 3,500+ Bible versions, and much more. Download now!\n\nDownloaded over 700M times around the world, people are reading, listening to, watching, and sharing the free YouVersion Bible App. 3,500+ Bible versions, in 2,300+ languages. Thousands of Reading Plans in 100+ languages. Add your own Prayers, Verse Images, Highlights, Bookmarks, and public or private Notes.\n\nCustomize your Bible App experience. Access everything when connected, or download specific versions to use offline.\n\nExplore the Bible with your closest friends. Share honest conversations about Scripture with a trusted community. Grow together and share what you discover.\n\nMAKE PRAYER A DAILY HABIT\n* Use Prayer cards to keep track of your Prayers in the Bible App\n* Easily organize Prayer lists\n* Make your Prayers private or share with Friends\n* Celebrate answered Prayer requests with your Bible App Friends\n\nDISCOVER THE BIBLE\n* Easily select from thousands of Bible versions, in 2,300+ languages\n* Over 100 languages to choose from for your Bible App interface\n* Choose from popular versions like the NIV, NASB, ESV, NKJV, NLT, KJV, The Message, and more.\n* Offline Bibles: Read without network access (available for select versions)\n* Listen to audio Bibles and enjoy skip, playback speed, and timer controls. (Audio Bibles available for select versions and are not downloadable.)\n\nCONNECT WITH FRIENDS\n* Center your friendships around Scripture in the Bible App\n* See a stream of Bible activity that shows what you and your Friends are noting, bookmarking, and highlighting\n* Comment to ask questions and enjoy meaningful conversations in the app as you study God’s Word together\n\nSTUDY THE BIBLE\n* Thousands of Plans: Devotionals and Plans that lead you through specific topics, portions of the Bible, or the entire Bible in a year (both Bible in One Year and One Year® Bible)\n* Watch and share video clips from, The Chosen, The Bible Project, the “JESUS” film, “The Lumo Project,” and more\n* Search the Bible\n\nCUSTOMIZE YOUR BIBLE\n* Themes let you select a color palette for your entire Bible App experience\n* Verse Images turn Bible verses into shareable art\n* Highlight with custom colors—just like a paper Bible\n* Bookmark passages: Share, memorize, or keep track of your favorites\n* Share verses with friends using social networks, email, or SMS/text\n* Add Notes: Keep them private so only you can see them, or make them public to share with friends\n* Cloud syncing: With a free YouVersion account, see all your Notes, Highlights, Bookmarks, and Reading Plans on any supported device\n* Easy Reading: Adjust settings like fonts, spacing, and text size, and even read in Dark Mode\n\nCONNECT WITH YOUVERSION\n* Contact Support from inside the Bible App\n* Join the @youversion community on Instagram, Facebook, Twitter, TikTok & Pinterest\n* Catch up on the latest at blog.youversion.com\n* Access the Bible online at bible.com\n\nDownload the world’s most downloaded Bible App and enjoy the Bible experience loved by millions!",
-      "averageUserRatingForCurrentVersion": 4.91432,
-      "sellerUrl": "https://www.bible.com/about",
+      "trackCensoredName": "Bible",
+      "trackViewUrl": "https://apps.apple.com/us/app/bible/id282935706?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRating": 4.91436,
+      "averageUserRatingForCurrentVersion": 4.91436,
       "languageCodesISO2A": [
         "AF",
         "SQ",
@@ -528,16 +531,13 @@
         "YO",
         "ZU"
       ],
-      "fileSizeBytes": "187792384",
+      "fileSizeBytes": "187911168",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 13928137,
+      "userRatingCountForCurrentVersion": 13941445,
       "trackContentRating": "12+",
-      "trackCensoredName": "Bible",
-      "trackViewUrl": "https://apps.apple.com/us/app/bible/id282935706?uo=4",
-      "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.91432,
+      "sellerUrl": "https://www.bible.com/about",
       "price": 0,
-      "userRatingCount": 13928137,
+      "userRatingCount": 13941445,
       "country": "USA"
     }
   ]

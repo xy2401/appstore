@@ -231,6 +231,15 @@
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/b5/2a/b7b52a5e-3d93-8382-a884-8ee47d430d30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "isGameCenterEnabled": false,
+      "advisories": [
+        "まれ／軽度な医療または治療情報",
+        "まれ／軽度な成人向けまたはわいせつなテーマ",
+        "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
+        "まれ／軽度な擬似ギャンブル",
+        "まれ／軽度なアニメまたはファンタジーバイオレンス",
+        "まれ／軽度なホラーまたは恐怖に関するテーマ",
+        "まれ／軽度な性的表現またはヌード"
+      ],
       "features": [
         "iosUniversal"
       ],
@@ -368,38 +377,31 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [
-        "まれ／軽度な医療または治療情報",
-        "まれ／軽度な成人向けまたはわいせつなテーマ",
-        "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
-        "まれ／軽度な擬似ギャンブル",
-        "まれ／軽度なアニメまたはファンタジーバイオレンス",
-        "まれ／軽度なホラーまたは恐怖に関するテーマ",
-        "まれ／軽度な性的表現またはヌード"
-      ],
       "kind": "software",
       "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEntt%E3%83%89%E3%82%B3%E3%83%A2/id396813773?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/b5/2a/b7b52a5e-3d93-8382-a884-8ee47d430d30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/b5/2a/b7b52a5e-3d93-8382-a884-8ee47d430d30/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "averageUserRatingForCurrentVersion": 4.4084,
+      "releaseNotes": "・見たい場面をより見やすくするため、作品の全画面再生中に明るさを調整できるようになりました。\n\nその他、サービスの快適なご利用のために、不具合の修正とパフォーマンスの改善を行いました。\n今後もお客様からの貴重なご意見・ご要望を真摯に受け止め、サービスの改善を図ってまいります。",
       "languageCodesISO2A": [
         "EN",
         "JA"
       ],
       "fileSizeBytes": "120911872",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 76409,
+      "userRatingCountForCurrentVersion": 76619,
       "trackContentRating": "12+",
-      "releaseNotes": "・見たい場面をより見やすくするため、作品の全画面再生中に明るさを調整できるようになりました。\n\nその他、サービスの快適なご利用のために、不具合の修正とパフォーマンスの改善を行いました。\n今後もお客様からの貴重なご意見・ご要望を真摯に受け止め、サービスの改善を図ってまいります。",
-      "averageUserRatingForCurrentVersion": 4.40832,
-      "bundleId": "jp.ne.docomo.lemino.ios",
+      "genres": [
+        "エンターテインメント"
+      ],
       "artistId": 396813773,
       "artistName": "株式会社NTTドコモ",
       "price": 0,
+      "releaseDate": "2023-04-11T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
       "trackId": 1641218070,
       "trackName": "Lemino／レミノ：音楽ライブやスポーツ、ドラマ等が見放題",
-      "releaseDate": "2023-04-11T07:00:00Z",
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
+      "bundleId": "jp.ne.docomo.lemino.ios",
       "currentVersionReleaseDate": "2026-12-03T00:32:40Z",
       "version": "18.0.0",
       "wrapperType": "software",
@@ -408,17 +410,15 @@
       "trackCensoredName": "Lemino／レミノ：音楽ライブやスポーツ、ドラマ等が見放題",
       "trackViewUrl": "https://apps.apple.com/jp/app/lemino-%E3%83%AC%E3%83%9F%E3%83%8E-%E9%9F%B3%E6%A5%BD%E3%83%A9%E3%82%A4%E3%83%96%E3%82%84%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84-%E3%83%89%E3%83%A9%E3%83%9E%E7%AD%89%E3%81%8C%E8%A6%8B%E6%94%BE%E9%A1%8C/id1641218070?uo=4",
       "contentAdvisoryRating": "12+",
-      "averageUserRating": 4.40836,
-      "genres": [
-        "エンターテインメント"
-      ],
-      "sellerName": "NTT DOCOMO, INC.",
+      "averageUserRating": 4.4084,
       "genreIds": [
         "6016"
       ],
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
+      "sellerName": "NTT DOCOMO, INC.",
       "minimumOsVersion": "15.0",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "userRatingCount": 76423,
+      "userRatingCount": 76619,
       "country": "JPN"
     }
   ]

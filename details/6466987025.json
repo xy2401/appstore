@@ -185,10 +185,21 @@
       "userRatingCount": 4795
     },
     {
+      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/jp/developer/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E5%A4%A7%E5%89%B5%E7%94%A3%E6%A5%AD/id1708003445?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/88/9c/06889c8c-a6be-6b64-5841-69c3dbe61c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/88/9c/06889c8c-a6be-6b64-5841-69c3dbe61c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "isGameCenterEnabled": false,
+      "advisories": [],
+      "kind": "software",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/fc/9c/55fc9cb0-df89-3435-6c84-c6f3ff9aba09/0a0d150f-66eb-43dd-a423-ab8e049bd3d1_55_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/8c/c6/478cc61f-8435-489c-b003-62a435c40cdc/874ca8e4-c8da-4cdb-8391-61fc0333e28d_55_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/7a/48/5f7a485b-9dd6-1a94-80be-72d47a62074b/479eca6d-dc0e-472d-be08-2adccfcdd79c_55_3.png/392x696bb.png"
+      ],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/88/9c/06889c8c-a6be-6b64-5841-69c3dbe61c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -323,39 +334,28 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/55/fc/9c/55fc9cb0-df89-3435-6c84-c6f3ff9aba09/0a0d150f-66eb-43dd-a423-ab8e049bd3d1_55_1.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/8c/c6/478cc61f-8435-489c-b003-62a435c40cdc/874ca8e4-c8da-4cdb-8391-61fc0333e28d_55_2.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/7a/48/5f7a485b-9dd6-1a94-80be-72d47a62074b/479eca6d-dc0e-472d-be08-2adccfcdd79c_55_3.png/392x696bb.png"
-      ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/88/9c/06889c8c-a6be-6b64-5841-69c3dbe61c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "features": [],
-      "averageUserRating": 1.87153,
-      "contentAdvisoryRating": "4+",
+      "averageUserRating": 1.87072,
       "trackCensoredName": "DAISOアプリ",
       "trackViewUrl": "https://apps.apple.com/jp/app/daiso%E3%82%A2%E3%83%97%E3%83%AA/id6466987025?uo=4",
+      "contentAdvisoryRating": "4+",
+      "artistId": 1708003445,
+      "artistName": "株式会社大創産業",
       "genres": [
         "ショッピング"
       ],
-      "artistId": 1708003445,
-      "artistName": "株式会社大創産業",
+      "price": 0,
       "releaseDate": "2024-02-26T08:00:00Z",
-      "minimumOsVersion": "16.0",
+      "bundleId": "com.daisojapan",
       "genreIds": [
         "6024"
       ],
-      "releaseNotes": "いつもDAISOアプリをご利用いただきありがとうございます。\n快適にアプリをご利用いただけるよう、軽微な改善を行いました。",
-      "trackName": "DAISOアプリ",
-      "trackId": 6466987025,
+      "minimumOsVersion": "16.0",
       "primaryGenreName": "Shopping",
       "primaryGenreId": 6024,
       "sellerName": "DAISO INDUSTRIES CO.,LTD.",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-07-22T04:05:32Z",
+      "releaseNotes": "いつもDAISOアプリをご利用いただきありがとうございます。\n快適にアプリをご利用いただけるよう、軽微な改善を行いました。",
       "version": "1.0.13",
       "wrapperType": "software",
       "currency": "JPY",
@@ -365,12 +365,12 @@
       ],
       "fileSizeBytes": "59459584",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 5153,
+      "userRatingCountForCurrentVersion": 5167,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 1.87153,
-      "bundleId": "com.daisojapan",
-      "price": 0,
-      "userRatingCount": 5153,
+      "averageUserRatingForCurrentVersion": 1.87072,
+      "trackId": 6466987025,
+      "trackName": "DAISOアプリ",
+      "userRatingCount": 5167,
       "country": "JPN"
     }
   ]

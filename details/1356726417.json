@@ -207,7 +207,9 @@
     },
     {
       "isGameCenterEnabled": false,
-      "advisories": [],
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -342,37 +344,38 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/us/developer/crosswise-ventures-llc/id329815590?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9d/d6/159dd6d6-bf0e-a64c-f07e-04e2ec016d3d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9d/d6/159dd6d6-bf0e-a64c-f07e-04e2ec016d3d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/a7/cd/f9a7cd6e-e457-63f8-da77-5b65b3e428d7/App_Store_-_Phone_-_7.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/25/16/df251674-91fd-a5ce-360a-5c583658a099/App_Store_-_Phone_-_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/b3/f4/b7b3f425-9a54-04a0-ba67-0dcdcd9df021/App_Store_-_Phone_-_9.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0b/d8/d4/0bd8d49a-1529-168d-941d-79624c1666c1/App_Store_-_Phone_-_10.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/d6/73/11d673ff-2300-2a84-0315-e46121a55396/App_Store_-_Phone_-_11.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/8e/52/c88e5277-c7bc-6a2a-072f-5ebc42ccccad/App_Store_-_Phone_-_13.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/40/83/db408356-077a-5274-54f8-deb4d4e0fd02/App_Store_-_Phone_-_12.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/03/b2/4903b2d2-2cc3-66f6-cc69-838f9665d9fc/App_Store_-_Phone_-_14.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/c4/93/8ec49373-d784-65b9-3312-a5aa1d2a0ffd/App_Store_-_Phone_-_15.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/7c/f7/887cf744-d361-2f98-55ef-ed18900abec5/App_Store_-_Phone_-_16.png/320x480bb.jpg"
+      ],
       "ipadScreenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/f3/1c/13f31c34-8ba4-201f-f812-109abdbe63c0/App_Store_-_Tablet_-_1.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/e6/00/23e60016-4211-7f3b-2c07-f9ba20b27cb8/App_Store_-_Tablet_-_2.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/e6/5d/b8e65da8-988e-692b-a555-740329f56d3c/App_Store_-_Tablet_-_4.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/af/6d/b2af6d5c-e28c-9363-6968-73bedc1a1eb8/App_Store_-_Tablet_-_8.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/13/59/59135961-f696-58e2-b389-1c654d114e8a/App_Store_-_Tablet_-_7.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/83/f1/c383f107-4272-9470-9a30-f05d23129047/App_Store_-_Tablet_-_3.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/97/56/29/9756290c-63cc-b146-abfb-a7c3d3133e56/App_Store_-_Tablet_-_5.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/b9/b3/b7b9b36a-6f77-dc1e-cc44-e6017971235d/App_Store_-_Tablet_-_Update.png/360x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/28/b5/e428b522-a121-19ed-f4db-e6dca3580ae2/App_Store_-_Tablet_-_6.png/360x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/25/cf/d625cf79-b575-51cd-f94f-ffe55d358a94/App_Store_-_Tablet_-_1__U00b7_Make_Your_Own_Tunes_U002c_Faster.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/af/4d/e6af4da4-789b-8c78-3fbd-f49b00fd1bef/App_Store_-_Tablet_-_2__U00b7_Vehicle__U0026_Tune_Type.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/31/6f/d3316f50-96cf-faeb-c816-faeaeb750890/App_Store_-_Tablet_-_3__U00b7_Balanced_Tunes.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/09/3c/86093c51-500d-d968-f75e-55caced3693a/App_Store_-_Tablet_-_4__U00b7_Handling__U0026_Feel.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/6f/f7/e46ff7d7-c212-0f1e-5ceb-83e66cc0f1b6/App_Store_-_Tablet_-_5__U00b7_Gearing.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/64/06/d464060a-3608-93f8-ff24-a310f2707861/App_Store_-_Tablet_-_6__U00b7_Checklist_or_Wizard.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/01/83/15018336-5f20-57f9-6819-9d9d49e8ee75/App_Store_-_Tablet_-_7__U00b7_Road_U002c_Track_U002c_Drift__U0026_Off-Road.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/97/b8/1f97b889-1cb1-eb15-51e8-29db4598e13d/App_Store_-_Tablet_-_8__U00b7_Save_Your_Tunes.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/ee/a8/70eea8e3-032a-3789-d3eb-80b4093cd6b7/App_Store_-_Tablet_-_9__U00b7_Wheel__U0026_Controller.png/360x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/91/41/539141d2-e77d-9282-5768-a2eec5008c32/App_Store_-_Tablet_-_10__U00b7_Created_by_an_Engineer.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/cf/2b/b6cf2b0b-89b8-232f-a9cc-e4acf2ae5952/AppIcon-0-0-1x_U007epad-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/cf/2b/b6cf2b0b-89b8-232f-a9cc-e4acf2ae5952/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/cf/2b/b6cf2b0b-89b8-232f-a9cc-e4acf2ae5952/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/crosswise-ventures-llc/id329815590?uo=4",
-      "features": [
-        "iosUniversal"
-      ],
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/76/ad/9976add9-31a5-432f-c773-279cd695016b/App_Store_-_Phone_-_7.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/bf/a3/34bfa3bc-313f-0619-c434-ed4644f822b1/App_Store_-_Phone_-_2.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/b2/88/7ab288a6-3f9f-8f04-30e5-699357a29791/App_Store_-_Phone_-_4.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/d3/a8/66d3a898-dd52-c5d4-49e0-c1c884d568b6/App_Store_-_Phone_-_8.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/ad/5d/eead5dfe-f18d-996e-523a-09f8fcf56566/App_Store_-_Phone_-_1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/e7/1b/8be71b3f-9054-7d2b-c2f7-d45e43362238/App_Store_-_Phone_-_3.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cd/c9/ba/cdc9bae3-c743-f3e1-f858-007ee7c58410/App_Store_-_Phone_-_6.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/9a/c0/c59ac0e3-24ce-903c-42b3-124f7c248eb6/App_Store_-_Phone_-_3-1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/df/70/32df70ac-2cb7-b90b-a047-d45c336f8bee/App_Store_-_Phone_-_5.png/320x480bb.jpg"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/15/9d/d6/159dd6d6-bf0e-a64c-f07e-04e2ec016d3d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "releaseNotes": "Now includes Forza Horizon 6 tuning support for the Series 8 and 9 vehicles. Thanks for the continued support everyone, and happy holidays!",
       "artistId": 329815590,
       "artistName": "Crosswise Ventures, LLC",
       "genres": [
@@ -380,38 +383,37 @@
         "Reference"
       ],
       "price": 5.99,
+      "bundleId": "com.flamefrontstudios.forzatune7",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
       "sellerName": "Crosswise Ventures, LLC",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "trackId": 1356726417,
-      "trackName": "ForzaTune Pro",
       "minimumOsVersion": "15.0",
       "genreIds": [
         "6002",
         "6006"
       ],
-      "currentVersionReleaseDate": "2026-11-06T01:12:49Z",
-      "releaseNotes": "Now includes Forza Horizon 6 tuning support for the Series 7 \"City Life\" vehicles. Thanks for the continued support everyone!",
-      "version": "7.4.2",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2018-05-08T19:53:32Z",
+      "trackId": 1356726417,
+      "trackName": "ForzaTune Pro",
+      "currentVersionReleaseDate": "2026-12-10T20:29:32Z",
+      "version": "7.4.3",
       "wrapperType": "software",
       "currency": "USD",
-      "description": "There are many ways to tune in Forza, but this tuning app gives you consistent results in minutes. Join thousands of players who are making tunes to fit their driving style and upgrade choices.\n\nBuild an M2 for the track, or a Supra to drift across the streets of Japan. Make your Mitsubishi Evo carve through dirt trails, or conquer off-road courses in your Bronco Raptor. ForzaTune formulas are based on years of expert tuner feedback, yet flexible enough for different upgrades and players.\n\nThe built-in tune customization means ForzaTune Pro can update the settings to match your preferences. Newer players may want a bit more stability, while more experienced players can create tunes that are on edge.\n\nWith the pro version you also get an intelligent gearing calculator, the ability to save tunes, and finer control over your tune balance.\n\nHere are the complete specs if you'd like to learn more:\n\nONE APP TO TUNE THEM ALL\nForzaTune Pro has support for Forza Horizon 6, Forza Motorsport (2023), Forza Horizon 5, Forza Horizon 4, Forza Motorsport 7 and also includes most vehicles in earlier entries.\n\nMAKE RACE, STREET, DRIFT, RALLY TUNES AND MORE\nThis tuning app gives you settings for many different situations. Set up vehicles for track, balanced road driving, highway runs, touge, time attack, drifting, drag racing, rally or off-road use. Select the tune type that fits what you are building and where you plan to drive it.\n\nLEARN HOW TO QUICKLY FINE-TUNE\nAdjust the overall balance, turn entry balance, turn exit balance, ride stiffness, roll stiffness in seconds.\n\nRETUNE GEARS WITH EASE\nIncludes a gearing calculator option that lets you match transmission upgrades to engine swaps or major power upgrades.\n\nTUNES ARE TAILORED TO EACH CAR\n1550+ vehicles covering Forza Horizon 6, FM '23, and earlier games. With free monthly updates for new cars and tracks!\n\nACCURATE FORMULAS\nForzaTune Pro builds a model of your car using your inputs and our vehicle and track databases. This model helps us make original, balanced tunes. Formulas are based on race engineering and adjusted for Forza. Results are also tested extensively with a gamepad and steering wheel/pedal set.\n\nSAVE AND MANAGE YOUR TUNES\nSave, edit, search and back up all of your tunes. Export and import options let you transfer your tunes to new devices or friends easily without logins or accounts.\n\n-----\nFAQs\n-----\nQ: Is this for beginners or experienced tuners?\nA: Both. Experienced tuners use it to save time and typically run higher oversteer settings. Newer tuners use it to learn how to tune and make sure the cars are stable after upgrading.\n\nQ: How do I use the app?\nA: Copy several car details from the game into ForzaTune, hit \"Calculate\" and copy the results into the tuning menu in Forza Motorsport or Forza Horizon. There is also a series of video tutorials on YouTube to get you started.\n\nQ: What settings and upgrades do I need?\nA: You will need racing upgrades like suspension, braking, anti-roll bars, and differential to change the values in the tuning menu. You can also use drift, rally and adjustable stock suspensions when available (like off-road buggies and some trucks in Horizon). You will also have the best results if you disable stability management (STM) and traction control (TCS) for lower class cars. Normal or simulation steering is fine.\n\nQ: Why is tuning your cars important?\nA: Upgrades can change how the car feels (for better or worse). ForzaTune lets you bring it back to a setup you can enjoy. Also, tuning doesn't affect your PI or race restrictions, so this is how you can gain an advantage in races.\n\nQ: Is ForzaTune Pro a one-time purchase?\nA: Yes, ForzaTune Pro is a one-time purchase and works offline without an account. New cars and features are included at no additional cost. ForzaTune apps have been maintained since 2009, with over 100 free content updates. Be sure to update your app for each new series or game.\n\n---\nMake your own tunes, faster with ForzaTune Pro.",
-      "bundleId": "com.flamefrontstudios.forzatune7",
-      "sellerUrl": "https://forzatune.com",
+      "description": "There are many ways to tune in Forza, but this tuning app gives you consistent results in minutes. Join thousands of players who are making tunes to fit their driving style and upgrade choices.\n\nBuild an M2 for the track, a Supra to drift across the streets of Japan, or a Mitsubishi Evo to carve through dirt trails. ForzaTune formulas are based on years of expert tuner feedback, yet flexible enough for different upgrades and players.\n\nThe built-in tune customization means ForzaTune Pro can update the settings to match your preferences. Newer players may want a bit more stability, while more experienced players can create tunes that are on edge.\n\nWith the pro version you also get an intelligent gearing calculator, the ability to save tunes, and finer control over your tune balance.\n\nONE APP TO TUNE THEM ALL\nForzaTune Pro has support for Forza Horizon 6, Forza Motorsport (2023), Forza Horizon 5, Forza Horizon 4, Forza Motorsport 7 and also includes most vehicles in earlier entries.\n\nMAKE RACE, STREET, DRIFT, RALLY TUNES AND MORE\nCreate a tune for track, balanced road driving, highway runs, touge, time attack, drifting, drag racing, rally or off-road use.\n\nLEARN HOW TO QUICKLY FINE-TUNE\nAdjust the overall balance, turn entry balance, turn exit balance, ride stiffness, roll stiffness in seconds.\n\nRETUNE GEARS WITH EASE\nIncludes a gearing calculator option that lets you match transmission upgrades to engine swaps or major power upgrades.\n\nTUNES ARE TAILORED TO EACH CAR\n1550+ vehicles covering Forza Horizon 6, FM '23, and earlier games. With free monthly updates for new cars and tracks!\n\nACCURATE FORMULAS\nForzaTune Pro builds a model of your car using your inputs and our vehicle and track databases. This model helps us make original, balanced tunes. Formulas are based on race engineering and adjusted for Forza. Results are also tested extensively with a gamepad and steering wheel/pedal set.\n\nSAVE AND MANAGE YOUR TUNES\nSave, edit, search and back up all of your tunes. Export and import options let you transfer your tunes to new devices or friends easily without logins or accounts.\n\n-----\nFAQs\n-----\nQ: Is this for beginners or experienced tuners?\nA: Both. Experienced tuners use it to save time and typically run higher oversteer settings. Newer tuners use it to learn how to tune and make sure the cars are stable after upgrading.\n\nQ: How do I use the app?\nA: Copy several car details from the game into ForzaTune, hit \"Calculate\" and copy the results into the tuning menu in Forza Motorsport or Forza Horizon. There is also a series of video tutorials on YouTube to get you started.\n\nQ: What settings and upgrades do I need?\nA: You will need racing upgrades like suspension, braking, anti-roll bars, and differential to change the values in the tuning menu. You can also use drift, rally and adjustable stock suspensions when available (like off-road buggies and some trucks in Horizon). You will also have the best results if you disable stability management (STM) and traction control (TCS) for lower class cars. Normal or simulation steering is fine.\n\nQ: Why is tuning your cars important?\nA: Upgrades can change how the car feels (for better or worse). ForzaTune lets you bring it back to a setup you can enjoy. Also, tuning doesn't affect your PI or race restrictions, so this is how you can gain an advantage in races.\n\nQ: Are updates included?\nA: Yes, ForzaTune apps have been maintained since 2009, with over 100 free content updates. Be sure to update your app for each new series or game.\n\n---\nMake your own tunes, faster with ForzaTune Pro.",
       "averageUserRatingForCurrentVersion": 4.43207,
-      "averageUserRating": 4.43207,
       "trackCensoredName": "ForzaTune Pro",
+      "trackViewUrl": "https://apps.apple.com/us/app/forzatune-pro/id1356726417?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.43207,
+      "sellerUrl": "https://forzatune.com",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "27480064",
       "formattedPrice": "$5.99",
-      "contentAdvisoryRating": "4+",
       "userRatingCountForCurrentVersion": 368,
-      "trackViewUrl": "https://apps.apple.com/us/app/forzatune-pro/id1356726417?uo=4",
       "trackContentRating": "4+",
-      "releaseDate": "2018-05-08T19:53:32Z",
       "userRatingCount": 368,
       "country": "USA"
     }

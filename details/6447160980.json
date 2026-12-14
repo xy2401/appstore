@@ -243,7 +243,13 @@
       "userRatingCount": 962557
     },
     {
+      "artistViewUrl": "https://apps.apple.com/jp/developer/tiktok-ltd/id1322881000?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/7a/22/b17a2291-45c6-e261-e584-28e7609b5a29/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/7a/22/b17a2291-45c6-e261-e584-28e7609b5a29/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -378,19 +384,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [
-        "まれ／軽度なコンテスト",
-        "まれ／軽度なアニメまたはファンタジーバイオレンス",
-        "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
-        "まれ／軽度なバイオレンス",
-        "まれ／軽度な性的表現またはヌード",
-        "まれ／軽度なホラーまたは恐怖に関するテーマ",
-        "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及",
-        "まれ／軽度な成人向けまたはわいせつなテーマ"
-      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/f0/c2/b7f0c2af-17fc-243a-ffae-7296fadb071d/1ff60811-f2dd-4f1c-a4c1-6bc72ea50d4b_creative_image_0c3c1726925be57dcb85961acfcce37c_origin.jpeg/392x696bb.jpg",
@@ -405,32 +398,46 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/35/1e/e6/351ee6c2-fd9c-ef70-b24e-b52624f6c949/cfa109b3-edc8-493f-b688-9ca1473adf32_pad4.png/576x768bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/89/74/fe8974df-c754-efc6-ebc8-151162467fb1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/89/74/fe8974df-c754-efc6-ebc8-151162467fb1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/89/74/fe8974df-c754-efc6-ebc8-151162467fb1/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/jp/developer/tiktok-ltd/id1322881000?uo=4",
-      "releaseNotes": "TikTokをもっと快適にご利用いただけるようにするため、複数のバグを修正し、機能をアップデートしました。",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/7a/22/b17a2291-45c6-e261-e584-28e7609b5a29/AppIcon_TikTok-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "advisories": [
+        "まれ／軽度なアニメまたはファンタジーバイオレンス",
+        "まれ／軽度な過激な言葉遣いまたは下品なユーモア",
+        "まれ／軽度なコンテスト",
+        "まれ／軽度なバイオレンス",
+        "まれ／軽度なホラーまたは恐怖に関するテーマ",
+        "まれ／軽度な性的表現またはヌード",
+        "まれ／軽度な成人向けまたはわいせつなテーマ",
+        "まれ／軽度なアルコール、タバコ、ドラッグの使用または言及"
+      ],
+      "contentAdvisoryRating": "12+",
+      "trackCensoredName": "TikTok Lite",
+      "trackViewUrl": "https://apps.apple.com/jp/app/tiktok-lite/id6447160980?uo=4",
+      "averageUserRating": 4.79688,
+      "artistId": 1322881000,
       "artistName": "TikTok Ltd.",
       "genres": [
         "エンターテインメント"
       ],
-      "artistId": 1322881000,
-      "trackId": 6447160980,
-      "trackName": "TikTok Lite",
-      "releaseDate": "2023-06-09T07:00:00Z",
+      "price": 0,
+      "minimumOsVersion": "15.0",
+      "genreIds": [
+        "6016"
+      ],
+      "isVppDeviceBasedLicensingEnabled": true,
       "primaryGenreName": "Entertainment",
       "primaryGenreId": 6016,
-      "sellerName": "TIKTOK PTE. LTD.",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-01T11:49:31Z",
-      "version": "48.0.0",
+      "currentVersionReleaseDate": "2026-12-08T02:45:06Z",
+      "releaseDate": "2023-06-09T07:00:00Z",
+      "trackId": 6447160980,
+      "trackName": "TikTok Lite",
+      "releaseNotes": "気に入ったTikTokコンテンツを、これまでよりずっと簡単に、お友達にシェアできるようになりました。",
+      "version": "48.1.0",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "TikTokLiteには、面白い動画やためになる動画、グルメやペット、音楽、ゲーム、スポーツなどなど、多様なジャンルの動画がたくさん。あなたの好きな動画がきっと見つかります。\n\nまた、従来に比べて少ないデータ容量でより早く、より快適な動画体験をお楽しみいただくことができます。\n\nぜひTikTokLiteの世界を楽しみながら、充実した毎日を送ってください！",
+      "averageUserRatingForCurrentVersion": 4.79688,
+      "bundleId": "com.ss.iphone.ugc.tiktok.lite",
       "sellerUrl": "http://www.tiktok.com",
-      "averageUserRatingForCurrentVersion": 4.79718,
-      "averageUserRating": 4.79718,
-      "trackCensoredName": "TikTok Lite",
       "languageCodesISO2A": [
         "AR",
         "BN",
@@ -474,19 +481,12 @@
         "UZ",
         "VI"
       ],
-      "fileSizeBytes": "1122166784",
+      "fileSizeBytes": "1130972160",
       "formattedPrice": "無料",
-      "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 1030129,
-      "trackViewUrl": "https://apps.apple.com/jp/app/tiktok-lite/id6447160980?uo=4",
+      "userRatingCountForCurrentVersion": 1033584,
       "trackContentRating": "12+",
-      "bundleId": "com.ss.iphone.ugc.tiktok.lite",
-      "minimumOsVersion": "15.0",
-      "price": 0,
-      "genreIds": [
-        "6016"
-      ],
-      "userRatingCount": 1030129,
+      "sellerName": "TIKTOK PTE. LTD.",
+      "userRatingCount": 1033584,
       "country": "JPN"
     }
   ]

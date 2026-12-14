@@ -2,6 +2,9 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/de/developer/alexander-loth/id1800426223?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/58/1f/bc581f69-71ca-bee7-7fbd-0440fbdf220e/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/58/1f/bc581f69-71ca-bee7-7fbd-0440fbdf220e/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/af/e5/faafe547-04fe-4db4-cbad-e5b8795bad96/iphone_6_9_01_hero.png/320x480bb.jpg",
@@ -28,15 +31,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/69/84/cb698461-34e6-dff0-410f-6cf531ea2ef7/ipad_pro_13_10_short_links.png/360x480bb.jpg"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/5b/5b/045b5bef-bf04-0634-ebdf-7c3e7e8f6a06/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/5b/5b/045b5bef-bf04-0634-ebdf-7c3e7e8f6a06/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/5b/5b/045b5bef-bf04-0634-ebdf-7c3e7e8f6a06/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/de/developer/alexander-loth/id1800426223?uo=4",
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/58/1f/bc581f69-71ca-bee7-7fbd-0440fbdf220e/AppIconPro-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "features": [
         "iosUniversal"
       ],
-      "advisories": [],
-      "kind": "software",
       "supportedDevices": [
         "MacDesktop-MacDesktop",
         "iPhone5s-iPhone5s",
@@ -172,10 +170,15 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "releaseNotes": "- NEU: Adaptive Mehrspalten-Layouts für iPad und größere Displays mit einheitlicher Kachel-Ausrichtung auf der Startseite, zweispaltigen Ansichten für Filter und Weiterleitungen sowie breiteren Editor-Sheets.\n- NEU: Live-Schutzstatistiken erscheinen in breiten Layouts direkt auf der Startseite, ergänzt durch einen lokalen CRED-1-Domain-Check und eine Übersicht der Schutzaktivität im Tab Glaubwürdigkeit.\n- VERBESSERT: Dezente Vektor-Radarnetz-Grafiken auf den Karten für Statistiken und CRED-1, optischer Feinschliff im hellen und dunklen Erscheinungsbild sowie schlankere Mac-Builds für Apple Silicon.",
-      "sellerUrl": "https://trackless.alexloth.com/",
-      "averageUserRating": 4.58333,
+      "advisories": [],
+      "kind": "software",
       "trackCensoredName": "Trackless Links Pro: URL+",
+      "trackViewUrl": "https://apps.apple.com/de/app/trackless-links-pro-url/id6754613166?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.59459,
+      "releaseNotes": "- Lokales Umschreiben von t.co-Links auf X behoben, sodass sowohl direkte Links im Beitrag als auch Link-Vorschaukarten direkt zum Ziel führen, wenn Kurzlinks auf „Nur auf diesem Gerät“ steht (Anpassungen -> Datenschutz & Bereinigung -> Kurzlinks).\n- Neue Option „Kurzlinks“ pro Aktion in Kurzbefehlen (Der App-Einstellung folgen, Nie, Immer) sowie ein kurzer Hinweis vor dem Auflösen von Links mit empfängerbezogenen Tracking-Tokens.\n- Optionale Teilen-ID-Bereinigung um YouTubes neuen Parameter „is“ und Reddits „share_id“ erweitert (aktivierbar unter Anpassungen -> Datenschutz & Bereinigung -> Teilen-IDs entfernen, standardmäßig aus) sowie Erkennung für goo.gle-Kurzlinks ergänzt.\n- Gebündelten CRED-1-Datensatz auf v2026-12-09 aktualisiert und „App öffnen“ im Safari-Popover auf dem Mac robuster gemacht.",
+      "averageUserRatingForCurrentVersion": 4.59459,
+      "sellerUrl": "https://trackless.alexloth.com/",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -187,39 +190,36 @@
         "ES",
         "ZH"
       ],
-      "fileSizeBytes": "23911424",
+      "fileSizeBytes": "24263680",
       "formattedPrice": "9,99 €",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 36,
-      "trackViewUrl": "https://apps.apple.com/de/app/trackless-links-pro-url/id6754613166?uo=4",
+      "userRatingCountForCurrentVersion": 37,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 4.58333,
+      "artistName": "Alexander Loth",
+      "artistId": 1800426223,
+      "bundleId": "com.alexloth.Trackless-Links-Pro",
+      "releaseDate": "2025-10-29T07:00:00Z",
+      "trackId": 6754613166,
+      "trackName": "Trackless Links Pro: URL+",
+      "genreIds": [
+        "6002",
+        "6007"
+      ],
+      "minimumOsVersion": "15.7",
+      "primaryGenreName": "Utilities",
+      "primaryGenreId": 6002,
+      "sellerName": "Alexander Loth",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-12-11T20:19:12Z",
+      "version": "4.8.2",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "Sauberere Links. Ruhigeres Safari. Auf iPhone, iPad und Mac.\n\nTrackless Links Pro entfernt versteckte Tracking-Codes aus Links, prüft Webadressen auf Phishing, bevor du sie öffnest, und gibt dir ruhige Kontrolle darüber, wie sich Websites in Safari verhalten - alles direkt auf deinem Gerät.\n\nEIN KAUF FÜR IPHONE, IPAD & MAC\nEnthält native Apps, Safari-Erweiterungen, Link-Bereinigung im Teilen-Menü und iCloud-Sync auf allen deinen Apple-Geräten. Du besitzt Trackless Links für iPhone und iPad bereits? Wechsle mit dem App Store Bundle und zahle nur die Differenz.\n\nÜBERALL SAUBERE LINKS\n- Automatische Bereinigung in Safari: Entfernt versteckte Tracking-Parameter beim Surfen, ohne Seiten auszubremsen und ohne dein VPN anzutasten.\n- Teilen-Menü & Mac-Teilen-Menü: Bereinige jeden Link in einer Nachricht oder einem Artikel direkt aus Mail, Nachrichten, Notizen und anderen Apps - oder teile jeden bereinigten Link als trackerfreien QR-Code.\n- Kurzlink-Vorschau: Zeigt auf Wunsch, wohin verkürzte Links wirklich führen, bevor du sie besuchst.\n\nSICHERHEIT & GLAUBWÜRDIGKEIT AUF EINEN BLICK\n- Lokale Link-Sicherheit & sicherer QR-Scanner: Erkenne täuschende Nachahmer-Domains, Phishing-Tricks und versteckte QR-Ziele auf deinem Gerät, bevor Safari sie öffnet.\n- Optionale Quellen-Warnungen: Weist dezent auf bekannte Desinformations-Domains hin - mit einem offenen, peer-reviewten Datensatz, der komplett auf deinem Gerät liegt.\n\nRUHIGE SAFARI-ANPASSUNGEN (ALLE OPTIONAL)\n- Links in Safari behalten, statt in externe Apps zu springen\n- Videos auf YouTube und im Web mit einem Tipp im Bild-in-Bild ansehen\n- Automatisch startende Videos und Audio blockieren\n- Websites mit integrierten oder eigenen Regeln automatisch weiterleiten\n- Textauswahl wiederherstellen, Wiedergabegeschwindigkeit sperren, Cookie-Banner ausblenden oder Seiten in Web-Archiven öffnen\n\nMIT RESPEKT GEBAUT\nEinmalkauf. Kein Abo. Kein Konto. Keine Analyse-Tools und keine Cloud-Server. Alles läuft lokal auf deinen Geräten.\n\nSupport & Feedback: https://github.com/aloth/trackless-links/issues\nNutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
       "genres": [
         "Dienst­programme",
         "Produktivität"
       ],
       "price": 9.99,
-      "bundleId": "com.alexloth.Trackless-Links-Pro",
-      "releaseDate": "2025-10-29T07:00:00Z",
-      "minimumOsVersion": "15.7",
-      "genreIds": [
-        "6002",
-        "6007"
-      ],
-      "primaryGenreName": "Utilities",
-      "primaryGenreId": 6002,
-      "sellerName": "Alexander Loth",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-06T16:25:18Z",
-      "version": "4.8",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "Schluss mit Links voller Tracking-Codes! Trackless Links Pro (Universal für iPhone, iPad & Mac) säubert jeden Link, prüft Links lokal auf Phishing, blockiert Cookie-Banner und gibt dir die volle Kontrolle über Safari auf allen Apple-Geräten.\n\nEIN KAUF: IPHONE, IPAD & MAC\nEnthält die native macOS-App und Safari-Erweiterung für Mac zusätzlich zu iPhone und iPad, inklusive optionalem iCloud-Sync. Du besitzt bereits die iOS-Standardversion? Im App Store Upgrade-Bundle zahlst du nur die Preisdifferenz.\n\nFUNKTIONIERT NEBEN DEINEM VPN\nKein VPN-Profil, keine DNS-Einstellungen nötig: Trackless Links Pro läuft problemlos parallel zu jedem VPN.\n\nSAUBERE LINKS. KEIN TRACKING.\nJeder Link wird automatisch gesäubert. Keine utm_source, fbclid oder gclid mehr. Teile Links ohne Tracking-Ballast.\n\nLINKS IN SAFARI BEHALTEN\nGenervt davon, dass Klicks dich in Instagram, X, YouTube, TikTok, Reddit, LinkedIn, Pinterest oder Spotify werfen? Aktiviere \"In Safari öffnen\" pro Seite und Links bleiben dort, wo du willst: in deinem Browser. Eigene Domains gehen auch. Standardmäßig alles aus.\n\nINTELLIGENTE WEITERLEITUNGEN\nÜberspringe nervige Zwischenseiten. Leite Twitter/X zu XCancel, Reddit zu Old Reddit, YouTube zu Invidious, Google Maps zu Apple Maps und mehr. Eigene Regeln mit Text oder Regex. Über 20 Datenschutz-Weiterleitungen integriert.\n\nQUELLEN-GLAUBWÜRDIGKEIT: WISSEN VOR DEM KLICK\nTrackless Links Pro warnt dich, wenn du Seiten besuchst, die für Falschinformationen, Fake News oder Verschwörungstheorien bekannt sind. Basierend auf CRED-1, einem offenen, peer-reviewten Datensatz mit 2.672 Domains.\n\n• Abgestufte Banner: hohes Risiko (rot), erhöht (orange), moderat (gelb)\n• Pro Seite ausblenden oder mit einem Tipp zur Sicherheit zurück\n• Optionale CRED-1 Auto-Updates halten den Datensatz aktuell\n• 100 % auf dem Gerät, keine Daten verlassen dein Handy\n• Standardmäßig aus, aktivierbar im Glaubwürdigkeits-Tab\n\nBROWSER-TWEAKS, DIE WIRKLICH FUNKTIONIEREN\nÜbernimm die Kontrolle über nervige Website-Verhaltensweisen:\n• Autoplay von Videos und Audio blockieren\n• Bild-in-Bild für jedes Video, auch YouTube auf der kostenlosen Version (Wischen, Sperren oder lange aufs Video drücken)\n• Textauswahl auf geschützten Seiten erzwingen\n• Wiedergabegeschwindigkeit auf allen Seiten sperren\n• Cookie-Banner ausblenden (experimentell)\n• Dark Mode auf jeder Website erzwingen\n• Zoom-Beschränkungen auf mobilen Seiten entfernen\n• Ablenkende Animationen reduzieren\n\nECHTE PRIVATSPHÄRE, KEINE LEEREN VERSPRECHEN\nKeine Analysen. Kein Tracking. Keine Cloud-Verarbeitung. Links werden ausschließlich auf deinem Gerät gesäubert, deine Surfdaten bleiben unter deiner Kontrolle.\n\nHAUPTFUNKTIONEN\n• Universeller Kauf: iPhone, iPad und Mac inklusive\n• Quellen-Glaubwürdigkeitswarnungen via CRED-1\n• \"In Safari öffnen\"-Regeln pro Domain\n• 100 % privat, keinerlei Datensammlung\n• Native Apps mit voller Parität auf allen Plattformen\n• Sofortige iCloud-Synchronisierung\n• Teilen-Funktion bereinigt alle Links in einem Text, aus jeder App\n• Kurzlinks von t.co, bit.ly, TikTok und Reddit auf Wunsch auflösen\n• Funktioniert neben deinem VPN: kein VPN-Profil, keine DNS-Einstellungen\n• Unbegrenzt eigene Filter und Weiterleitungsregeln\n• Regex-Unterstützung für fortgeschrittene Muster\n• Läuft, bevor Seiten fertig geladen sind\n• Kein Akkuverbrauch, keine Hintergrundaktivität\n• Säubert Links auch offline\n\nMIT RESPEKT ENTWICKELT\nKlare Sprache. Volle Nutzerkontrolle. Keine Dark Patterns. Kein Abo. Ein fairer Preis für alle Plattformen.\n\nSUPPORT\nFragen oder Ideen? https://github.com/aloth/trackless-links/issues\n\nDATENSCHUTZ-VERSPRECHEN\nKein Tracking. Keine Analysen. Keine Datenspeicherung. Deine Links werden auf deinem Gerät gesäubert.\n\nNUTZUNGSBEDINGUNGEN\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n\nBEREIT, OHNE TRACKING ZU SURFEN?\nLade Trackless Links Pro. Saubere Links. Echte Privatsphäre. Deine Regeln.",
-      "trackId": 6754613166,
-      "trackName": "Trackless Links Pro: URL+",
-      "artistId": 1800426223,
-      "artistName": "Alexander Loth",
-      "userRatingCount": 36,
+      "userRatingCount": 37,
       "country": "DEU"
     }
   ]

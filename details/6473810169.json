@@ -2,7 +2,9 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/93/a6/3893a666-6eae-61b4-225c-d5661122c5e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/a9/87/8ea98775-72eb-6088-884a-76a16c4acc84/App_1__U00281290_U0029.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9e/e6/22/9ee6222e-475a-72c1-90d1-358e7a14b95d/App_2__U00281290_U0029.png/320x480bb.jpg",
@@ -10,12 +12,10 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/a9/b1/90a9b1a8-b0f5-d027-3f5d-cfbd698bfb8c/App_4__U00281290_U0029.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/b4/bd/21b4bd52-0667-6216-48ff-1e9fd3d4f443/App_5__U00281290_U0029.png/320x480bb.jpg"
       ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/93/a6/3893a666-6eae-61b4-225c-d5661122c5e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/93/a6/3893a666-6eae-61b4-225c-d5661122c5e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/93/a6/3893a666-6eae-61b4-225c-d5661122c5e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/fr/developer/ticketnunc/id1719894434?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/93/a6/3893a666-6eae-61b4-225c-d5661122c5e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/93/a6/3893a666-6eae-61b4-225c-d5661122c5e2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+      "isGameCenterEnabled": false,
       "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -153,20 +153,20 @@
       ],
       "advisories": [],
       "kind": "software",
-      "averageUserRating": 4.70221,
-      "releaseNotes": "Nouveautés de la version 1.4.7\n\n• Refonte de la page \"Mon Profil\",  les spectacles que vous allez voir s'ajoutent automatiquement à votre journal\n• Consultez vos listes d'envies et soyez notifier lorsque les prochains tickets sont en ventes\n• Amélioration du feed\n• Correction de bugs",
-      "averageUserRatingForCurrentVersion": 4.70221,
       "sellerUrl": "https://ticketnunc.com",
-      "trackCensoredName": "TicketNunc",
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "129756160",
       "formattedPrice": "Gratuit",
-      "contentAdvisoryRating": "4+",
-      "userRatingCountForCurrentVersion": 272,
-      "trackViewUrl": "https://apps.apple.com/fr/app/ticketnunc/id6473810169?uo=4",
+      "userRatingCountForCurrentVersion": 294,
       "trackContentRating": "4+",
+      "averageUserRatingForCurrentVersion": 4.71429,
+      "trackCensoredName": "TicketNunc",
+      "trackViewUrl": "https://apps.apple.com/fr/app/ticketnunc/id6473810169?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.71429,
+      "releaseNotes": "Nouveautés de la version 1.4.7\n\n• Refonte de la page \"Mon Profil\",  les spectacles que vous allez voir s'ajoutent automatiquement à votre journal\n• Consultez vos listes d'envies et soyez notifier lorsque les prochains tickets sont en ventes\n• Amélioration du feed\n• Correction de bugs",
       "artistId": 1719894434,
       "artistName": "TicketNunc",
       "genres": [
@@ -179,10 +179,10 @@
       "genreIds": [
         "6016"
       ],
-      "primaryGenreName": "Entertainment",
-      "primaryGenreId": 6016,
       "trackId": 6473810169,
       "trackName": "TicketNunc",
+      "primaryGenreName": "Entertainment",
+      "primaryGenreId": 6016,
       "sellerName": "TICKETNUNC",
       "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-24T22:08:56Z",
@@ -190,7 +190,7 @@
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Le concept \nEn bref, TicketNunc est le last minute des places de spectacle invendues, le TooGoodToGo de la culture ! Bénéficiez d’une offre diverse et variée de pièces de théâtre inédites. Du classique au contemporain, en passant par l’expérimental et le jeune public, TicketNunc vous permettra de redécouvrir le spectacle vivant à un prix abordable proche de chez vous. Les pièces sauront transmettre authenticité et émotion à ceux qui y assistent. \n\nL’application \nL’application est simple et intuitive d’utilisation. Créez-vous un compte en renseignant nom, prénom, mail et créez-vous un mot de passe : rien de plus simple. Vous aurez ensuite accès à un large catalogue de pièces. Généralement, vous trouverez sur TicketNunc des représentations qui se jouent dans les jours voire les heures qui viennent. Ne tardez donc pas à prendre votre place car elles sont très limitées et partent très vite ! \n\nNotre ambition\nLa consommation de la culture a muté vers une offre digitale et ce, aux dépens du vivant. Les salles de spectacle souffrent de surcroit d’un manque de visibilité et d’audience après ce changement de paradigme culturel. TicketNunc entend donc changer les habitudes culturelles en rendant accessible le théâtre vivant à tous. Aidez-nous et aidez les salles en téléchargeant TicketNunc !",
-      "userRatingCount": 272,
+      "userRatingCount": 294,
       "country": "FRA"
     }
   ]

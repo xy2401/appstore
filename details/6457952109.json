@@ -3,6 +3,8 @@
   "results": [
     {
       "artistViewUrl": "https://apps.apple.com/jp/developer/nomura-research-institute-ltd/id1278825861?uo=4",
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/ad/d4/72add453-1da1-3e26-6203-5708e0fe9126/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/ad/d4/72add453-1da1-3e26-6203-5708e0fe9126/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
@@ -142,6 +144,7 @@
       ],
       "advisories": [],
       "kind": "software",
+      "features": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/ad/d4/72add453-1da1-3e26-6203-5708e0fe9126/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/f2/da/04f2da8b-45cd-bcc0-3837-922dbf2f06f9/6d274185-f9fd-46b6-9eb3-602d292f7f88_top.png/392x696bb.png",
@@ -149,10 +152,7 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/35/db/cd35db35-183e-d1d4-cded-3b352b7a3a9c/e15d89f8-8920-4a8c-9778-dd8ec9656645_card-yomitori.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/e6/1f/93e61f4f-2c2f-f2e2-6cec-76b25a271cbf/860917e3-893a-4caa-9233-e4deab87aee9_honnin-kakunin-kanryo.png/392x696bb.png"
       ],
-      "features": [],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "averageUserRating": 1.93959,
+      "averageUserRating": 1.91486,
       "trackCensoredName": "e-NINSHO本人確認サービス",
       "trackViewUrl": "https://apps.apple.com/jp/app/e-ninsho%E6%9C%AC%E4%BA%BA%E7%A2%BA%E8%AA%8D%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/id6457952109?uo=4",
       "contentAdvisoryRating": "4+",
@@ -162,33 +162,33 @@
         "ビジネス"
       ],
       "price": 0,
-      "bundleId": "jp.co.nri.sdx.ios.apps.general",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseDate": "2023-09-29T07:00:00Z",
-      "sellerName": "Nomura Research Institute,Ltd.",
+      "releaseNotes": "■新規機能を追加しました。",
+      "minimumOsVersion": "16.0",
       "trackId": 6457952109,
       "trackName": "e-NINSHO本人確認サービス",
-      "minimumOsVersion": "16.0",
+      "releaseDate": "2023-09-29T07:00:00Z",
+      "sellerName": "Nomura Research Institute,Ltd.",
       "primaryGenreName": "Business",
       "primaryGenreId": 6000,
+      "genreIds": [
+        "6000"
+      ],
+      "isVppDeviceBasedLicensingEnabled": true,
       "currentVersionReleaseDate": "2026-11-20T05:00:44Z",
-      "releaseNotes": "■新規機能を追加しました。",
       "version": "3.1.25",
       "wrapperType": "software",
       "currency": "JPY",
       "description": "e-NINSHO本人確認サービスは、株式会社野村総合研究所が提供する「e-NINSHOサービス」でご利用いただくアプリです。\n\ne-NINSHOサービスを利用する民間企業等からの依頼に基づき、公的個人認証によりユーザーの本人確認を行い、依頼元にユーザー情報を提供します。\n\n本アプリはアプリ単独では利用できません。e-NINSHOサービスをご利用の民間企業等のWebサイトからアプリが呼び出されることで、ご利用いただけます。",
+      "bundleId": "jp.co.nri.sdx.ios.apps.general",
+      "userRatingCountForCurrentVersion": 646,
+      "averageUserRatingForCurrentVersion": 1.91486,
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "3198976",
       "formattedPrice": "無料",
-      "userRatingCountForCurrentVersion": 629,
       "trackContentRating": "4+",
-      "averageUserRatingForCurrentVersion": 1.93959,
-      "genreIds": [
-        "6000"
-      ],
-      "userRatingCount": 629,
+      "userRatingCount": 646,
       "country": "JPN"
     }
   ]

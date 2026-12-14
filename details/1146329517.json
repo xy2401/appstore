@@ -2,10 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/fr/developer/soft-applications-llc/id1046332419?uo=4",
+      "isGameCenterEnabled": false,
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/af/63/95/af63957c-c2e6-9ce2-6ac5-a5982c676202/AppIcon-0-1x_U007emarketing-0-85-220-0-5.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/af/63/95/af63957c-c2e6-9ce2-6ac5-a5982c676202/AppIcon-0-1x_U007emarketing-0-85-220-0-5.png/100x100bb.jpg",
+      "features": [],
       "supportedDevices": [
         "iPad2Wifi-iPad2Wifi",
         "iPad23G-iPad23G",
@@ -152,7 +153,6 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/78/e5/29/78e529d4-a640-6f26-b924-3eba4a5bddd6/mzl.ozlvievl.png/392x696bb.png",
@@ -164,46 +164,46 @@
       "ipadScreenshotUrls": [],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/af/63/95/af63957c-c2e6-9ce2-6ac5-a5982c676202/AppIcon-0-1x_U007emarketing-0-85-220-0-5.png/512x512bb.jpg",
-      "features": [],
-      "averageUserRating": 0,
+      "advisories": [],
       "trackCensoredName": "Flight Simulator",
+      "releaseNotes": "Perks for frequent fliers",
+      "averageUserRating": 0,
       "trackViewUrl": "https://apps.apple.com/fr/app/flight-simulator/id1146329517?uo=4",
       "contentAdvisoryRating": "4+",
       "artistId": 1046332419,
       "artistName": "Soft Applications, LLC",
-      "bundleId": "com.soft.FlightSimulator",
+      "genres": [
+        "Voyages",
+        "Utilitaires"
+      ],
       "price": 1.99,
-      "minimumOsVersion": "9.0",
-      "trackName": "Flight Simulator",
-      "trackId": 1146329517,
-      "currentVersionReleaseDate": "2019-06-26T15:24:21Z",
       "releaseDate": "2019-02-05T17:45:36Z",
+      "currentVersionReleaseDate": "2019-06-26T15:24:21Z",
+      "trackId": 1146329517,
+      "trackName": "Flight Simulator",
+      "minimumOsVersion": "9.0",
       "genreIds": [
         "6003",
         "6002"
       ],
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Soft Applications, LLC",
       "primaryGenreName": "Travel",
       "primaryGenreId": 6003,
-      "sellerName": "Soft Applications, LLC",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "releaseNotes": "Perks for frequent fliers",
       "version": "1.0.3",
       "wrapperType": "software",
       "currency": "EUR",
       "description": "Flight Simulator is an ode to airplane mode. \n\nIt celebrates the best part of air travel: peaceful solitude. \n\nChoose a destination, enable airplane mode, and enjoy.",
+      "bundleId": "com.soft.FlightSimulator",
       "averageUserRatingForCurrentVersion": 0,
-      "sellerUrl": "https://flightsimulator.soft.works",
-      "userRatingCountForCurrentVersion": 0,
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "16760832",
       "formattedPrice": "1,99 €",
+      "userRatingCountForCurrentVersion": 0,
       "trackContentRating": "4+",
-      "genres": [
-        "Voyages",
-        "Utilitaires"
-      ],
+      "sellerUrl": "https://flightsimulator.soft.works",
       "userRatingCount": 0,
       "country": "FRA"
     }

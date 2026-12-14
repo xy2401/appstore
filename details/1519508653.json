@@ -225,6 +225,9 @@
       "userRatingCount": 1190
     },
     {
+      "isGameCenterEnabled": false,
+      "advisories": [],
+      "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/1c/5c/f91c5c0b-cc5c-cb34-e9fc-4a455b582c13/bdd74386-b4a8-4bba-88e3-5bd0326d8342_iphone_viking.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/a7/68/28a7682c-373d-9ad3-c8be-7b7cded28000/6479d4c1-ea02-4e08-b3f8-bec63281cf62_iphone_dragon.png/392x696bb.png",
@@ -248,10 +251,12 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "isGameCenterEnabled": false,
       "artistViewUrl": "https://apps.apple.com/jp/developer/hexanomad/id1519508655?uo=4",
       "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "features": [
+        "iosUniversal"
+      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -386,11 +391,28 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "advisories": [],
-      "kind": "software",
-      "features": [
-        "iosUniversal"
+      "genres": [
+        "グラフィック／デザイン"
       ],
+      "artistId": 1519508655,
+      "artistName": "Hexanomad",
+      "releaseNotes": "• Poly Haven\n- ファイルのプリセットにPoly Havenの3Dモデル\n- テクスチャやモデルのダウンロード前に1K、2K、4Kを選択\n\n• シェイプ\n- 帯：延長で遠いガイドの先も最大値を維持、反転でガイドを入れ替え\n- マスク：シェイプ編集中にメッシュ上のマスクをプレビュー\n- 設定：塗りと輪郭の不透明度、ツールごとの色\n\n• 取り出し\n- 内側：リラックスはスカルプトの細部を保持、スムーズは細部をならす\n- 境界のみ：壁のスムーズ、硬い角を保つオプション付き\n\n• リピーター\n- ランダム化：ランダムな値の代わりに各コピーへ同じ量を加算\n- 放射状とサーフェスリピーター：交互で1つおきにコピーを回転\n- チューブのワープが面の各辺にフィット、範囲をビューポートに表示\n\n• カーブとプリミティブ\n- ハンドルの長押し：オフにする、または遅延を変更\n- キャップとテキストのベベルがプロファイルの鋭い角を保持、専用のフェースグループに\n\n• スカルプト\n- DynTopoが小さく絡まった部分を除去\n- ボクセルリメッシュ：グループごとに、各フェースグループを個別にリメッシュ\n\n• 読み込みと書き出し\n- 書き出す：各オブジェクトをリピーターのコピーと結合\n- トポロジーを保持でOBJを読み込むとファイルの法線を保持、マテリアル > 法線をリセットで削除\n\n• インターフェース\n- シーンリスト：グループとカメラが見分けやすく\n- マテリアルを長押しで名前変更または削除\n- 履歴のリプレイ：よりなめらかなカメラ",
+      "bundleId": "com.stephaneginier.Nomad",
+      "releaseDate": "2020-08-04T07:00:00Z",
+      "genreIds": [
+        "6027"
+      ],
+      "primaryGenreName": "Graphics & Design",
+      "primaryGenreId": 6027,
+      "sellerName": "Hexanomad",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "currentVersionReleaseDate": "2026-10-23T15:24:33Z",
+      "version": "2.13",
+      "wrapperType": "software",
+      "currency": "JPY",
+      "description": "• 彫刻ツール\nクレイ、フラット化、スムーズ化、マスクなどのブラシで作品を形作ります。\nハードサーフェス用途には、ラッソ、長方形などの形状を使ったトリムブーリアンカッティングツールも使用できます。\n\n• ストロークのカスタマイズ\nフォールオフ、アルファ、タイリング、ペンシル圧力などのストロークパラメーターをカスタマイズできます。\nツールのプリセットを保存して読み込むこともできます。\n\n• ペイントツール\n頂点ペインティングで色、粗さ、メタルネスを扱います。\nマテリアルプリセットも簡単に管理できます。\n\n• レイヤー\n彫刻およびペイント操作を個別のレイヤーで記録し、作成プロセス中に簡単に反復できます。\n彫刻およびペイントの変更が記録されます。\n\n• マルチレゾリューションスカルプティング\n柔軟なワークフローのためにメッシュの複数の解像度間を行き来します。\n\n• ボクセルリメッシュ\nメッシュをすばやくリメッシュして、一様の詳細レベルを取得します。\n作成プロセスの始めに大まかな形をすばやくスケッチするために使用できます。\n\n• ダイナミックトポロジー\nブラシの下でメッシュを局所的に精製して、自動的な詳細レベルを得ます。\nレイヤーもそのまま保持でき、自動的に更新されます！\n\n• デシメート\nできるだけ多くの詳細を保持しつつ、ポリゴン数を減らします。\n\n• フェイスグループ\nフェイスグループツールを使用して、メッシュをサブグループに分割します。\n\n• 自動UVアンラップ\n自動UVアンラッパーは、アンラッピングプロセスを制御するためにフェイスグループを使用できます。\n\n• ベーキング\n頂点データ（色、粗さ、メタルネス、小規模な詳細）をテクスチャに転送します。\nまた、テクスチャデータを頂点データやレイヤーに転送することも可能です。\n\n• プリミティブ形状\n円筒、トーラス、チューブ、旋盤などのプリミティブを使用して、新しい形状をすぐに始めることができます。\n\n• PBRレンダリング\nデフォルトで美しいPBRレンダリングを提供します。光と影があります。\n彫刻の目的でより標準的なシェーディングにしたい場合は、いつでもMatCapに切り替えることができます。\n\n• ポストプロセス\nスクリーンスペースリフレクション、奥行きの深さ、アンビエントオクルージョン、トーンマッピングなど\n\n• エクスポートとインポート\nサポートされるフォーマットには、glTF、OBJ、STL、PLYファイルが含まれます。\n\n• インターフェース\nモバイルエクスペリエンス用に設計された使いやすいインターフェース。\nカスタマイズも可能です！\n\n• クアッドリメッシャー（アプリ内購入のみ）\nオブジェクトをメッシュ曲率に沿ったクアッド主体のメッシュで自動的にリメッシュします。\nガイド、フェイスグループ、密度ペインティングがサポートされています。",
+      "averageUserRatingForCurrentVersion": 4.7777,
+      "sellerUrl": "https://nomadsculpt.com/",
       "languageCodesISO2A": [
         "AR",
         "CS",
@@ -418,43 +440,22 @@
       ],
       "fileSizeBytes": "308348928",
       "formattedPrice": "¥3,000",
-      "userRatingCountForCurrentVersion": 4460,
+      "userRatingCountForCurrentVersion": 4485,
       "trackContentRating": "4+",
-      "sellerUrl": "https://nomadsculpt.com/",
-      "averageUserRatingForCurrentVersion": 4.77735,
-      "currentVersionReleaseDate": "2026-10-23T15:24:33Z",
-      "releaseNotes": "• Poly Haven\n- ファイルのプリセットにPoly Havenの3Dモデル\n- テクスチャやモデルのダウンロード前に1K、2K、4Kを選択\n\n• シェイプ\n- 帯：延長で遠いガイドの先も最大値を維持、反転でガイドを入れ替え\n- マスク：シェイプ編集中にメッシュ上のマスクをプレビュー\n- 設定：塗りと輪郭の不透明度、ツールごとの色\n\n• 取り出し\n- 内側：リラックスはスカルプトの細部を保持、スムーズは細部をならす\n- 境界のみ：壁のスムーズ、硬い角を保つオプション付き\n\n• リピーター\n- ランダム化：ランダムな値の代わりに各コピーへ同じ量を加算\n- 放射状とサーフェスリピーター：交互で1つおきにコピーを回転\n- チューブのワープが面の各辺にフィット、範囲をビューポートに表示\n\n• カーブとプリミティブ\n- ハンドルの長押し：オフにする、または遅延を変更\n- キャップとテキストのベベルがプロファイルの鋭い角を保持、専用のフェースグループに\n\n• スカルプト\n- DynTopoが小さく絡まった部分を除去\n- ボクセルリメッシュ：グループごとに、各フェースグループを個別にリメッシュ\n\n• 読み込みと書き出し\n- 書き出す：各オブジェクトをリピーターのコピーと結合\n- トポロジーを保持でOBJを読み込むとファイルの法線を保持、マテリアル > 法線をリセットで削除\n\n• インターフェース\n- シーンリスト：グループとカメラが見分けやすく\n- マテリアルを長押しで名前変更または削除\n- 履歴のリプレイ：よりなめらかなカメラ",
+      "averageUserRating": 4.7777,
       "trackCensoredName": "Nomad Sculpt",
-      "averageUserRating": 4.77735,
-      "contentAdvisoryRating": "4+",
-      "genres": [
-        "グラフィック／デザイン"
-      ],
-      "artistId": 1519508655,
-      "artistName": "Hexanomad",
-      "price": 3000,
       "trackViewUrl": "https://apps.apple.com/jp/app/nomad-sculpt/id1519508653?uo=4",
-      "releaseDate": "2020-08-04T07:00:00Z",
+      "contentAdvisoryRating": "4+",
       "trackId": 1519508653,
       "trackName": "Nomad Sculpt",
-      "genreIds": [
-        "6027"
-      ],
       "minimumOsVersion": "16.0",
-      "primaryGenreName": "Graphics & Design",
-      "primaryGenreId": 6027,
-      "sellerName": "Hexanomad",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "version": "2.13",
-      "wrapperType": "software",
-      "currency": "JPY",
-      "description": "• 彫刻ツール\nクレイ、フラット化、スムーズ化、マスクなどのブラシで作品を形作ります。\nハードサーフェス用途には、ラッソ、長方形などの形状を使ったトリムブーリアンカッティングツールも使用できます。\n\n• ストロークのカスタマイズ\nフォールオフ、アルファ、タイリング、ペンシル圧力などのストロークパラメーターをカスタマイズできます。\nツールのプリセットを保存して読み込むこともできます。\n\n• ペイントツール\n頂点ペインティングで色、粗さ、メタルネスを扱います。\nマテリアルプリセットも簡単に管理できます。\n\n• レイヤー\n彫刻およびペイント操作を個別のレイヤーで記録し、作成プロセス中に簡単に反復できます。\n彫刻およびペイントの変更が記録されます。\n\n• マルチレゾリューションスカルプティング\n柔軟なワークフローのためにメッシュの複数の解像度間を行き来します。\n\n• ボクセルリメッシュ\nメッシュをすばやくリメッシュして、一様の詳細レベルを取得します。\n作成プロセスの始めに大まかな形をすばやくスケッチするために使用できます。\n\n• ダイナミックトポロジー\nブラシの下でメッシュを局所的に精製して、自動的な詳細レベルを得ます。\nレイヤーもそのまま保持でき、自動的に更新されます！\n\n• デシメート\nできるだけ多くの詳細を保持しつつ、ポリゴン数を減らします。\n\n• フェイスグループ\nフェイスグループツールを使用して、メッシュをサブグループに分割します。\n\n• 自動UVアンラップ\n自動UVアンラッパーは、アンラッピングプロセスを制御するためにフェイスグループを使用できます。\n\n• ベーキング\n頂点データ（色、粗さ、メタルネス、小規模な詳細）をテクスチャに転送します。\nまた、テクスチャデータを頂点データやレイヤーに転送することも可能です。\n\n• プリミティブ形状\n円筒、トーラス、チューブ、旋盤などのプリミティブを使用して、新しい形状をすぐに始めることができます。\n\n• PBRレンダリング\nデフォルトで美しいPBRレンダリングを提供します。光と影があります。\n彫刻の目的でより標準的なシェーディングにしたい場合は、いつでもMatCapに切り替えることができます。\n\n• ポストプロセス\nスクリーンスペースリフレクション、奥行きの深さ、アンビエントオクルージョン、トーンマッピングなど\n\n• エクスポートとインポート\nサポートされるフォーマットには、glTF、OBJ、STL、PLYファイルが含まれます。\n\n• インターフェース\nモバイルエクスペリエンス用に設計された使いやすいインターフェース。\nカスタマイズも可能です！\n\n• クアッドリメッシャー（アプリ内購入のみ）\nオブジェクトをメッシュ曲率に沿ったクアッド主体のメッシュで自動的にリメッシュします。\nガイド、フェイスグループ、密度ペインティングがサポートされています。",
-      "bundleId": "com.stephaneginier.Nomad",
-      "userRatingCount": 4460,
+      "price": 3000,
+      "userRatingCount": 4485,
       "country": "JPN"
     },
     {
       "isGameCenterEnabled": false,
+      "advisories": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -589,11 +590,10 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
-      "features": [
-        "iosUniversal"
-      ],
-      "advisories": [],
       "kind": "software",
+      "artistViewUrl": "https://apps.apple.com/us/developer/hexanomad/id1519508655?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/1c/5c/f91c5c0b-cc5c-cb34-e9fc-4a455b582c13/bdd74386-b4a8-4bba-88e3-5bd0326d8342_iphone_viking.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/a7/68/28a7682c-373d-9ad3-c8be-7b7cded28000/6479d4c1-ea02-4e08-b3f8-bec63281cf62_iphone_dragon.png/392x696bb.png",
@@ -617,34 +617,37 @@
       ],
       "appletvScreenshotUrls": [],
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-      "artistViewUrl": "https://apps.apple.com/us/developer/hexanomad/id1519508655?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/70/77/e57077fd-5912-1df8-6e79-6514bfdc885e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
-      "releaseNotes": "• Poly Haven\n- 3D models from Poly Haven in the Files presets\n- Choose 1K, 2K or 4K before a texture or model download\n\n• Shapes\n- Band: Extend keeps the full value past the far guide, Flip swaps the guides\n- Mask: Preview shows the mask on the mesh while you edit the shape\n- Settings: Fill and Outline opacity, and a color per tool\n\n• Extract\n- Interior: Relax keeps the sculpted details, Smooth smooths them away\n- Borders only: Wall smoothing, with an option to keep hard corners\n\n• Repeaters\n- Randomize: add the same amount at each copy instead of a random one\n- Radial and surface repeaters: Alternate turns every other copy\n- Tube warp fits every side of a surface face, its limits show in the viewport\n\n• Curves and primitives\n- Long press on handles: turn it off or change its delay\n- Bevel on caps and text keeps sharp profile corners, in its own face group\n\n• Sculpt\n- DynTopo removes tiny tangled pieces\n- Voxel remeshing: By Groups remeshes each face group on its own\n\n• Import and export\n- Export: Join copies merges each object with its repeater copies\n- OBJ import with Keep topology keeps the file's normals, Material > Reset normals removes them\n\n• Interface\n- Scene list: groups and cameras stand out\n- Long press a material to rename or delete it\n- History replay: smoother camera",
+      "features": [
+        "iosUniversal"
+      ],
       "genres": [
         "Graphics & Design"
       ],
-      "trackId": 1519508653,
-      "trackName": "Nomad Sculpt",
       "artistId": 1519508655,
       "artistName": "Hexanomad",
-      "minimumOsVersion": "16.0",
       "bundleId": "com.stephaneginier.Nomad",
-      "primaryGenreName": "Graphics & Design",
-      "primaryGenreId": 6027,
-      "releaseDate": "2020-08-04T07:00:00Z",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "minimumOsVersion": "16.0",
+      "trackId": 1519508653,
+      "trackName": "Nomad Sculpt",
       "genreIds": [
         "6027"
       ],
+      "primaryGenreName": "Graphics & Design",
+      "primaryGenreId": 6027,
       "sellerName": "Hexanomad",
-      "isVppDeviceBasedLicensingEnabled": true,
+      "releaseDate": "2020-08-04T07:00:00Z",
       "currentVersionReleaseDate": "2026-10-23T15:24:33Z",
+      "releaseNotes": "• Poly Haven\n- 3D models from Poly Haven in the Files presets\n- Choose 1K, 2K or 4K before a texture or model download\n\n• Shapes\n- Band: Extend keeps the full value past the far guide, Flip swaps the guides\n- Mask: Preview shows the mask on the mesh while you edit the shape\n- Settings: Fill and Outline opacity, and a color per tool\n\n• Extract\n- Interior: Relax keeps the sculpted details, Smooth smooths them away\n- Borders only: Wall smoothing, with an option to keep hard corners\n\n• Repeaters\n- Randomize: add the same amount at each copy instead of a random one\n- Radial and surface repeaters: Alternate turns every other copy\n- Tube warp fits every side of a surface face, its limits show in the viewport\n\n• Curves and primitives\n- Long press on handles: turn it off or change its delay\n- Bevel on caps and text keeps sharp profile corners, in its own face group\n\n• Sculpt\n- DynTopo removes tiny tangled pieces\n- Voxel remeshing: By Groups remeshes each face group on its own\n\n• Import and export\n- Export: Join copies merges each object with its repeater copies\n- OBJ import with Keep topology keeps the file's normals, Material > Reset normals removes them\n\n• Interface\n- Scene list: groups and cameras stand out\n- Long press a material to rename or delete it\n- History replay: smoother camera",
       "version": "2.13",
       "wrapperType": "software",
       "currency": "USD",
       "description": "• Sculpting tools\nClay, flatten, smooth, mask and many other brushes will let you shape your creation.\nYou can also use the trim boolean cutting tool with lasso, rectangle and other shapes, for hardsurface purposes.\n\n• Stroke customization\nFalloff, alphas, tilings, pencil pressure and other stroke parameters can be customized.\nYou can save and load your tools preset as well.\n\n• Painting tools\nVertex painting with color, roughness and metalness.\nYou can easily manage all your material presets as well.\n\n• Layers\nRecord your sculpting and painting operations in separate layers for easier iteration during the creation process.\nBoth the sculpting and painting changes are recorded.\n\n• Multiresolution sculpting\nGo back and forth between multiple resolution of your mesh for a flexible workflow.\n\n• Voxel remeshing\nRemesh quickly your mesh to get a uniform level of detail.\nIt can be used to quickly sketch a rough shape at the beginning of the creation process.\n\n• Dynamic topology\nRefine locally your mesh under your brush to get an automatic level of detail.\nYou can even keep your layers, as they will be automatically updated!\n\n• Decimate\nReduce the number of polygons by keeping as many details as possible.\n\n• Face Group\nSegment your mesh into subgroups with the face group tool.\n\n• Automatic UV unwrap\nThe automatic UV unwrapper can use face groups to control the unwrapping process.\n\n• Baking\nYou can transfer vertex data such as color, roughness, metalness and small scaled detail in to textures.\nYou can also do the opposite, transfering textures data into vertex data or layers.\n\n• Primitive shape\nCylinder, torus, tube, lathe and other primitives can be used to quickly start new shapes from scratch.\n\n• PBR rendering\nBeautiful PBR rendering by default, with lighting and shadows.\nYou can always switch to matcap for a more standard shading for sculpting purposes.\n\n• Post processing\nScreen Space Reflection, Depth of Field, Ambient Occlusion, Tone mapping, etc\n\n• Export and Import\nSupported formats include glTF, OBJ, STL or PLY files.\n\n• Interface\nEasy-to-use interface, designed for mobile experience.\nCustomization is possible as well!\n\n• Quad Remesher (separate in-app purchase only)\nRemesh your object automatically with a quad dominant mesh that follows the mesh curvatures.\nIt supports guides, face groups and density painting.",
-      "averageUserRatingForCurrentVersion": 4.81524,
-      "sellerUrl": "https://nomadsculpt.com/",
+      "trackCensoredName": "Nomad Sculpt",
+      "trackViewUrl": "https://apps.apple.com/us/app/nomad-sculpt/id1519508653?uo=4",
+      "contentAdvisoryRating": "4+",
+      "averageUserRating": 4.815,
+      "averageUserRatingForCurrentVersion": 4.815,
       "languageCodesISO2A": [
         "AR",
         "CS",
@@ -672,14 +675,11 @@
       ],
       "fileSizeBytes": "308348928",
       "formattedPrice": "$19.99",
-      "userRatingCountForCurrentVersion": 14873,
+      "userRatingCountForCurrentVersion": 14935,
       "trackContentRating": "4+",
-      "trackCensoredName": "Nomad Sculpt",
-      "trackViewUrl": "https://apps.apple.com/us/app/nomad-sculpt/id1519508653?uo=4",
-      "contentAdvisoryRating": "4+",
-      "averageUserRating": 4.81524,
+      "sellerUrl": "https://nomadsculpt.com/",
       "price": 19.99,
-      "userRatingCount": 14869,
+      "userRatingCount": 14935,
       "country": "USA"
     },
     {

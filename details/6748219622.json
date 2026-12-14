@@ -2,15 +2,10 @@
   "resultCount": 1,
   "results": [
     {
+      "artistViewUrl": "https://apps.apple.com/fr/developer/permissionless-tech-llc/id1824145893?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/fc/5e/94fc5e21-4aa5-ba70-dbe5-f9414605adab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/fc/5e/94fc5e21-4aa5-ba70-dbe5-f9414605adab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
       "isGameCenterEnabled": false,
-      "screenshotUrls": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/c4/21/62c421a0-0e15-379f-87d4-95190a5ffba7/resized_1.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/4e/c4/804ec44d-c040-272b-2a86-3a3ab5b585f4/resized_4.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/15/d7/2215d7ce-d6a1-059a-f8e1-75cae030935e/resized_image.png/320x480bb.jpg"
-      ],
-      "ipadScreenshotUrls": [],
-      "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/ec/4d/b1ec4d35-cdcc-dd29-fe7c-1c8d476e01ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "features": [],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
@@ -148,11 +143,41 @@
       ],
       "advisories": [],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/fr/developer/permissionless-tech-llc/id1824145893?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/ec/4d/b1ec4d35-cdcc-dd29-fe7c-1c8d476e01ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/ec/4d/b1ec4d35-cdcc-dd29-fe7c-1c8d476e01ba/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-      "releaseNotes": "What's New in 2.1.3:\n\nPrivacy & Stealth Mode\n• App-switcher privacy cover is back on by default in Everyday Mode, automatically protects RAM-only chats and sensitive sheets (Crew Radar and device linking), and clears cached snapshots more reliably.\n• Stealth Mode now redacts Lock-Screen Push-to-Talk labels, suppresses unsolicited nearby-peer alerts, and keeps public #mesh auto-play off.\n• Panic wipe now aborts active voice recordings immediately, leaves active and restored Lock-Screen PTT channels, and fences background notifications and Tor cleanup.\n• Messages viewed while read receipts are off no longer send delayed READ receipts later.\n\nMessaging, Mesh & Nostr Reliability\n• Fixed stalled Nostr DM relay recovery and improved DM and group continuity across Bluetooth mesh and Nostr handoffs.\n• Improved Bluetooth fragmentation and reassembly for directed messages and file transfers, plus faster Tor/Arti teardown and reconnection.\n• Offline feed posts now publish automatically once your device reconnects to relays.\n\nWalkie-Talkie, Cashu, Feeds & Polish\n• Fixed stopping and cancelling locked Walkie-Talkie recordings after switching views, along with sheet spacing and live-voice duplicate fixes.\n• Tightened Cashu token validation across chat and wallet so malformed or multi-mint tokens never display misleading amounts or mint labels.\n• Added received-filename matching to chat and inbox search, synced inbox mute states, fixed chat deletion across Nostr aliases, and added verified badges to group rows.\n• Fixed Home Feed followed updates with reply author profiles, and fixed notification and QR scanner crashes.\n• Expanded app localization to 61 languages with updated translations.",
-      "averageUserRatingForCurrentVersion": 4.58333,
+      "screenshotUrls": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/c4/21/62c421a0-0e15-379f-87d4-95190a5ffba7/resized_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/4e/c4/804ec44d-c040-272b-2a86-3a3ab5b585f4/resized_4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/22/15/d7/2215d7ce-d6a1-059a-f8e1-75cae030935e/resized_image.png/320x480bb.jpg"
+      ],
+      "ipadScreenshotUrls": [],
+      "appletvScreenshotUrls": [],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/fc/5e/94fc5e21-4aa5-ba70-dbe5-f9414605adab/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "averageUserRating": 4.58824,
+      "trackCensoredName": "bitchat mesh",
+      "trackViewUrl": "https://apps.apple.com/fr/app/bitchat-mesh/id6748219622?uo=4",
+      "contentAdvisoryRating": "4+",
+      "artistId": 1824145893,
+      "artistName": "permissionless tech, llc",
+      "genres": [
+        "Réseaux sociaux"
+      ],
+      "price": 0,
+      "minimumOsVersion": "17.0",
+      "bundleId": "chat.bitchat",
+      "primaryGenreName": "Social Networking",
+      "primaryGenreId": 6005,
+      "releaseDate": "2025-07-28T07:00:00Z",
+      "sellerName": "permissionless tech, llc",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "genreIds": [
+        "6005"
+      ],
+      "trackId": 6748219622,
+      "trackName": "bitchat mesh",
+      "currentVersionReleaseDate": "2026-12-14T17:43:25Z",
+      "version": "2.2.2",
+      "wrapperType": "software",
+      "currency": "EUR",
+      "description": "chat with people around you.\ndon't need their phone # or email.\nthe sidegroupchat for any function.\n\nuses bluetooth mesh, no internet needed.\nrelays messages to go the distance!\nencrypted private messages.",
       "sellerUrl": "http://bitchat.free",
       "languageCodesISO2A": [
         "AM",
@@ -212,38 +237,13 @@
         "UZ",
         "VI"
       ],
-      "fileSizeBytes": "15224832",
+      "fileSizeBytes": "16113664",
       "formattedPrice": "Gratuit",
-      "userRatingCountForCurrentVersion": 132,
+      "userRatingCountForCurrentVersion": 136,
       "trackContentRating": "4+",
-      "artistId": 1824145893,
-      "artistName": "permissionless tech, llc",
-      "genres": [
-        "Réseaux sociaux"
-      ],
-      "price": 0,
-      "bundleId": "chat.bitchat",
-      "releaseDate": "2025-07-28T07:00:00Z",
-      "trackName": "bitchat mesh",
-      "trackId": 6748219622,
-      "genreIds": [
-        "6005"
-      ],
-      "primaryGenreName": "Social Networking",
-      "primaryGenreId": 6005,
-      "sellerName": "permissionless tech, llc",
-      "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-05T08:06:37Z",
-      "version": "2.1.3",
-      "wrapperType": "software",
-      "currency": "EUR",
-      "description": "chat with people around you.\ndon't need their phone # or email.\nthe sidegroupchat for any function.\n\nuses bluetooth mesh, no internet needed.\nrelays messages to go the distance!\nencrypted private messages.",
-      "averageUserRating": 4.58333,
-      "trackCensoredName": "bitchat mesh",
-      "trackViewUrl": "https://apps.apple.com/fr/app/bitchat-mesh/id6748219622?uo=4",
-      "contentAdvisoryRating": "4+",
-      "minimumOsVersion": "17.0",
-      "userRatingCount": 132,
+      "averageUserRatingForCurrentVersion": 4.58824,
+      "releaseNotes": "BitChat 2.2.2 — Bluetooth Mesh Delivery Reliability, Push Fixes & Privacy Hardening\n\nBluetooth Mesh & Delivery Reliability\n• Eliminated duplicate private-message retries during delayed Bluetooth handshakes, and automatically flush queued offline DMs as soon as an indirect multi-hop relay route returns.\n• Kept solo Bluetooth LE scanning continuous and properly reset nearby alerts across app suspension.\n\nPlace Feed, Push & Chat Improvements\n• Streamlined local places around Place Feed and the 3D globe, removing legacy /drop and Location Notes across the app and all 61 localizations.\n• Fixed duplicate push notifications, persisted pending push handoff acknowledgments across restarts, isolated concurrent notification extension deliveries, refined Cashu token preview redaction, and scrolled reliably to the bottom when replying.\n• Hidden unsupported Lock-Screen Push-to-Talk controls on devices without PTT support and deferred Live Voice opt-in until channel join succeeds.\n\nSecurity, Privacy, Tor & Stability Hardening\n• Prevented group storage overwrite on transient read errors and scrubbed unloaded group keys on wipe.\n• Kept queued offline group deliveries and their Keychain key off disk in Stealth Mode and RAM-only history mode.\n• Stripped Apple OS, build, and locale headers from Tor HTTP and WebSocket requests, backed off repeated stalled-Tor restarts, and hardened Tor teardown and panic wipe fencing across notifications, media caches, and Arti state.\n• Hardened inbound Nostr frame/counter memory bounds, camera QR scanner lifecycle, audio media-services reset recovery, Place Feed image upload cancellation, and coordinator memory safety.",
+      "userRatingCount": 136,
       "country": "FRA"
     }
   ]

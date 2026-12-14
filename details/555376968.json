@@ -2,7 +2,9 @@
   "resultCount": 1,
   "results": [
     {
-      "isGameCenterEnabled": false,
+      "artistViewUrl": "https://apps.apple.com/us/developer/disney/id284888248?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/73/3c/bf733ca3-bbe3-239b-b493-ca9d1d099229/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/73/3c/bf733ca3-bbe3-239b-b493-ca9d1d099229/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/c3/3a/86c33adf-f8df-ed20-23d8-454fc572a0e6/Matchup-5_5-_U00281242x2208_U0029.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/6e/8e/866e8e5b-3074-e199-d233-b52eac51f928/Games-5_5-_U00281242x2208_U0029.png/392x696bb.png",
@@ -24,10 +26,8 @@
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/b3/05/65b30524-7dfc-4c21-301c-c5e13660e72d/Chat.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/66/2a/56662a81-d1a1-2ab2-dc4e-47b922c30387/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
-      "features": [
-        "iosUniversal"
-      ],
+      "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/73/3c/bf733ca3-bbe3-239b-b493-ca9d1d099229/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+      "isGameCenterEnabled": false,
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -162,23 +162,29 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "features": [
+        "iosUniversal"
+      ],
       "advisories": [
         "Frequent/Intense Contests"
       ],
       "kind": "software",
-      "artistViewUrl": "https://apps.apple.com/us/developer/disney/id284888248?uo=4",
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/66/2a/56662a81-d1a1-2ab2-dc4e-47b922c30387/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/60x60bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/66/2a/56662a81-d1a1-2ab2-dc4e-47b922c30387/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
-      "averageUserRatingForCurrentVersion": 4.77794,
-      "releaseNotes": "We are continually updating the ESPN Fantasy app to improve your experience, so make sure to download the latest version. You can sign up to play free fantasy and prediction games in the ESPN Fantasy app 365 days a year.",
+      "trackCensoredName": "ESPN Fantasy Sports & More",
+      "trackViewUrl": "https://apps.apple.com/us/app/espn-fantasy-sports-more/id555376968?uo=4",
+      "contentAdvisoryRating": "12+",
+      "averageUserRating": 4.77798,
+      "averageUserRatingForCurrentVersion": 4.77798,
       "languageCodesISO2A": [
         "EN"
       ],
       "fileSizeBytes": "165945344",
       "formattedPrice": "Free",
-      "userRatingCountForCurrentVersion": 2208242,
+      "userRatingCountForCurrentVersion": 2211177,
       "trackContentRating": "12+",
       "sellerUrl": "http://www.espn.com/fantasy/",
+      "releaseNotes": "We are continually updating the ESPN Fantasy app to improve your experience, so make sure to download the latest version. You can sign up to play free fantasy and prediction games in the ESPN Fantasy app 365 days a year.",
+      "trackId": 555376968,
+      "trackName": "ESPN Fantasy Sports & More",
       "artistId": 284888248,
       "artistName": "Disney",
       "genres": [
@@ -188,29 +194,23 @@
       ],
       "price": 0,
       "bundleId": "com.espn.fantasyFootball",
-      "minimumOsVersion": "17.0",
-      "releaseDate": "2012-09-05T01:06:38Z",
-      "trackId": 555376968,
-      "trackName": "ESPN Fantasy Sports & More",
       "genreIds": [
         "6004",
         "7016",
         "6014"
       ],
+      "releaseDate": "2012-09-05T01:06:38Z",
+      "minimumOsVersion": "17.0",
       "primaryGenreName": "Sports",
       "primaryGenreId": 6004,
       "sellerName": "Disney Electronic Content, Inc.",
       "isVppDeviceBasedLicensingEnabled": true,
-      "currentVersionReleaseDate": "2026-12-01T19:34:11Z",
-      "version": "9.13.1",
+      "currentVersionReleaseDate": "2026-12-10T20:04:06Z",
+      "version": "9.13.2",
       "wrapperType": "software",
       "currency": "USD",
       "description": "With the #1 fantasy sports app, fantasy sports are always in-season. Play ESPN Fantasy Football, Fantasy Men's Basketball, Fantasy Women's Basketball, Baseball and Hockey or check out one of our many prediction games, available for most sporting major sporting events. All ESPN games are completely free to play.\nCreate a fantasy football, fantasy men's basketball, fantasy women's basketball, baseball, or hockey league to play with friends or join an existing league to compete against other fans. You can play our standard game or customize the rules to your liking.\nSign up, draft your fantasy team, edit your lineup, add players, and make trades.\nGet player rankings, projections, and analysis from the most trusted names in fantasy sports.\nFollow your players all season long with live, real-time matchup and pro game scoring.\nChat with league-mates in our new fantasy chat.\nCustomize your teams with hundreds of exclusive, free team logos. From ESPN personalities to your favorite superhero, there’s something for everyone.\nSubscribe to alerts and get the latest videos and news for the players on your roster, right as news breaks.\nTerms of Use - https://disneytermsofuse.com/\nPrivacy Policy - http://www.disneyprivacycenter.com\n \nBefore you download this app, please consider that it includes advertising, some of which may be targeted to your interests. You may choose to control targeted advertising within mobile applications by using your mobile device settings (for example, by re-setting your device’s advertising identifier and/or opting out of interest based ads).Please note: This app features Nielsen’s proprietary measurement software which will allow you to contribute to market research, like Nielsen’s TV Ratings. Please see www.nielsen.com/digitalprivacy for more information. You may also visit Settings in the app to opt out of Nielsen measurement.- Your \n\n\nCalifornia Privacy Rights - https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/your-california-privacy-rights/\n \nDo Not Sell My Information -\nhttps://privacy.thewaltdisneycompany.com/en/dnsmi\nChildren’s Privacy Policy* -\nhttps://privacy.thewaltdisneycompany.com/en/for-parents/childrens-online-privacy-policy/",
-      "contentAdvisoryRating": "12+",
-      "trackCensoredName": "ESPN Fantasy Sports & More",
-      "trackViewUrl": "https://apps.apple.com/us/app/espn-fantasy-sports-more/id555376968?uo=4",
-      "averageUserRating": 4.77794,
-      "userRatingCount": 2208242,
+      "userRatingCount": 2211177,
       "country": "USA"
     }
   ]

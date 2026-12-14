@@ -211,9 +211,6 @@
       "features": [
         "iosUniversal"
       ],
-      "advisories": [
-        "Frequent/Intense Contests"
-      ],
       "supportedDevices": [
         "iPhone5s-iPhone5s",
         "iPadAir-iPadAir",
@@ -348,6 +345,9 @@
         "iPadMiniA20Pro-iPadMiniA20Pro",
         "iPadMiniA20ProCellular-iPadMiniA20ProCellular"
       ],
+      "advisories": [
+        "Frequent/Intense Contests"
+      ],
       "kind": "software",
       "screenshotUrls": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/86/15/c8861563-5e50-2a8f-390b-e4cc9d485f7a/Slice_1.png/392x696bb.png",
@@ -370,28 +370,34 @@
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/94/5f/78945fa3-4300-971c-1e3b-febea8e603c4/3b8b247c-1dab-473e-bc3b-7043ffcef5cd_iPad6.png/552x414bb.png"
       ],
       "appletvScreenshotUrls": [],
-      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/b4/47/e1b447db-a836-9b54-f2ac-4de6471606fd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
       "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/b4/47/e1b447db-a836-9b54-f2ac-4de6471606fd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/b4/47/e1b447db-a836-9b54-f2ac-4de6471606fd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "artistViewUrl": "https://apps.apple.com/gb/developer/octopus-energy/id1093447568?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/b4/47/e1b447db-a836-9b54-f2ac-4de6471606fd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/b4/47/e1b447db-a836-9b54-f2ac-4de6471606fd/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.jpg",
       "releaseNotes": "We update our app weekly to bring you the latest improvements, features and bug fixes. As usual thanks for all the great feedback! It helps us improve the app for our customers and hunt down all those pesky bugs.",
-      "sellerName": "Octopus Energy Ltd",
+      "artistId": 1093447568,
+      "artistName": "Octopus Energy",
+      "genres": [
+        "Utilities"
+      ],
       "price": 0,
+      "bundleId": "energy.octopus.octopusenergy",
       "minimumOsVersion": "16.0",
+      "isVppDeviceBasedLicensingEnabled": true,
+      "sellerName": "Octopus Energy Ltd",
       "primaryGenreName": "Utilities",
       "primaryGenreId": 6002,
-      "isVppDeviceBasedLicensingEnabled": true,
-      "genreIds": [
-        "6002"
-      ],
       "releaseDate": "2016-07-07T08:24:10Z",
+      "trackId": 1093452209,
+      "trackName": "Octopus Energy",
       "currentVersionReleaseDate": "2026-12-07T10:50:19Z",
       "version": "4.157.0",
       "wrapperType": "software",
       "currency": "GBP",
       "description": "Manage your Octopus Energy account from your fingertips.\n\n- Keep track of your account balance\n- View your recent transactions and billing history\n- Manage your payments\n- Get help with your account",
-      "averageUserRating": 4.82724,
-      "trackCensoredName": "Octopus Energy",
+      "averageUserRatingForCurrentVersion": 4.82734,
+      "averageUserRating": 4.82734,
+      "sellerUrl": "https://octopus.energy/",
       "languageCodesISO2A": [
         "EN",
         "FR",
@@ -402,21 +408,15 @@
       ],
       "fileSizeBytes": "261410816",
       "formattedPrice": "Free",
-      "contentAdvisoryRating": "12+",
-      "userRatingCountForCurrentVersion": 271931,
-      "trackViewUrl": "https://apps.apple.com/gb/app/octopus-energy/id1093452209?uo=4",
+      "userRatingCountForCurrentVersion": 272678,
       "trackContentRating": "12+",
-      "sellerUrl": "https://octopus.energy/",
-      "averageUserRatingForCurrentVersion": 4.82724,
-      "artistId": 1093447568,
-      "artistName": "Octopus Energy",
-      "bundleId": "energy.octopus.octopusenergy",
-      "trackId": 1093452209,
-      "trackName": "Octopus Energy",
-      "genres": [
-        "Utilities"
+      "trackCensoredName": "Octopus Energy",
+      "trackViewUrl": "https://apps.apple.com/gb/app/octopus-energy/id1093452209?uo=4",
+      "contentAdvisoryRating": "12+",
+      "genreIds": [
+        "6002"
       ],
-      "userRatingCount": 271931,
+      "userRatingCount": 272678,
       "country": "GBR"
     }
   ]
